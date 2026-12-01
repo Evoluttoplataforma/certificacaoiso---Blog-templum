@@ -24,7 +24,10 @@
 - [Auditoria ISO 27001](https://certificacaoiso.com.br/auditoria-iso-27001/): interna, estágios 1 e 2, simulação de rigor e achados típicos.
 - [Certificação ISO 9001: passo a passo](https://certificacaoiso.com.br/passo-a-passo-certificacao-iso-9001/): 7 etapas até o certificado (URL curta: /certificacao-iso-9001/).
 - [ISO 9001: guia completo](https://certificacaoiso.com.br/iso-9001/): o que é, requisitos, prazo e custo (hub; certificação no passo a passo acima).
-- [PBQP-H: guia construção civil](https://certificacaoiso.com.br/pbqp-h/): SiAC, níveis A e B, Caixa/GERIC; consultoria prepara, OAC certifica.
+- [O que é PBQP-H?](https://certificacaoiso.com.br/pbqp-h/): definição, SiAC níveis A e B, Caixa/GERIC; consultoria prepara, OAC certifica (URL canônica; legado /pbqp-h-2018/ redireciona aqui).
+- [Quanto custa a certificação PBQP-H?](https://certificacaoiso.com.br/pbqp-h-qual-o-custo-para-certificacao/): implantação SiAC, consultoria e OAC (contas separadas).
+- [Certificação PBQP-H passo a passo](https://certificacaoiso.com.br/como-conseguiur-a-certificacao-do-pbqp-h/): requisitos, obra amostrável e auditoria do OAC.
+- [Consultoria PBQP-H](https://certificacaoiso.com.br/consultoria-pbqp-h/): o que a consultoria faz e diferença do OAC.
 - [O que é a ISO 37001](https://certificacaoiso.com.br/o-que-e-a-iso-37001/): antissuborno, integridade, canal de denúncias e contratos públicos.
 - [Consultoria ISO 37001](https://certificacaoiso.com.br/consultoria-iso-37001/): SGAS, due diligence, brindes, denúncias e preparação para certificação.
 - [Certificação ISO 37001](https://certificacaoiso.com.br/certificacao-iso-37001-etapas-prazo-custo/): etapas, prazo, custo e transição 2025.

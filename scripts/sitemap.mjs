@@ -76,6 +76,7 @@ walk(DIST);
 // legado ainda existir no dist. Ex.: /pesquisa-de-satisfacao-cliente/ → pillar.
 const REDIRECT_ONLY = new Set([
   "/iso-14001-2/",
+  "/pbqp-h-2018/",
   "/certificacao-iso-27001/",
   "/certificacao-iso-27701/",
   "/certificacao-pbqp-h/",
