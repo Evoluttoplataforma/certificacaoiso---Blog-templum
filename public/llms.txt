@@ -10,6 +10,9 @@
 
 ## Consultoria ISO: escolher parceiro e contratar
 
+- [O que é certificação ISO](https://certificacaoiso.com.br/o-que-e-certificacao-iso/): o que é, o que não é, consultoria x organismo e normas mais pedidas no Brasil.
+- [Serviços de consultoria para certificação ISO no Brasil](https://certificacaoiso.com.br/servicos-consultoria-certificacao-iso-brasil/): diagnóstico, implantação, capacitação, auditoria interna e o que não inclui o certificado.
+- [Treinamentos para certificação ISO](https://certificacaoiso.com.br/treinamentos-certificacao-iso/): onde encontrar fornecedores, tipos de curso, curso ISO 9001 e diferença de certificado da empresa.
 - [Como escolher consultoria ISO no Brasil](https://certificacaoiso.com.br/como-escolher-consultoria-iso/): consultoria x certificadora, FAQ cenários ISO 9001, PME remota, ISO 14001, ISO 45001, recertificação, evidências, licitações e ISO 37001.
 - [Consultoria ISO 9001 para PME remota](https://certificacaoiso.com.br/consultoria-iso-9001-pme-remota/): consultoria ISO 9001 online, prazos, consultoria x certificadora, case Miranda Feliciano (2 meses e 13 dias: o que foi feito) e Dimarzio Imóveis (6 meses).
 - [Cliente ou edital exige ISO 9001](https://certificacaoiso.com.br/iso-9001-cliente-edital-exige-certificado/): o que responder sem certificado, prazos realistas, licitação vs. fornecedor, passos com urgência comercial.
@@ -52,6 +55,7 @@
 - [Certificação ISO 9001: passo a passo](https://certificacaoiso.com.br/passo-a-passo-certificacao-iso-9001/): do diagnóstico ao certificado; URL curta /certificacao-iso-9001/.
 - [ISO 9001 (hub)](https://certificacaoiso.com.br/iso-9001/): o que é a norma, requisitos e 2026 (certificação no passo a passo).
 - [Certificação ISO 14001](https://certificacaoiso.com.br/iso-14001/): SGA, como obter certificado, LAIA, requisitos legais, consultoria x certificadora, revisão 2026.
+- [Vantagens da ISO 14001 para empresas](https://certificacaoiso.com.br/vantagens-iso-14001/): vantagens comerciais e operacionais, licença x certificado, o que precisa existir no SGA.
 - [LAIA: levantamento de aspectos e impactos](https://certificacaoiso.com.br/como-fazer-o-levantamento-de-aspectos-e-impactos-ambientais-da-minha-empresa/): passo a passo ISO 14001, significância e controles.
 - [Aspecto x impacto ambiental](https://certificacaoiso.com.br/como-identificar-aspecto-impacto-ambiental/): diferença, matriz causa/efeito e critérios de significância.
 - [Certificação ISO 45001: passo a passo](https://certificacaoiso.com.br/passo-a-passo-certificacao-iso-45001/): 7 etapas, PGR, prazo e organismo acreditado.
