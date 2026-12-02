@@ -76,6 +76,9 @@ walk(DIST);
 // legado ainda existir no dist. Ex.: /pesquisa-de-satisfacao-cliente/ → pillar.
 const REDIRECT_ONLY = new Set([
   "/iso-14001-2/",
+  "/iso-14001-os-7-beneficios-da-norma-para-o-seu-negocio/",
+  "/iso-14001-gestao-ambiental-que-abre-portas-para-novos-negocios/",
+  "/iso-14001-os-maiores-beneficios-de-se-ter-um-processo-padronizado/",
   "/pbqp-h-2018/",
   "/certificacao-iso-27001/",
   "/certificacao-iso-27701/",

@@ -1,9 +1,17 @@
 {
  "title": "ISO 14001: o que é o sistema de gestão ambiental",
- "seo_title": "ISO 14001: o que é, requisitos e certificação",
- "seo_description": "A ISO 14001 define o sistema de gestão ambiental (SGA): aspectos, impactos, LAIA e requisitos. Certificação por organismo. Versão 2026 e licença.",
- "tldr": "A ISO 14001 (ABNT NBR ISO 14001) define requisitos de sistema de gestão ambiental; a certificação ISO 14001 é a auditoria de organismo acreditado que emite o certificado. Prazo típico: 10 a 18 meses, com LAIA e legal como gargalo. Certificado não substitui licença ambiental.",
+ "seo_title": "ISO 14001: significado, o que é, requisitos e certificação",
+ "seo_description": "ISO 14001 significado: norma do SGA (ABNT NBR ISO 14001). O que é, requisitos, LAIA, certificação por organismo, versão 2026 e diferença de licença ambiental.",
+ "tldr": "ISO 14001 significado: norma (ABNT NBR ISO 14001) de sistema de gestão ambiental (SGA). A certificação é a auditoria de organismo acreditado. Prazo típico: 10 a 18 meses. Certificado não substitui licença ambiental.",
  "faq": [
+  {
+   "pergunta": "Qual o significado da ISO 14001?",
+   "resposta": "<p>É a norma internacional de <strong>sistema de gestão ambiental (SGA)</strong>, adotada no Brasil como ABNT NBR ISO 14001. Define como mapear aspectos e impactos, cumprir a lei aplicável e melhorar o desempenho ambiental com evidência. <a href=\"#respostas-diretas\">Respostas diretas</a>.</p>"
+  },
+  {
+   "pergunta": "O que significa ISO 14001?",
+   "resposta": "<p>Significa que a empresa opera um SGA auditável: LAIA, requisitos legais, controles e melhoria contínua. A certificação é etapa à parte, feita por organismo acreditado. Não substitui licença ambiental.</p>"
+  },
   {
    "pergunta": "Como conseguir a certificação ISO 14001?",
    "resposta": "<p>Implante o SGA (escopo, LAIA, requisitos legais, controles operacionais), rode auditoria interna e análise crítica, contrate organismo acreditado para estágios 1 e 2. Resumo: <a href=\"/iso-14001/#o-processo-de-implementacao-da-iso-14001\">etapas neste guia</a> · <a href=\"/consultoria-iso-14001/\">consultoria ISO 14001</a>.</p>"
@@ -18,7 +26,7 @@
   },
   {
    "pergunta": "A ISO 14001 é obrigatória?",
-   "resposta": "<p>Não. A certificação é voluntária. O que é obrigatório é cumprir a legislação ambiental aplicável — e é justamente aí que a norma ajuda, porque obriga a identificar, monitorar e comprovar esse cumprimento. Na prática, ela vira exigência contratual em licitações, exportação e cadeias de fornecimento de grandes empresas.</p>"
+   "resposta": "<p>Não. A certificação é voluntária. O que é obrigatório é cumprir a legislação ambiental aplicável: e é justamente aí que a norma ajuda, porque obriga a identificar, monitorar e comprovar esse cumprimento. Na prática, ela vira exigência contratual em licitações, exportação e cadeias de fornecimento de grandes empresas.</p>"
   },
   {
    "pergunta": "Quanto tempo leva para certificar na ISO 14001?",
@@ -30,11 +38,11 @@
   },
   {
    "pergunta": "O que são aspectos e impactos ambientais?",
-   "resposta": "<p>O <strong>aspecto</strong> é o elemento da atividade da empresa que interage com o meio ambiente — consumo de água, geração de resíduo, emissão atmosférica. O <strong>impacto</strong> é a consequência desse aspecto: esgotamento do recurso, contaminação do solo, poluição do ar. Identificar os dois e avaliar quais são significativos é o requisito que sustenta todo o resto da norma. Veja <a href=\"/como-identificar-aspecto-impacto-ambiental/\">como identificar aspecto e impacto ambiental</a>.</p>"
+   "resposta": "<p>O <strong>aspecto</strong> é o elemento da atividade da empresa que interage com o meio ambiente: consumo de água, geração de resíduo, emissão atmosférica. O <strong>impacto</strong> é a consequência desse aspecto: esgotamento do recurso, contaminação do solo, poluição do ar. Identificar os dois e avaliar quais são significativos é o requisito que sustenta todo o resto da norma. Veja <a href=\"/como-identificar-aspecto-impacto-ambiental/\">como identificar aspecto e impacto ambiental</a>.</p>"
   },
   {
    "pergunta": "Quem emite o certificado ISO 14001?",
-   "resposta": "<p>Um <strong>organismo de certificação acreditado</strong> — no Brasil, pelo Inmetro. A consultoria prepara a empresa; o organismo audita e emite o certificado, que vale três anos com auditorias de manutenção anuais. Por regra de acreditação, quem consulta não pode certificar.</p>"
+   "resposta": "<p>Um <strong>organismo de certificação acreditado</strong>, no Brasil pelo Inmetro. A consultoria prepara a empresa; o organismo audita e emite o certificado, que vale três anos com auditorias de manutenção anuais. Por regra de acreditação, quem consulta não pode certificar.</p>"
   },
   {
    "pergunta": "Já existe ISO 14001:2026 publicada?",
