@@ -25,7 +25,8 @@
 - [Certificação ISO 9001: passo a passo](https://certificacaoiso.com.br/passo-a-passo-certificacao-iso-9001/): 7 etapas até o certificado (URL curta: /certificacao-iso-9001/).
 - [ISO 9001: guia completo](https://certificacaoiso.com.br/iso-9001/): o que é, requisitos, prazo e custo (hub; certificação no passo a passo acima).
 - [O que é PBQP-H?](https://certificacaoiso.com.br/pbqp-h/): definição, SiAC níveis A e B, Caixa/GERIC; consultoria prepara, OAC certifica (URL canônica; legado /pbqp-h-2018/ redireciona aqui).
-- [Quanto custa a certificação PBQP-H?](https://certificacaoiso.com.br/pbqp-h-qual-o-custo-para-certificacao/): implantação SiAC, consultoria e OAC (contas separadas).
+- [Quanto custa a certificação PBQP-H?](https://certificacaoiso.com.br/pbqp-h-qual-o-custo-para-certificacao/): consultoria × OAC, ciclo de 3 anos (conta do certificado).
+- [Custo de implementar PBQP-H e se vale a pena](https://certificacaoiso.com.br/quanto-realmente-custa-implementar-a-certificacao-pbqp-h-e-por-que-vale-a-pena/): gente, canteiro, capacitação e retorno (Caixa/edital).
 - [Certificação PBQP-H passo a passo](https://certificacaoiso.com.br/como-conseguiur-a-certificacao-do-pbqp-h/): requisitos, obra amostrável e auditoria do OAC.
 - [Consultoria PBQP-H](https://certificacaoiso.com.br/consultoria-pbqp-h/): o que a consultoria faz e diferença do OAC.
 - [O que é a ISO 37001](https://certificacaoiso.com.br/o-que-e-a-iso-37001/): antissuborno, integridade, canal de denúncias e contratos públicos.
