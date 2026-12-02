@@ -142,6 +142,7 @@
 - [Homologação de fornecedores](https://certificacaoiso.com.br/homologacao-fornecedores-iso-9001/): compras e requisito 8.4.
 - [PBQP-H: o que é e quando a Caixa exige](https://certificacaoiso.com.br/pbqp-h/): SiAC, níveis A e B, GERIC e certificação na construção.
 - [Como verificar se a empresa é certificada PBQP-H](https://certificacaoiso.com.br/como-verificar-certificacao-pbqp-h/): consulta SiAC (gov.br), CNPJ, nível A/B, validade no ciclo e certificadoras (OAC).
+- [Certificadoras PBQP-H (OAC)](https://certificacaoiso.com.br/certificadoras-pbqp-h/): quem emite o certificado, lista oficial no gov.br, como escolher e diferença da consultoria.
 - [FAQ PBQP-H](https://certificacaoiso.com.br/perguntas-frequentes-sobre-o-pbqp-h/): certificadoras, pré-requisitos de obra e como obter o certificado.
 - [Como certificar no PBQP-H](https://certificacaoiso.com.br/como-conseguiur-a-certificacao-do-pbqp-h/): requisitos SiAC, preparação e auditoria do OAC.
 - [SiAC 2021 e PBQP-H](https://certificacaoiso.com.br/pbqp-h-siac-2021/): regimento vigente, requisitos de qualidade e níveis A e B.

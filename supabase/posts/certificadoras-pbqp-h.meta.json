@@ -1,0 +1,32 @@
+{
+  "title": "Certificadoras PBQP-H: OAC, lista oficial e como escolher",
+  "seo_title": "Certificadoras PBQP-H (OAC): lista oficial e quem emite",
+  "seo_description": "Certificadoras PBQP-H são os OAC acreditados e autorizados no SiAC. Veja quem emite o certificado, onde está a lista no gov.br e como escolher sem misturar com consultoria.",
+  "tldr": "Certificadoras PBQP-H = OAC (organismos de avaliação da conformidade) acreditados pela Cgcre/Inmetro e autorizados no SiAC. Só o OAC emite e registra o certificado. Lista oficial no portal PBQP-H (gov.br). Consultoria prepara; não certifica.",
+  "faq": [
+    {
+      "pergunta": "Quais são as certificadoras PBQP-H?",
+      "resposta": "<p>São os <strong>OAC</strong> (Organismos de Avaliação da Conformidade) acreditados pela Cgcre/Inmetro e autorizados no SiAC. A lista oficial está no <a href=\"https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/pbqp-h\" rel=\"nofollow\">portal PBQP-H (gov.br)</a>.</p>"
+    },
+    {
+      "pergunta": "Quem emite o certificado PBQP-H?",
+      "resposta": "<p>Somente o <strong>OAC</strong>, após auditoria de certificação. A consultoria implementa o SiAC e prepara evidências, mas não emite certificado.</p>"
+    },
+    {
+      "pergunta": "Onde fica a lista oficial de OAC do PBQP-H?",
+      "resposta": "<p>No portal do PBQP-H do Ministério das Cidades (gov.br), na relação de organismos habilitados para o SiAC. Confira também o OAC no registro da empresa na <a href=\"/como-verificar-certificacao-pbqp-h/\">consulta SiAC</a>.</p>"
+    },
+    {
+      "pergunta": "Consultoria pode ser a certificadora PBQP-H?",
+      "resposta": "<p>Não no mesmo ciclo. Quem consultou não deve certificar a mesma empresa. Contratos de consultoria e de OAC ficam separados. <a href=\"/consultoria-pbqp-h/\">Consultoria PBQP-H</a>.</p>"
+    },
+    {
+      "pergunta": "Como escolher uma certificadora PBQP-H?",
+      "resposta": "<p>Confirme habilitação no SiAC, nível A ou B, agenda com obra amostrável, clareza do ciclo de 3 anos e separação de papéis com a consultoria. <a href=\"#escolher\">Checklist</a>.</p>"
+    },
+    {
+      "pergunta": "O OAC faz só a auditoria inicial?",
+      "resposta": "<p>Não. No ciclo de três anos entram manutenções (em geral 12 e 24 meses) e recertificação. Sem manutenção, a consulta SiAC deixa de mostrar certificação vigente.</p>"
+    }
+  ]
+}
