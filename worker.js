@@ -91,11 +91,9 @@ export default {
         "/qualificacao-de-fornecedores-iso-9001-2026-requisito-8-4/",
       "/migracao-iso-9001-2015-para-2026":
         "/passo-a-passo-migracao-iso-9001-2015-para-2026/",
-      "/pqta-saiba-o-passo-a-passo-para-a-conquista-lo":
-        "/ranking-pqta-2026-atualizacao-pontos-iso-cartorios/",
-      "/pqta-programa-de-qualidade-em-cartorios":
-        "/ranking-pqta-2026-atualizacao-pontos-iso-cartorios/",
+      // PQTA: 301 só no ano morto. Satélites vivos linkam o hub (anti-canibal soft).
       "/pqta-2020": "/ranking-pqta-2026-atualizacao-pontos-iso-cartorios/",
+      // SASSMAQ: alias sem artigo próprio → hub.
       "/sassmaq": "/o-que-e-sassmaq/",
       "/o-que-e-a-certificacao-sassmaq": "/o-que-e-sassmaq/",
     }[serpPath];
