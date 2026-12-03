@@ -89,6 +89,11 @@ const REDIRECT_ONLY = new Set([
   "/analise-de-causa-raiz/",
   "/a-qualificacao-de-fornecedores-segundo-a-iso-90012015/",
   "/migracao-iso-9001-2015-para-2026/",
+  "/pqta-saiba-o-passo-a-passo-para-a-conquista-lo/",
+  "/pqta-programa-de-qualidade-em-cartorios/",
+  "/pqta-2020/",
+  "/sassmaq/",
+  "/o-que-e-a-certificacao-sassmaq/",
 ]);
 const urlsFiltradas = urls.filter((u) => !REDIRECT_ONLY.has(u));
 if (urlsFiltradas.length !== urls.length) {

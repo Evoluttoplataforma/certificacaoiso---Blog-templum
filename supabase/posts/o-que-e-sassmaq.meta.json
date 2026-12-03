@@ -1,12 +1,12 @@
 {
- "title": "SASSMAQ: o que é, como funciona a avaliação e como se certificar",
- "seo_title": "SASSMAQ: o que é, 4ª edição 2026 e certificação",
- "seo_description": "O que é o SASSMAQ, pontuações, 4ª edição 2026, prazo até 11/03/2027, ciclo de auditorias e como se certificar no transporte químico.",
- "tldr": "SASSMAQ (ABIQUIM) avalia transportadores de produtos químicos. 4ª edição: 11/09/2026, transição até 11/03/2027. ~576 questões; mandatórias 100%; ciclo trienal certificação + manutenções. Guia completo de certificação e satélites no blog.",
+ "title": "SASSMAQ: o que é, avaliação ABIQUIM e como certificar",
+ "seo_title": "SASSMAQ: o que é, certificação e 4ª edição 2026",
+ "seo_description": "O que é o SASSMAQ (ABIQUIM): avaliação de transportadoras de químicos, pontuações, certificação, 4ª edição 2026 e prazo até 11/03/2027.",
+ "tldr": "SASSMAQ (ABIQUIM) avalia transportadores de produtos químicos. Não é ISO. 4ª edição: 11/09/2026, transição até 11/03/2027. Mandatórias 100%; ciclo trienal com manutenções. Hub do blog Certificação ISO (Templum).",
  "faq": [
   {
    "pergunta": "O que é o SASSMAQ?",
-   "resposta": "SASSMAQ é a sigla de Sistema de Avaliação de Segurança, Saúde, Meio Ambiente e Qualidade. É a ferramenta criada pela ABIQUIM para avaliar de forma uniforme os prestadores de serviços logísticos que transportam produtos químicos, perigosos ou não. Não é uma norma ISO: a avaliação usa um questionário padrão definido pela indústria química e seus parceiros."
+   "resposta": "<p><strong>SASSMAQ</strong> é o Sistema de Avaliação de Segurança, Saúde, Meio Ambiente e Qualidade da <strong>ABIQUIM</strong>, para prestadores logísticos de produtos químicos. Não é norma ISO: usa questionário setorial e auditoria de organismo credenciado. <a href=\"#respostas-diretas\">Respostas diretas</a>.</p>"
   },
   {
    "pergunta": "Qual a validade do certificado SASSMAQ?",
@@ -14,27 +14,27 @@
   },
   {
    "pergunta": "Quais são as pontuações mínimas exigidas no SASSMAQ?",
-   "resposta": "As questões mandatórias (M) exigem 100% de atendimento. As questões de indústria (I) exigem no mínimo 70% de aprovação na primeira avaliação e 85% nas reavaliações. As desejáveis (D) são de livre atendimento na primeira avaliação e exigem no mínimo 40% na reavaliação. A exigência aumenta conforme a empresa amadurece o sistema."
+   "resposta": "<p>As questões mandatórias (M) exigem 100% de atendimento. As de indústria (I) exigem no mínimo 70% na primeira avaliação e 85% nas reavaliações. As desejáveis (D) são livres na primeira e exigem no mínimo 40% na reavaliação. Detalhe: <a href=\"#tipos-de-questoes\">tipos de questões</a>.</p>"
   },
   {
    "pergunta": "Quem pode se certificar no SASSMAQ?",
-   "resposta": "Diferente das normas ISO, o escopo é restrito: a aplicabilidade dos módulos atende hoje o transporte rodoviário e as estações de limpeza de equipamentos. Dentro disso, o programa se aplica a prestadoras de serviços logísticos que transportam produtos químicos perigosos e não perigosos."
+   "resposta": "<p>O escopo é restrito: módulos de transporte rodoviário e estações de limpeza. Vale para prestadoras que transportam químicos perigosos e não perigosos. <a href=\"#quem-pode\">Quem pode se certificar</a>.</p>"
   },
   {
    "pergunta": "O que acontece se a empresa não atender a um item mandatório?",
-   "resposta": "Ela tem até 90 dias para apresentar as evidências, presenciais ou documentais, e ser aprovada. Durante esse período a empresa não está certificada. Se o prazo não for cumprido, é necessário solicitar uma nova avaliação e reiniciar todo o processo."
+   "resposta": "<p>Há até 90 dias para apresentar evidências e ser aprovada; nesse período a empresa não está certificada. Se o prazo vencer, é preciso nova avaliação. <a href=\"#prazos\">Prazos</a>.</p>"
   },
   {
    "pergunta": "Quanto tempo de indicadores é preciso ter antes da avaliação?",
-   "resposta": "Os indicadores de desempenho específicos do questionário devem ser medidos trimestralmente. Para a primeira avaliação é necessário apresentar no mínimo 6 meses de preenchimento e acompanhamento; nas reavaliações, no mínimo 12 meses. Esse costuma ser o item que mais atrasa o cronograma de certificação."
+   "resposta": "<p>Indicadores trimestrais: no mínimo 6 meses na primeira avaliação e 12 meses nas reavaliações. Esse costuma ser o item que mais atrasa o cronograma. <a href=\"#respostas-diretas\">Respostas diretas</a>.</p>"
   },
   {
    "pergunta": "O que muda no SASSMAQ se a empresa mudar de endereço ou de escopo?",
-   "resposta": "Mudança de endereço exige nova avaliação, mesmo com o certificado dentro da validade. Mudança de escopo — por exemplo, passar a transportar granel quando antes só transportava produtos embalados — exige reavaliação completa. Já a extensão de escopo verifica apenas os quesitos que antes não eram aplicáveis, preservando a validade do certificado."
+   "resposta": "<p>Mudança de endereço exige nova avaliação. Mudança de escopo (ex.: passar a transportar granel) exige reavaliação completa. Extensão de escopo verifica só os quesitos novos. <a href=\"#unidades\">Matriz, filial e ponto de apoio</a>.</p>"
   },
   {
    "pergunta": "Filiais e pontos de apoio precisam de certificado próprio?",
-   "resposta": "Matriz e filial são avaliáveis e recebem certificado. Base ou ponto de apoio — onde só há atividade administrativa, emissão de conhecimentos de transporte, inspeção veicular sem manutenção e manutenção corretiva de pequena monta — não requer inspeção física nem certificado próprio, mas seus controles documentais entram na avaliação da matriz ou filial. Área com estoque de combustível ou produto químico, transbordo, envase ou estacionamento de carretas carregadas não é ponto de apoio."
+   "resposta": "<p>Matriz e filial são avaliáveis e recebem certificado. Base ou ponto de apoio (só admin, CT-e, inspeção leve) não exige certificado próprio, mas entra na avaliação da matriz/filial. Área com estoque, transbordo ou carreta carregada não é ponto de apoio. <a href=\"#unidades\">Unidades avaliáveis</a>.</p>"
   },
   {
    "pergunta": "Qual o prazo de transição da SASSMAQ 4ª edição 2026?",

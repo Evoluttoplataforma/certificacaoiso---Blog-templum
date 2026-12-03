@@ -56,8 +56,7 @@ export const produtos = [
     icon: "solar:wallet-money-bold", cor: "#7F2611" },
   { nome: "LGPD", desc: "Proteção de Dados", url: "/lgpd/",
     icon: "solar:lock-keyhole-bold", cor: "#14A7AF" },
-  // PQTA: mesma cor/ícone do site (tokens.css --norm-pqta). Destino = hub 2026
-  // published no Supabase — não a LP templum.com.br/consultoria/pqta/.
-  { nome: "PQTA", desc: "Qualidade em Cartórios", url: "/pqta-2026-requisitos-erros-e-por-onde-comecar/",
+  // PQTA: hub 2026 = ranking/critérios (head SERP). Satélite: requisitos/erros.
+  { nome: "PQTA", desc: "Qualidade em Cartórios", url: "/ranking-pqta-2026-atualizacao-pontos-iso-cartorios/",
     icon: "solar:medal-ribbons-star-bold", cor: "#C9A227" },
 ];

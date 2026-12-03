@@ -91,6 +91,13 @@ export default {
         "/qualificacao-de-fornecedores-iso-9001-2026-requisito-8-4/",
       "/migracao-iso-9001-2015-para-2026":
         "/passo-a-passo-migracao-iso-9001-2015-para-2026/",
+      "/pqta-saiba-o-passo-a-passo-para-a-conquista-lo":
+        "/ranking-pqta-2026-atualizacao-pontos-iso-cartorios/",
+      "/pqta-programa-de-qualidade-em-cartorios":
+        "/ranking-pqta-2026-atualizacao-pontos-iso-cartorios/",
+      "/pqta-2020": "/ranking-pqta-2026-atualizacao-pontos-iso-cartorios/",
+      "/sassmaq": "/o-que-e-sassmaq/",
+      "/o-que-e-a-certificacao-sassmaq": "/o-que-e-sassmaq/",
     }[serpPath];
     if (serpTo) {
       const dest = new URL(url.toString());
