@@ -37,11 +37,8 @@ const H = {
 };
 const AGORA = new Date().toISOString();
 const HUB = "ranking-pqta-2026-atualizacao-pontos-iso-cartorios";
-const DRAFTS = [
-  "pqta-saiba-o-passo-a-passo-para-a-conquista-lo",
-  "pqta-programa-de-qualidade-em-cartorios",
-  "pqta-2020",
-];
+// Só o ano morto fica draft+301. Satélites vivos linkam o hub.
+const DRAFTS = ["pqta-2020"];
 
 function words(html) {
   return html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
