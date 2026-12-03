@@ -1,35 +1,43 @@
 {
- "title": "Certificação ISO 42001: etapas, auditoria, prazo e custo",
- "seo_title": "Certificação ISO 42001: etapas, prazo e custo",
- "seo_description": "Como funciona a certificação ISO 42001: o que ter pronto antes do auditor, estágios 1 e 2, ciclo de três anos, custo, prazo e escolha do organismo.",
- "excerpt": "O caminho da certificação ISO/IEC 42001: pré-requisitos, etapas, estágios 1 e 2 da auditoria, ciclo de três anos, custo, prazo e escolha do organismo certificador.",
- "tldr": "A certificação ISO/IEC 42001 é voluntária e feita por um organismo acreditado, em auditoria de dois estágios: o estágio 1 verifica a prontidão (escopo, papéis, política, avaliação de risco e de impacto, declaração de aplicabilidade, auditoria interna e análise crítica) e o estágio 2 verifica em campo se os controles funcionam. O certificado vale três anos, com manutenções anuais e recertificação. O custo da certificação vem dos dias de auditoria, que dependem de pessoas no escopo, número e criticidade dos sistemas de IA, papel da organização e unidades; auditoria combinada com a ISO 27001 reduz esforço. O prazo depende da maturidade de partida e do tempo de operação necessário para gerar registro.",
- "faq": [
-  {
-   "pergunta": "Quanto tempo leva para certificar na ISO 42001?",
-   "resposta": "Depende da maturidade de partida, do tamanho do escopo, do papel da organização em relação à IA e do tempo de operação necessário para gerar registros. Quem já tem ISO 27001 ou outra norma na estrutura harmonizada encurta bastante o caminho. O que não se acelera é o histórico de monitoramento, indicadores e auditoria interna que o estágio 2 vai pedir."
-  },
-  {
-   "pergunta": "Quanto custa a certificação ISO 42001?",
-   "resposta": "São dois custos. O da certificação é cobrado pelo organismo e vem dos dias de auditoria, calculados a partir do número de pessoas no escopo, da quantidade e criticidade dos sistemas de IA, do papel da organização e do número de unidades. O da implantação inclui consultoria, horas da equipe, ferramentas, treinamento e ajustes técnicos. Peça orçamento do ciclo de três anos."
-  },
-  {
-   "pergunta": "Quanto tempo vale o certificado ISO 42001?",
-   "resposta": "Três anos. Nos dois primeiros anos após a certificação há auditorias de manutenção com escopo reduzido; no terceiro, a recertificação reavalia o sistema inteiro. Mudanças relevantes de escopo ou de papel precisam ser comunicadas ao organismo."
-  },
-  {
-   "pergunta": "Como saber se o organismo certificador pode emitir ISO 42001?",
-   "resposta": "Verifique se ele é acreditado especificamente para ISO/IEC 42001 por um acreditador reconhecido. A ISO/IEC 42006:2025 define os requisitos que os acreditadores usam para avaliar organismos que certificam sistemas de gestão de IA. Confirme também a competência técnica dos auditores e que o organismo não prestou consultoria de implantação para você."
-  },
-  {
-   "pergunta": "Dá para fazer a auditoria da ISO 42001 junto com a da ISO 27001?",
-   "resposta": "Sim, quando as duas normas fazem parte de um sistema integrado. A parte comum da estrutura (contexto, liderança, risco, auditoria interna, análise crítica, ação corretiva) é auditada uma vez, e os controles específicos de cada norma são verificados separadamente. Isso costuma reduzir dias de auditoria e simplificar a agenda."
-  },
-  {
-   "pergunta": "A certificação ISO 42001 é obrigatória?",
-   "resposta": "Não. É uma decisão voluntária, motivada por exigência de clientes, due diligence em cadeia de fornecimento, editais ou preparação para regulações como o AI Act europeu e o PL 2338 no Brasil. O certificado não substitui o cumprimento da lei, mas organiza as evidências de que a IA está sob controle."
-  }
- ],
+  "title": "Certificação ISO 42001: etapas, prazo e custo",
+  "seo_title": "Certificação ISO 42001: etapas, prazo e custo no Brasil",
+  "seo_description": "Certificação ISO 42001: o que ter pronto, estágios 1 e 2, ciclo de 3 anos, custo, prazo e organismo acreditado (ISO/IEC 42006).",
+  "excerpt": "O caminho da certificação ISO/IEC 42001: pré-requisitos, etapas, estágios 1 e 2, ciclo de três anos, custo, prazo e escolha do organismo.",
+  "tldr": "A certificação ISO 42001 é voluntária e feita por organismo acreditado em dois estágios. Certificado de 3 anos com manutenções. Custo: implantação + dias de auditoria no ciclo; combine com 27001 quando fizer sentido. Hub da norma: /iso-42001/.",
+  "faq": [
+    {
+      "pergunta": "O que é a certificação ISO 42001?",
+      "resposta": "<p>É a auditoria independente do SGIA por organismo acreditado, em estágios 1 e 2. O certificado vale três anos. <a href=\"#respostas-diretas\">Respostas diretas</a>.</p>"
+    },
+    {
+      "pergunta": "Como obter a certificação ISO 42001?",
+      "resposta": "<p>Implante o SGIA, gere evidência, rode auditoria interna e análise crítica, depois contrate o organismo. <a href=\"#etapas\">Etapas na ordem</a>.</p>"
+    },
+    {
+      "pergunta": "Quanto tempo leva para certificar na ISO 42001?",
+      "resposta": "<p>Depende da maturidade, do escopo, do papel e do tempo de operação com registros. Quem já tem ISO 27001 encurta o caminho. <a href=\"#prazo\">Fatores de prazo</a>.</p>"
+    },
+    {
+      "pergunta": "Quanto custa a certificação ISO 42001?",
+      "resposta": "<p>Dois custos: implantação (consultoria e horas) e dias de auditoria do organismo no ciclo de três anos. Sem tabela única. <a href=\"#custo\">O que define o custo</a>.</p>"
+    },
+    {
+      "pergunta": "Quanto tempo vale o certificado ISO 42001?",
+      "resposta": "<p>Três anos, com manutenções anuais e recertificação. <a href=\"#ciclo-de-tres-anos\">Ciclo de três anos</a>.</p>"
+    },
+    {
+      "pergunta": "Como saber se o organismo certificador pode emitir ISO 42001?",
+      "resposta": "<p>Confirme acreditação específica para ISO/IEC 42001 (critérios na ISO/IEC 42006:2025), competência dos auditores e que o organismo não consultou a implantação. <a href=\"#organismo-certificador\">Como escolher</a>.</p>"
+    },
+    {
+      "pergunta": "Dá para fazer a auditoria da ISO 42001 junto com a da ISO 27001?",
+      "resposta": "<p>Sim, em sistema integrado: parte comum auditada uma vez; controles específicos separados. <a href=\"#certificacao-combinada\">Certificação combinada</a>.</p>"
+    },
+    {
+      "pergunta": "A certificação ISO 42001 é obrigatória?",
+      "resposta": "<p>Não. Voluntária; vira exigência de cliente, edital ou preparação para AI Act / PL 2338. O certificado não substitui a lei.</p>"
+    }
+  ],
  "tags": [
   "ISO 42001",
   "ISO/IEC 42001",
