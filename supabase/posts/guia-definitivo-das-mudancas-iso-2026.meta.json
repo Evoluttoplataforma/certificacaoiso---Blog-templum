@@ -1,32 +1,72 @@
 {
-  "title": "Mudanças ISO 9001:2026 e ISO 14001: guia prático",
-  "seo_title": "Mudanças ISO 9001:2026 e ISO 14001: guia prático",
-  "seo_description": "ISO 9001:2026 (set/2026) e ISO 14001:2026 (15/04/2026): transição, ESG, clima, ciclo de vida e gap. Guia Templum com prazos Global ACI.",
-  "tldr": "ISO 9001:2026 publicada em 16/09/2026; ISO 14001:2026 em 15/04/2026. Certificados 2015 valem na transição (marcos 30/09/2029 na 9001 e 30/04/2029 na 14001, referência Global ACI). Gap, evidências e auditoria de transição com o organismo.",
-  "faq": [
-    {
-      "pergunta": "A ISO 9001:2026 já foi publicada?",
-      "resposta": "<p>Sim. A <strong>ISO 9001:2026</strong> foi publicada em <strong>16 de setembro de 2026</strong>. Certificados na edição 2015 continuam válidos durante o prazo de transição definido pelo organismo certificador.</p>"
-    },
-    {
-      "pergunta": "Preciso recertificar na hora que saiu a 2026?",
-      "resposta": "<p>Não imediatamente. A transição é gradual. O organismo informa prazos; enquanto isso, alinhe documentação e evidências aos novos temas (cultura, ética, riscos e oportunidades, clima no contexto quando aplicável).</p>"
-    },
-    {
-      "pergunta": "Quais são as principais mudanças da ISO 9001:2026?",
-      "resposta": "<p>Cultura de qualidade e ética (5.1.1), separação de riscos e oportunidades (6), clima no contexto (4.1), infraestrutura em modelos híbridos (7.1.3) e orientações no Anexo A. Lista detalhada: <a href=\"/iso-9001-2026-as-6-principais-mudancas-da-fdis/\">seis mudanças da 2026</a>.</p>"
-    },
-    {
-      "pergunta": "A ISO 14001 também mudou em 2026?",
-      "resposta": "<p>Sim. A <strong>ISO 14001:2026</strong> foi publicada em <strong>15/04/2026</strong>, com reforço em ESG, clima, ciclo de vida, monitoramento digital e partes interessadas, além da cláusula 6.3. Transição de três anos desde certificados 2015. <a href=\"/guia-definitivo-das-mudancas-iso-2026/#novidades-iso-14001\">Novidades 14001</a> · <a href=\"/iso-14001/#versao\">hub</a>.</p>"
-    },
-    {
-      "pergunta": "Mudanças climáticas são obrigatórias na ISO 9001?",
-      "resposta": "<p>A norma exige que a organização <strong>determine</strong> se mudanças climáticas são relevantes no contexto (4.1), não que todo SGQ tenha o mesmo pacote de ações climáticas.</p>"
-    },
-    {
-      "pergunta": "Por onde começar a transição para a ISO 9001:2026?",
-      "resposta": "<p>Diagnóstico de gap, priorize liderança e cultura, riscos/oportunidades e evidências de operação. Método: <a href=\"/passo-a-passo-certificacao-iso-9001/\">passo a passo</a> e <a href=\"/iso-9001-requisitos-tudo-que-voce-precisa-saber/\">requisitos 4 a 10</a>.</p>"
-    }
-  ]
+ "title": "ISO 9001:2026: o que muda, prazos de transição e ISO 14001:2026",
+ "tldr": "ISO 9001:2026 publicada em 16/09/2026 (ABNT NBR em 13/10/2026), com a mesma estrutura de cláusulas 4 a 10 e reforço em cultura, ética, riscos e oportunidades e gestão de mudanças. Certificados 2015 valem até 30/09/2029; certificação inicial só na 2026 depois de 31/03/2028. ISO 14001:2026 publicada em 15/04/2026 (marco 30/04/2029). A norma é vendida pela ABNT e pela ISO.",
+ "seo_title": "ISO 9001:2026: o que muda, prazos e como fazer a transição",
+ "seo_description": "ISO 9001:2026: o que muda cláusula por cláusula, o que não muda, prazo de transição até 30/09/2029 e o que fazer se sua empresa já é certificada.",
+ "faq": [
+  {
+   "pergunta": "A ISO 9001:2026 já foi publicada?",
+   "resposta": "<p>Sim. A <strong>ISO 9001:2026</strong> foi publicada em <strong>16 de setembro de 2026</strong>. Certificados na edição 2015 continuam válidos durante o prazo de transição definido pelo organismo certificador.</p>"
+  },
+  {
+   "pergunta": "Preciso recertificar na hora que saiu a 2026?",
+   "resposta": "<p>Não imediatamente. A transição é gradual. O organismo informa prazos; enquanto isso, alinhe documentação e evidências aos novos temas (cultura, ética, riscos e oportunidades, clima no contexto quando aplicável).</p>"
+  },
+  {
+   "pergunta": "Quais são as principais mudanças da ISO 9001:2026?",
+   "resposta": "<p>Cultura de qualidade e ética (5.1.1), separação de riscos e oportunidades (6), clima no contexto (4.1), infraestrutura em modelos híbridos (7.1.3) e orientações no Anexo A. Lista detalhada: <a href=\"/iso-9001-2026-as-6-principais-mudancas-da-fdis/\">seis mudanças da 2026</a>.</p>"
+  },
+  {
+   "pergunta": "A ISO 14001 também mudou em 2026?",
+   "resposta": "<p>Sim. A <strong>ISO 14001:2026</strong> foi publicada em <strong>15/04/2026</strong>, com reforço em ESG, clima, ciclo de vida, monitoramento digital e partes interessadas, além da cláusula 6.3. Transição de três anos desde certificados 2015. <a href=\"/guia-definitivo-das-mudancas-iso-2026/#novidades-iso-14001\">Novidades 14001</a> · <a href=\"/iso-14001/#versao\">versão e transição da ISO 14001</a>.</p>"
+  },
+  {
+   "pergunta": "Mudanças climáticas são obrigatórias na ISO 9001?",
+   "resposta": "<p>A norma exige que a organização <strong>determine</strong> se mudanças climáticas são relevantes no contexto (4.1), não que todo SGQ tenha o mesmo pacote de ações climáticas.</p>"
+  },
+  {
+   "pergunta": "Por onde começar a transição para a ISO 9001:2026?",
+   "resposta": "<p>Diagnóstico de gap, priorize liderança e cultura, riscos/oportunidades e evidências de operação. Método: <a href=\"/passo-a-passo-certificacao-iso-9001/\">passo a passo</a> e <a href=\"/iso-9001-requisitos-tudo-que-voce-precisa-saber/\">requisitos 4 a 10</a>.</p>"
+  },
+  {
+   "pergunta": "A ISO 9001:2015 ainda vale?",
+   "resposta": "<p>Sim. Certificados na ISO 9001:2015 continuam válidos durante a transição, que termina em <strong>30/09/2029</strong>. Até lá, a empresa precisa adequar o SGQ e passar pela auditoria de transição com a certificadora.</p>"
+  },
+  {
+   "pergunta": "Até quando posso fazer a primeira certificação na ISO 9001:2015?",
+   "resposta": "<p>Depois de <strong>31/03/2028</strong>, certificações iniciais só podem ser emitidas na ISO 9001:2026. Quem começa um projeto agora deve, sempre que a certificadora estiver pronta, implantar já na edição 2026. Prazos completos em <a href=\"/transicao-iso-9001-2026-prazos-cronograma-global-aci/\">transição ISO 9001:2026</a>.</p>"
+  },
+  {
+   "pergunta": "Onde comprar a ISO 9001:2026?",
+   "resposta": "<p>No Brasil, a ABNT vende a ABNT NBR ISO 9001:2026, em português, publicada em 13/10/2026. A ISO vende a versão internacional no próprio site. O blog e a Templum não vendem a norma.</p>"
+  },
+  {
+   "pergunta": "A ISO 9001:2026 em PDF é gratuita?",
+   "resposta": "<p>Não. A norma oficial é paga e protegida por direitos autorais. PDFs gratuitos que circulam são cópias não autorizadas ou rascunhos (DIS ou FDIS) que podem diferir do texto publicado, e a auditoria considera o texto oficial.</p>"
+  },
+  {
+   "pergunta": "A estrutura de cláusulas mudou na ISO 9001:2026?",
+   "resposta": "<p>Não. As cláusulas 4 a 10 continuam as mesmas. As mudanças estão no conteúdo de alguns requisitos (cultura e ética, riscos e oportunidades, gestão de mudanças, clima no contexto) e no Anexo A. Veja os <a href=\"/iso-9001-requisitos-tudo-que-voce-precisa-saber/\">requisitos da ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "Preciso renumerar os documentos para a ISO 9001:2026?",
+   "resposta": "<p>Não. Desde a edição 2015 a norma não exige que os documentos sigam a numeração ou os termos das cláusulas. O que muda é o conteúdo de alguns requisitos, como riscos e oportunidades e gestão de mudanças. <a href=\"#o-que-nao-muda\">O que não muda na 2026</a>.</p>"
+  },
+  {
+   "pergunta": "O que revisar primeiro no SGQ para a ISO 9001:2026?",
+   "resposta": "<p>Comece pela análise de contexto (clima em 4.1), pelo registro de riscos e oportunidades, agora tratados separadamente, e pelo fluxo de gestão de mudanças (6.3). Depois, defina como a direção demonstra cultura da qualidade e ética (5.1.1). <a href=\"#o-que-revisar\">Tabela cláusula por cláusula</a>.</p>"
+  },
+  {
+   "pergunta": "Quanto tempo leva a transição para a ISO 9001:2026?",
+   "resposta": "<p>Depende da maturidade do sistema e do calendário da certificadora. O ideal é fazer a análise de lacunas alguns meses antes da próxima auditoria de manutenção, ajustar o sistema e gerar evidência a tempo de a transição entrar nessa mesma visita, sempre antes de 30/09/2029.</p>"
+  }
+ ],
+ "published_at": "2025-08-07T19:22:14+00:00",
+ "tags": [
+  "ISO 9001",
+  "ISO 14001",
+  "ISO 9001:2026",
+  "revisão da norma",
+  "Nigel Croft"
+ ]
 }

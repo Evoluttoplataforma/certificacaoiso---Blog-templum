@@ -1,12 +1,12 @@
 {
  "title": "ISO 9001: o que é, requisitos e norma (2026)",
- "seo_title": "ISO 9001: o que é, requisitos e norma ABNT (2026)",
- "seo_description": "ISO 9001 explicada: o que é SGQ, requisitos 4 a 10, evidências de auditoria e transição 2026. Para certificar: passo a passo e quanto custa (links no artigo).",
- "tldr": "ISO 9001 é a norma de requisitos para sistema de gestão da qualidade (SGQ), adotada no Brasil como ABNT NBR ISO 9001. Este hub explica o que é a norma, requisitos 4 a 10, evidências de auditoria e transição 2026. Certificação é etapa aparte: organismo acreditado audita e emite certificado válido por três anos. Para certificar: passo a passo e quanto custa (links no topo).",
+ "tldr": "ISO 9001 é a norma internacional de requisitos para sistema de gestão da qualidade (SGQ), adotada no Brasil como ABNT NBR ISO 9001. Serve para padronizar a forma de trabalhar, tratar falhas pela causa e comprovar isso a clientes e editais. Os requisitos auditáveis estão nas cláusulas 4 a 10. A certificação é feita por organismo acreditado e vale três anos. A ISO 9001:2026 foi publicada em 16/09/2026 e a 2015 vale até 30/09/2029.",
+ "seo_title": "ISO 9001: o que é, para que serve e requisitos (guia 2026)",
+ "seo_description": "ISO 9001 é a norma de gestão da qualidade. Veja o que é, para que serve, a evidência que o auditor pede em cada requisito e o que muda na versão 2026.",
  "faq": [
   {
    "pergunta": "O que é certificação ISO 9001?",
-   "resposta": "<p>É a auditoria de um organismo acreditado que confirma o SGQ e emite o certificado (3 anos). Este hub explica a <strong>norma</strong>; o guia canônico de como certificar (7 etapas, prazo, custo) está em <a href=\"/passo-a-passo-certificacao-iso-9001/\">certificação ISO 9001: passo a passo</a>.</p>"
+   "resposta": "<p>É a auditoria de um organismo acreditado que confirma o SGQ e emite o certificado (3 anos). Este guia explica a <strong>norma</strong>; o passo a passo de como certificar (7 etapas, prazo, custo) está em <a href=\"/passo-a-passo-certificacao-iso-9001/\">certificação ISO 9001: passo a passo</a>.</p>"
   },
   {
    "pergunta": "NBR 9001 é a mesma coisa que ISO 9001?",
@@ -91,6 +91,42 @@
   {
    "pergunta": "Quem já é certificado precisa fazer alguma coisa agora?",
    "resposta": "<p>Não há urgência imediata, mas o relógio da transição já começou. As auditorias de manutenção são o momento natural de absorver as mudanças. O erro é deixar para a véspera: quanto mais maduro o sistema de gestão hoje, menor o esforço de adequação.</p>"
+  },
+  {
+   "pergunta": "O que significa ISO 9001?",
+   "resposta": "<p><strong>ISO</strong> é a sigla usada pela International Organization for Standardization, que publica normas internacionais. <strong>9001</strong> é o número da norma de requisitos para sistema de gestão da qualidade dentro da família ISO 9000. É a única norma dessa família que pode ser certificada.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre ISO 9000 e ISO 9001?",
+   "resposta": "<p>A <strong>ISO 9000</strong> traz os fundamentos e o vocabulário da gestão da qualidade. A <strong>ISO 9001</strong> traz os requisitos do sistema de gestão da qualidade e é a única da família que pode ser certificada. Quando um cliente pede \"ISO 9000\", na prática ele quer o certificado ISO 9001. <a href=\"#significado\">O que significa ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são os 7 princípios da ISO 9001?",
+   "resposta": "<p>Foco no cliente, liderança, engajamento das pessoas, abordagem de processo, melhoria, decisão baseada em evidência e gestão de relacionamento. Os princípios não são auditados, mas explicam a lógica de cada requisito. <a href=\"#principios\">Os sete princípios explicados</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são as 10 cláusulas da ISO 9001?",
+   "resposta": "<p>1 Escopo, 2 Referência normativa, 3 Termos e definições, 4 Contexto da organização, 5 Liderança, 6 Planejamento, 7 Apoio, 8 Operação, 9 Avaliação de desempenho e 10 Melhoria. Só as cláusulas 4 a 10 têm requisitos auditáveis. <a href=\"#requisitos\">O que o auditor pede em cada uma</a>.</p>"
+  },
+  {
+   "pergunta": "Para que serve a ISO 9001?",
+   "resposta": "<p>Serve para organizar a empresa em torno de processos, indicadores e responsabilidades, para que ela entregue sempre o que combinou com o cliente e trate falhas pela causa. Na prática, ajuda a vender para clientes e editais que exigem o certificado e reduz retrabalho.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre a ISO 9001:2015 e a ISO 9001:2026?",
+   "resposta": "<p>A estrutura de cláusulas 4 a 10 é a mesma. A 2026 reforça cultura da qualidade e ética, separa riscos de oportunidades e fortalece a gestão de mudanças. Certificados 2015 valem até 30/09/2029. Detalhes no <a href=\"/guia-definitivo-das-mudancas-iso-2026/\">guia da ISO 9001:2026</a>.</p>"
+  },
+  {
+   "pergunta": "Posso usar o selo ISO 9001 no meu produto?",
+   "resposta": "<p>Em geral, não da forma que sugira que o produto foi certificado, porque a ISO 9001 certifica o sistema de gestão. O selo pode ir em site, propostas e materiais institucionais, conforme o manual de uso de marca da certificadora. Consulte a certificadora antes de aplicar.</p>"
   }
+ ],
+ "published_at": "2023-03-31T12:53:00+00:00",
+ "tags": [
+  "ISO 9001",
+  "gestão da qualidade",
+  "SGQ",
+  "requisitos",
+  "certificação"
  ]
 }

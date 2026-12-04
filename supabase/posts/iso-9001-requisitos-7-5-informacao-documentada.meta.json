@@ -1,16 +1,16 @@
 {
  "title": "Requisito 7.5 da ISO 9001: informação documentada, item por item",
- "seo_title": "ISO 9001 requisito 7.5: informação documentada",
- "seo_description": "Requisito 7.5 da ISO 9001 (7.5.1, 7.5.2 e 7.5.3): o que documentar, controle de versão e o que o auditor pede. NCs comuns na prática.",
- "tldr": "O requisito 7.5 da ISO 9001 tem três partes: 7.5.1 diz que o sistema inclui o que a norma exige mais o que a empresa determinar necessário; 7.5.2 trata de criar e atualizar (identificação, formato e aprovação); 7.5.3 trata do controle (disponibilidade, distribuição, versão, proteção e preservação). É o requisito que substituiu \"procedimento documentado\" e \"registro\" por um termo só — e a mudança tirou a lista fechada de documentos e colocou no lugar uma decisão que a empresa precisa saber justificar.",
+ "tldr": "Informação documentada é o termo da ISO 9001 para documentos e registros que a empresa precisa controlar. O requisito 7.5 tem três partes: 7.5.1 diz que o sistema inclui o que a norma exige mais o que a empresa determinar necessário; 7.5.2 trata de criar e atualizar (identificação, formato e aprovação); 7.5.3 trata do controle (disponibilidade, distribuição, versão, proteção e preservação). A lista fechada de documentos acabou, e no lugar ficou uma decisão que a empresa precisa saber justificar.",
+ "seo_title": "Informação documentada ISO 9001: requisito 7.5 na prática",
+ "seo_description": "Informação documentada na ISO 9001: o que pedem os itens 7.5.1, 7.5.2 e 7.5.3, como controlar versão e registros e o que o auditor verifica no 7.5.",
  "faq": [
   {
    "pergunta": "O que é informação documentada na ISO 9001?",
-   "resposta": "<p>É o termo que a versão 2015 criou para substituir \"documento\", \"procedimento documentado\", \"registro\" e \"manual\" — todos passaram a ser a mesma coisa aos olhos da norma.</p><p>A mudança não foi só de vocabulário: junto com ela caiu a lista fechada de documentos obrigatórios, e a decisão sobre o que documentar passou para a empresa, com a exigência de que a decisão seja justificável pelo risco, pela complexidade dos processos e pela competência das pessoas.</p>"
+   "resposta": "<p>É o termo que a versão 2015 criou para substituir \"documento\", \"procedimento documentado\", \"registro\" e \"manual\": todos passaram a ser a mesma coisa aos olhos da norma.</p><p>A mudança foi além do vocabulário: junto com ela caiu a lista fechada de documentos obrigatórios, e a decisão sobre o que documentar passou para a empresa, com a exigência de que a decisão seja justificável pelo risco, pela complexidade dos processos e pela competência das pessoas.</p>"
   },
   {
    "pergunta": "O requisito 7.5 exige controle de versão?",
-   "resposta": "<p>Sim. O 7.5.3.2 pede explicitamente \"controle de alterações (por exemplo, controle de versão)\". O que ele não define é o formato: pode ser número de revisão, data, histórico no sistema ou controle do próprio repositório.</p><p>O que precisa ser possível é responder, olhando o documento em uso, se aquela é a versão vigente — e é isso que o auditor verifica no posto de trabalho, não na sala da qualidade.</p>"
+   "resposta": "<p>Sim. O 7.5.3.2 pede explicitamente \"controle de alterações (por exemplo, controle de versão)\". O que ele não define é o formato: pode ser número de revisão, data, histórico no sistema ou controle do próprio repositório.</p><p>O que precisa ser possível é responder, olhando o documento em uso, se aquela é a versão vigente. É isso que o auditor verifica no posto de trabalho, e não na sala da qualidade.</p>"
   },
   {
    "pergunta": "A norma ISO 9001 que eu comprei precisa estar no controle de documentos?",
@@ -18,7 +18,25 @@
   },
   {
    "pergunta": "Preciso de um procedimento para atender o 7.5?",
-   "resposta": "<p>Não. O 7.5 não exige procedimento documentado — nem ele, nem nenhum outro requisito da versão 2015.</p><p>O que precisa existir é o controle funcionando: versão identificável, disponibilidade onde a informação é usada, proteção, recuperabilidade e critério de retenção. Se o seu sistema (ou até uma planilha bem feita) entrega isso, o requisito está atendido sem um único procedimento escrito.</p>"
+   "resposta": "<p>Não. O 7.5 não exige procedimento documentado, e nenhum outro requisito da versão 2015 exige.</p><p>O que precisa existir é o controle funcionando: versão identificável, disponibilidade onde a informação é usada, proteção, recuperabilidade e critério de retenção. Se o seu sistema (ou até uma planilha bem feita) entrega isso, o requisito está atendido sem um único procedimento escrito.</p>"
+  },
+  {
+   "pergunta": "O que pede o requisito 7.5.2 da ISO 9001?",
+   "resposta": "<p>O 7.5.2 pede três coisas ao criar ou atualizar informação documentada: identificação (título, data, autor ou código), formato e meio adequados (papel, eletrônico, vídeo, foto) e análise e aprovação por alguém competente. Ele não exige assinatura, cabeçalho padrão nem matriz de revisões.</p>"
+  },
+  {
+   "pergunta": "O que é controle de informação documentada na ISO 9001:2015?",
+   "resposta": "<p>É o conjunto de regras do 7.5.3 para garantir que a informação certa esteja disponível na versão vigente, protegida, recuperável e guardada pelo prazo definido. Inclui também os documentos de origem externa, como a própria norma e a legislação aplicável. Para montar isso na prática, veja <a href=\"/controle-de-documentos/\">como fazer o controle de documentos</a>.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre manter e reter informação documentada?",
+   "resposta": "<p>Manter é a linguagem da norma para documentos que orientam o trabalho e são revisados, como procedimentos e instruções. Reter é a linguagem para registros, que provam que algo foi feito e precisam ser protegidos contra alteração. A diferença em detalhe está em <a href=\"/controle-de-documentos-na-iso-9001/\">controle de documentos e registros na ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "Quais informações documentadas a ISO 9001 exige?",
+   "resposta": "<p>Manter: escopo do sistema (4.3), informação para apoiar a operação dos processos (4.4), política da qualidade (5.2) e objetivos da qualidade (6.2). Reter: evidências como competência (7.2), avaliação de fornecedores (8.4.1), liberação de produtos e serviços (8.6), saídas não conformes (8.7.2), auditoria interna (9.2.2), análise crítica pela direção (9.3.3) e ações corretivas (10.2.2), entre outros. O resto a empresa decide pelo risco e pela complexidade.</p>"
   }
- ]
+ ],
+ "published_at": "2018-03-20T14:17:28+00:00",
+ "tags": []
 }

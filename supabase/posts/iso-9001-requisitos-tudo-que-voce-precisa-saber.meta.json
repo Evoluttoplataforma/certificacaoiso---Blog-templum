@@ -1,32 +1,63 @@
 {
-  "title": "Requisitos da ISO 9001: cláusulas 4 a 10 explicadas",
-  "seo_title": "Requisitos da ISO 9001: cláusulas 4 a 10 explicadas",
-  "seo_description": "Requisitos da ISO 9001 (cláusulas 4 a 10): o que cada item exige, o que é auditável, exclusões e o que muda com a ISO 9001:2026.",
-  "tldr": "Os requisitos auditáveis da ISO 9001 estão nas cláusulas 4 a 10. Não há manual obrigatório como na 2008. Exclusões precisam de justificativa documentada. A revisão 2026 mantém a estrutura e reforça cultura, ética e riscos. Guia: hub ISO 9001, passo a passo e quanto custa.",
-  "faq": [
-    {
-      "pergunta": "Quais são os requisitos da ISO 9001?",
-      "resposta": "<p>Os requisitos auditáveis estão nas cláusulas <strong>4 a 10</strong>: contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria. As cláusulas 1 a 3 não contêm requisitos.</p>"
-    },
-    {
-      "pergunta": "A ISO 9001 exige manual da qualidade?",
-      "resposta": "<p>Não na versão 2015 (e na lógica da 2026). A exigência de manual e de seis procedimentos obrigatórios era da 2008. Hoje vale <strong>informação documentada</strong>: a empresa define o que precisa manter para o sistema funcionar.</p>"
-    },
-    {
-      "pergunta": "Todos os requisitos são obrigatórios?",
-      "resposta": "<p>Todos se aplicam, mas a norma permite justificar a não aplicabilidade quando o item não faz sentido no escopo (caso clássico: 8.3 projeto e desenvolvimento). A justificativa precisa estar documentada e não pode afetar a capacidade de entregar conforme.</p>"
-    },
-    {
-      "pergunta": "Qual requisito mais gera achado na auditoria?",
-      "resposta": "<p>Em volume, a cláusula <strong>8 (operação)</strong>. Em gravidade, falhas de <strong>liderança (5)</strong> e de <strong>avaliação de desempenho (9)</strong> quando indicadores existem sem análise.</p>"
-    },
-    {
-      "pergunta": "Preciso implementar na ordem numérica?",
-      "resposta": "<p>Não. A numeração organiza a norma, não o cronograma. Na prática: contexto e processos (4), liderança (5), riscos e objetivos (6), operação (8), depois avaliação (9) e melhoria (10).</p>"
-    },
-    {
-      "pergunta": "A ISO 9001:2026 muda os requisitos 4 a 10?",
-      "resposta": "<p>A estrutura de alto nível permanece. O conteúdo de alguns temas se reforça (cultura, ética, riscos e oportunidades). Detalhe em <a href=\"/guia-definitivo-das-mudancas-iso-2026/\">guia da ISO 9001:2026</a>.</p>"
-    }
-  ]
+ "title": "Requisitos da ISO 9001: cláusulas 4 a 10 explicadas",
+ "tldr": "Os requisitos auditáveis da ISO 9001 estão nas cláusulas 4 a 10: contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria. Não há manual obrigatório como na 2008. Requisitos legais aplicáveis aparecem em 5.1.2, 8.2.2, 8.3.3 e 8.5.5. O auditor compara evidências (entrevista, observação e registros) com os critérios de auditoria. A revisão 2026 mantém a estrutura e reforça cultura, ética, riscos e mudanças.",
+ "seo_title": "Requisitos da ISO 9001: as cláusulas 4 a 10 com exemplos",
+ "seo_description": "Requisitos da ISO 9001 explicados cláusula por cláusula, com exemplos práticos, documentos obrigatórios, requisitos legais e o que o auditor verifica.",
+ "faq": [
+  {
+   "pergunta": "Quais são os requisitos da ISO 9001?",
+   "resposta": "<p>Os requisitos auditáveis estão nas cláusulas <strong>4 a 10</strong>: contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria. As cláusulas 1 a 3 não contêm requisitos.</p>"
+  },
+  {
+   "pergunta": "A ISO 9001 exige manual da qualidade?",
+   "resposta": "<p>Não na versão 2015 (e na lógica da 2026). A exigência de manual e de seis procedimentos obrigatórios era da 2008. Hoje vale <strong>informação documentada</strong>: a empresa define o que precisa manter para o sistema funcionar.</p>"
+  },
+  {
+   "pergunta": "Quais documentos são obrigatórios na ISO 9001?",
+   "resposta": "<p>A norma pede que se mantenham o escopo do SGQ, a política e os objetivos da qualidade, além de registros como competência, avaliação de fornecedores, resultados de indicadores, auditoria interna, análise crítica pela direção e ações corretivas. O restante a empresa define conforme a necessidade dos processos. Veja a lista completa na seção de documentos deste guia.</p>"
+  },
+  {
+   "pergunta": "Todos os requisitos são obrigatórios?",
+   "resposta": "<p>Todos se aplicam, mas a norma permite justificar a não aplicabilidade quando o item não faz sentido no escopo (caso clássico: 8.3 projeto e desenvolvimento). A justificativa precisa estar documentada e não pode afetar a capacidade de entregar conforme.</p>"
+  },
+  {
+   "pergunta": "Qual requisito mais gera achado na auditoria?",
+   "resposta": "<p>Em volume, a cláusula <strong>8 (operação)</strong>. Em gravidade, falhas de <strong>liderança (5)</strong> e de <strong>avaliação de desempenho (9)</strong> quando indicadores existem sem análise.</p>"
+  },
+  {
+   "pergunta": "Preciso implementar na ordem numérica?",
+   "resposta": "<p>Não. A numeração organiza a norma, não o cronograma. Na prática: contexto e processos (4), liderança (5), riscos e objetivos (6), operação (8), depois avaliação (9) e melhoria (10).</p>"
+  },
+  {
+   "pergunta": "A ISO 9001:2026 muda os requisitos 4 a 10?",
+   "resposta": "<p>A estrutura de alto nível permanece. O conteúdo de alguns temas se reforça (cultura, ética, riscos e oportunidades). Detalhe em <a href=\"/guia-definitivo-das-mudancas-iso-2026/\">guia da ISO 9001:2026</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são as cláusulas da ISO 9001?",
+   "resposta": "<p>A norma tem 10 cláusulas. As cláusulas 1 a 3 (escopo, referências normativas e termos) não têm requisitos. As cláusulas 4 a 10 trazem os requisitos auditáveis: contexto da organização, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria.</p>"
+  },
+  {
+   "pergunta": "O que são requisitos legais na ISO 9001?",
+   "resposta": "<p>São as leis e regras obrigatórias que se aplicam aos produtos e serviços da empresa, chamadas na norma de requisitos estatutários e regulamentares. Eles aparecem em itens como 5.1.2, 8.2.2, 8.3.3 e 8.5.5. Uma lista dos requisitos aplicáveis, com responsável e evidência de atendimento, é a forma mais prática de mostrar controle ao auditor.</p>"
+  },
+  {
+   "pergunta": "O que são critérios de auditoria na ISO 9001?",
+   "resposta": "<p>São as referências com as quais o auditor compara as evidências: os requisitos da norma, a informação documentada da empresa, os requisitos legais aplicáveis e os acordados com clientes. Quando a evidência não atende ao critério, é registrada uma não conformidade.</p>"
+  },
+  {
+   "pergunta": "Como o auditor verifica os requisitos da ISO 9001?",
+   "resposta": "<p>Por entrevista com quem executa, observação das atividades e análise de registros, sempre por amostragem. Na certificação, o organismo acreditado faz isso em duas fases: estágio 1 (prontidão) e estágio 2 (funcionamento). Veja <a href=\"/como-funciona-certificacao-iso-9001/\">como funciona a certificação ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são os 7 princípios da gestão da qualidade?",
+   "resposta": "<p>Foco no cliente, liderança, engajamento das pessoas, abordagem de processo, melhoria, tomada de decisão baseada em evidência e gestão de relacionamento. Eles estão descritos na ISO 9000 e explicam a lógica dos requisitos, mas não são auditados como requisitos.</p>"
+  }
+ ],
+ "published_at": "2024-06-13T15:13:41+00:00",
+ "tags": [
+  "ISO 9001",
+  "requisitos",
+  "SGQ",
+  "gestão da qualidade"
+ ]
 }

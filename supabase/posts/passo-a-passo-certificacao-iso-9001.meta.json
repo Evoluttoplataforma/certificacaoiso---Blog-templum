@@ -1,8 +1,8 @@
 {
- "title": "Certificação ISO 9001: passo a passo, prazo e custo",
- "seo_title": "Certificação ISO 9001: passo a passo, prazo e custo (BR)",
- "seo_description": "Certificação ISO 9001 no Brasil: 7 etapas, organismo Inmetro, prazo, custo e diferença entre consultoria e certificadora. Página canônica para certificar.",
- "tldr": "A certificação ISO 9001 é a auditoria de um organismo acreditado que confirma o SGQ e emite o certificado (3 anos). Este é o guia canônico: 7 etapas, prazo, custo e papéis. Norma e requisitos ficam no hub ISO 9001; orçamento detalhado em quanto custa; implantação com a Templum na consultoria.",
+ "title": "Como obter a certificação ISO 9001: passo a passo, prazo e custo",
+ "tldr": "Para obter a certificação ISO 9001, a empresa implanta o SGQ, opera o sistema gerando registros, faz auditoria interna e análise pela direção e contrata um organismo acreditado pelo Inmetro/Cgcre, que audita nos estágios 1 e 2 e emite o certificado, válido por 3 anos. Este guia mostra as 7 etapas, o prazo médio (6 a 12 meses), quem pode certificar e como encontrar e conferir a certificadora; o custo está em quanto custa a certificação ISO 9001.",
+ "seo_title": "Como obter a certificação ISO 9001: passo a passo em 7 etapas",
+ "seo_description": "Como obter a certificação ISO 9001: as 7 etapas da implantação à auditoria do organismo acreditado, prazo médio e como achar e conferir a certificadora.",
  "faq": [
   {
    "pergunta": "Qual é o passo a passo da certificação ISO 9001?",
@@ -18,7 +18,7 @@
   },
   {
    "pergunta": "Quanto custa a certificação ISO 9001?",
-   "resposta": "<p>Implantação, auditoria do organismo e manutenção no ciclo de três anos. Faixas em <a href=\"/quanto-custa-iso-9001/\">quanto custa a ISO 9001</a>.</p>"
+   "resposta": "<p>Some implantação, auditoria do organismo e manutenção no ciclo de três anos. O valor depende do porte, das unidades e processos no escopo e da maturidade do SGQ. Veja o que entra na conta em <a href=\"/quanto-custa-iso-9001/\">quanto custa a certificação ISO 9001</a>.</p>"
   },
   {
    "pergunta": "Quem emite o certificado ISO 9001?",
@@ -31,6 +31,42 @@
   {
    "pergunta": "A ISO 9001:2026 muda o passo a passo?",
    "resposta": "<p>A sequência permanece; o conteúdo do SGQ acompanha a edição vigente. Veja <a href=\"/iso-9001-2026-as-6-principais-mudancas-da-fdis/\">as 6 principais mudanças da ISO 9001:2026</a>, o <a href=\"/guia-definitivo-das-mudancas-iso-2026/\">guia prático</a> e a <a href=\"#iso-9001-2026\">seção neste artigo</a>.</p>"
+  },
+  {
+   "pergunta": "Como obter a certificação ISO 9001 no Brasil?",
+   "resposta": "<p>Implante o SGQ com base nos requisitos 4 a 10, opere o sistema gerando registros e faça auditoria interna e análise pela direção. Depois contrate um organismo certificador acreditado pela Cgcre/Inmetro, que audita nos estágios 1 e 2 e emite o certificado. <a href=\"#como-obter-certificacao-brasil\">Detalhe para o Brasil</a>.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre implantação e certificação ISO 9001?",
+   "resposta": "<p>Implantação (ou implementação) é o trabalho da empresa para colocar o SGQ em funcionamento, com ou sem consultoria. Certificação é a auditoria do organismo acreditado que confirma que esse sistema atende à norma e emite o certificado. <a href=\"#implantacao-ou-implementacao\">Veja a explicação no 5º passo</a>.</p>"
+  },
+  {
+   "pergunta": "Quanto tempo vale o certificado ISO 9001?",
+   "resposta": "<p>Três anos. Nesse período o organismo certificador faz auditorias de manutenção, normalmente anuais, e ao fim do ciclo acontece a recertificação. <a href=\"#contrate\">Veja o 7º passo</a>.</p>"
+  },
+  {
+   "pergunta": "Ainda dá para fazer a certificação ISO 9001:2015?",
+   "resposta": "<p>A ISO 9001:2015 segue válida durante a transição, e os certificados nessa versão valem até 30/09/2029. Pelo cronograma de transição, certificações iniciais passam a ser só na 2026 depois de 31/03/2028. Quem começa agora deve combinar a versão com o organismo e implantar já de olho na 2026. <a href=\"#certificacao-iso-9001-2015\">Detalhe neste guia</a>.</p>"
+  },
+  {
+   "pergunta": "Quem pode ter a certificação ISO 9001?",
+   "resposta": "<p>Qualquer organização, de qualquer porte ou setor, pública ou privada. O que muda é o escopo: quais produtos, serviços e unidades entram no certificado. Micro e pequenas empresas também certificam, com um sistema proporcional ao tamanho. <a href=\"#quem-pode-certificar\">Veja quem pode certificar</a>.</p>"
+  },
+  {
+   "pergunta": "Como encontrar um organismo certificador acreditado?",
+   "resposta": "<p>Consulte no site do Inmetro a relação de organismos acreditados pela Cgcre para sistemas de gestão da qualidade e confira se o escopo cobre o seu setor. Peça proposta a dois ou três e compare o ciclo completo de três anos. <a href=\"#encontrar-certificadora\">Como encontrar a certificadora</a>.</p>"
+  },
+  {
+   "pergunta": "Como verificar se um certificado ISO 9001 é válido?",
+   "resposta": "<p>Certificados emitidos no Brasil por organismos acreditados pelo Inmetro podem ser conferidos na base Certifiq, do próprio Inmetro. Vale tanto para o seu certificado quanto para o de um fornecedor. <a href=\"#encontrar-certificadora\">Veja o passo a passo</a>.</p>"
   }
+ ],
+ "published_at": "2024-04-05T10:36:40+00:00",
+ "tags": [
+  "ISO 9001",
+  "certificação",
+  "auditoria",
+  "SGQ",
+  "implantação"
  ]
 }

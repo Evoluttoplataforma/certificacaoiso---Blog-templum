@@ -1,56 +1,82 @@
 {
-  "title": "Consultoria ISO 9001: quando vale contratar",
-  "seo_title": "Consultoria ISO 9001: quando contratar, custo e como escolher",
-  "seo_description": "Quando contratar consultoria ISO 9001: diagnóstico, o que a consultoria faz, custos e como escolher. Certificado só o organismo emite.",
-  "tldr": "Contrate consultoria ISO 9001 quando falta domínio interno, o prazo aperta ou o risco de retrabalho no estágio 2 é alto. A consultoria implanta o SGQ e prepara a auditoria interna; o certificado sai de organismo acreditado, contrato separado. Projetos podem ser remotos ou em fases. Compare propostas no hub como escolher consultoria ISO.",
-  "faq": [
-    {
-      "pergunta": "Quando contratar consultoria ISO 9001?",
-      "resposta": "<p>Quando a equipe não domina a norma na prática, o prazo do cliente ou do edital aperta, ou o custo de errar no estágio 2 supera o da implantação assistida. Com gente experiente em SGQ e tempo, dá para implantar internamente. Detalhe no artigo: <a href=\"/consultoria-iso-9001/#deo-qa-cons9001-quando\">quando contratar</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 9001 ajuda na certificação?",
-      "resposta": "<p>Sim: acelera implantação, auditoria interna e preparação para estágios 1 e 2. O certificado só o organismo acreditado emite. <a href=\"/passo-a-passo-certificacao-iso-9001/\">Passo a passo da certificação ISO 9001</a>.</p>"
-    },
-    {
-      "pergunta": "O que uma consultoria ISO 9001 faz?",
-      "resposta": "<p>Diagnóstico, desenho de processos, apoio à documentação necessária, preparação da equipe, auditoria interna assistida e preparação para o organismo. O trabalho do dia a dia (evidência, operação) continua da empresa.</p>"
-    },
-    {
-      "pergunta": "A consultoria emite o certificado ISO 9001?",
-      "resposta": "<p>Não. Por imparcialidade, quem consulta não pode certificar a mesma empresa no mesmo ciclo. O certificado sai de um organismo acreditado.</p>"
-    },
-    {
-      "pergunta": "Quanto custa a consultoria ISO 9001?",
-      "resposta": "<p>Depende de porte, escopo e prazo. Veja a lógica completa da conta (incluindo organismo) em <a href=\"/quanto-custa-iso-9001/\">quanto custa a ISO 9001</a>.</p>"
-    },
-    {
-      "pergunta": "A Templum garante a certificação?",
-      "resposta": "<p>Quando aplicável, a garantia de 200% é <strong>condicionada ao cumprimento do método em contrato</strong>. Não é promessa absoluta fora das condições acordadas.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 9001 atende 100% online?",
-      "resposta": "<p>Sim, muitos projetos usam reuniões por vídeo, mapeamento digital e plataforma de gestão. A empresa precisa gerar evidência na operação e participar da auditoria interna. Detalhes de modelos em <a href=\"/quanto-custa-iso-9001/\">quanto custa a ISO 9001</a>.</p>"
-    },
-    {
-      "pergunta": "A consultoria cuida de todo o processo até a auditoria externa?",
-      "resposta": "<p>Cuida da <strong>implantação</strong> e da preparação (incluindo auditoria interna assistida). A auditoria de certificação é do organismo acreditado, contratado à parte. Veja as etapas em <a href=\"/passo-a-passo-certificacao-iso-9001/\">passo a passo da certificação</a>.</p>"
-    },
-    {
-      "pergunta": "Como comparar consultorias ISO 9001?",
-      "resposta": "<p>Use as perguntas do hub <a href=\"/como-escolher-consultoria-iso/\">como escolher consultoria ISO</a>: separação consultoria/certificadora, auditoria interna, horas internas, setor e pós-certificação.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 9001 para reduzir atrasos e melhorar prazo de entrega?",
-      "resposta": "<p>Sim, com controles de cronograma, responsáveis e indicadores de cumprimento. Veja <a href=\"/consultoria-iso-9001/#operacao\">operacao na consultoria ISO 9001</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 9001 para reclamações e erros operacionais?",
-      "resposta": "<p>Foco em registro de reclamação, ação corretiva e eficácia (10.2), além de pós-venda. Mesmo bloco operacional em <a href=\"/consultoria-iso-9001/#operacao\">consultoria ISO 9001</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 9001 para equipe enxuta?",
-      "resposta": "<p>Escopo proporcional e priorização de processos críticos. PME remota: <a href=\"/consultoria-iso-9001-pme-remota/\">consultoria ISO 9001 para PME remota</a>.</p>"
-    }
-  ]
+ "title": "Consultoria ISO 9001: quando vale contratar",
+ "tldr": "Consultoria ISO 9001 é o apoio para implantar o SGQ e preparar a empresa para os estágios 1 e 2 da certificação. Vale contratar quando falta domínio interno, o prazo aperta ou o risco de retrabalho é alto. O certificado sai de organismo acreditado, em contrato separado. O trabalho pode ser presencial, online ou em fases; para comparar propostas, veja como escolher consultoria ISO.",
+ "seo_title": "Consultoria ISO 9001: quando contratar e como escolher",
+ "seo_description": "Consultoria ISO 9001: quando vale contratar, como comparar os formatos online, presencial e híbrido, sinais de alerta e o que fica com a certificadora.",
+ "faq": [
+  {
+   "pergunta": "Quando contratar consultoria ISO 9001?",
+   "resposta": "<p>Quando a equipe não domina a norma na prática, o prazo do cliente ou do edital aperta, ou o custo de errar no estágio 2 supera o da implantação assistida. Com gente experiente em SGQ e tempo, dá para implantar internamente. Detalhe no artigo: <a href=\"/consultoria-iso-9001/#deo-qa-cons9001-quando\">quando contratar</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 9001 ajuda na certificação?",
+   "resposta": "<p>Sim: acelera implantação, auditoria interna e preparação para estágios 1 e 2. O certificado só o organismo acreditado emite. <a href=\"/passo-a-passo-certificacao-iso-9001/\">Passo a passo da certificação ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "O que uma consultoria ISO 9001 faz?",
+   "resposta": "<p>Diagnóstico, desenho de processos, apoio à documentação necessária, preparação da equipe, auditoria interna assistida e preparação para o organismo. O trabalho do dia a dia (evidência, operação) continua da empresa.</p>"
+  },
+  {
+   "pergunta": "A consultoria emite o certificado ISO 9001?",
+   "resposta": "<p>Não. Por imparcialidade, quem consulta não pode certificar a mesma empresa no mesmo ciclo. O certificado sai de um organismo acreditado.</p>"
+  },
+  {
+   "pergunta": "Quanto custa a consultoria ISO 9001?",
+   "resposta": "<p>Depende de porte, escopo e prazo. Veja a lógica completa da conta (incluindo organismo) em <a href=\"/quanto-custa-iso-9001/\">quanto custa a ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "A Templum garante a certificação?",
+   "resposta": "<p>Quando aplicável, a garantia de 200% é <strong>condicionada ao cumprimento do método acordado em contrato</strong>. As condições exatas estão na proposta.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 9001 atende 100% online?",
+   "resposta": "<p>Sim, muitos projetos usam reuniões por vídeo, mapeamento digital e plataforma de gestão. A empresa precisa gerar evidência na operação e participar da auditoria interna. Veja <a href=\"/consultoria-iso-9001/#consultoria-online\">como funciona a consultoria ISO 9001 online</a>.</p>"
+  },
+  {
+   "pergunta": "A consultoria cuida de todo o processo até a auditoria externa?",
+   "resposta": "<p>Cuida da <strong>implantação</strong> e da preparação (incluindo auditoria interna assistida). A auditoria de certificação é do organismo acreditado, contratado à parte. Veja as etapas em <a href=\"/passo-a-passo-certificacao-iso-9001/\">passo a passo da certificação</a>.</p>"
+  },
+  {
+   "pergunta": "Como comparar consultorias ISO 9001?",
+   "resposta": "<p>Use as perguntas do guia <a href=\"/como-escolher-consultoria-iso/\">como escolher consultoria ISO</a>: separação consultoria/certificadora, auditoria interna, horas internas, setor e pós-certificação.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 9001 para reduzir atrasos e melhorar prazo de entrega?",
+   "resposta": "<p>Sim, com controles de cronograma, responsáveis e indicadores de cumprimento. Veja <a href=\"/consultoria-iso-9001/#operacao\">operação na consultoria ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 9001 para reclamações e erros operacionais?",
+   "resposta": "<p>Foco em registro de reclamação, ação corretiva e eficácia (10.2), além de pós-venda. Mesmo bloco operacional em <a href=\"/consultoria-iso-9001/#operacao\">consultoria ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 9001 para equipe enxuta?",
+   "resposta": "<p>Escopo proporcional e priorização de processos críticos. PME remota: <a href=\"/consultoria-iso-9001-pme-remota/\">consultoria ISO 9001 para PME remota</a>.</p>"
+  },
+  {
+   "pergunta": "O que é consultoria ISO 9001?",
+   "resposta": "<p>É o apoio especializado para implantar o sistema de gestão da qualidade e preparar a empresa para a auditoria de certificação. Inclui diagnóstico, mapeamento de processos, treinamento, auditoria interna assistida e preparação para os estágios 1 e 2. O certificado é emitido por um organismo acreditado, contratado à parte.</p>"
+  },
+  {
+   "pergunta": "Quanto tempo leva uma consultoria para certificação ISO 9001?",
+   "resposta": "<p>Em média, de 6 a 12 meses até a auditoria de certificação, conforme porte, maturidade e disponibilidade da equipe. O que mais alonga o prazo é gerar evidência da operação antes do estágio 2. <a href=\"/passo-a-passo-certificacao-iso-9001/#prazo-custo\">Prazo no passo a passo da certificação</a>.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre consultor ISO 9001 e auditor do organismo certificador?",
+   "resposta": "<p>O consultor ajuda a empresa a implantar o SGQ e a se preparar. O auditor do organismo certificador avalia, de forma independente, se o sistema atende à norma. Por imparcialidade, quem prestou consultoria não pode certificar a mesma empresa no mesmo ciclo.</p>"
+  },
+  {
+   "pergunta": "Preciso preparar a empresa antes de contratar consultoria ISO 9001?",
+   "resposta": "<p>Não é preciso ter nada pronto. Ajuda separar o que já existe (procedimentos, planilhas, indicadores, exigências do cliente) e indicar quem será o responsável interno. O diagnóstico parte do estado atual da empresa.</p>"
+  },
+  {
+   "pergunta": "Qual formato de consultoria ISO 9001 escolher: online, presencial ou híbrido?",
+   "resposta": "<p>Online funciona bem para uma ou poucas unidades e rotinas digitais. Presencial ou híbrido faz sentido em processos fabris complexos ou com várias unidades e obras. <a href=\"/consultoria-iso-9001/#modalidades\">Compare os formatos</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são os sinais de alerta ao contratar consultoria ISO 9001?",
+   "resposta": "<p>Promessa de certificado sem condição escrita, pacote de consultoria e certificado do mesmo grupo, proposta sem diagnóstico e kit de documentos prontos. <a href=\"/consultoria-iso-9001/#sinais-de-alerta\">Veja a lista completa</a>.</p>"
+  }
+ ],
+ "published_at": "2025-01-03T17:23:07+00:00",
+ "tags": []
 }
