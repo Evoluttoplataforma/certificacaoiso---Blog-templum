@@ -1,132 +1,136 @@
 {
- "title": "ISO 9001: o que é, requisitos e norma (2026)",
- "tldr": "ISO 9001 é a norma internacional de requisitos para sistema de gestão da qualidade (SGQ), adotada no Brasil como ABNT NBR ISO 9001. Serve para padronizar a forma de trabalhar, tratar falhas pela causa e comprovar isso a clientes e editais. Os requisitos auditáveis estão nas cláusulas 4 a 10. A certificação é feita por organismo acreditado e vale três anos. A ISO 9001:2026 foi publicada em 16/09/2026 e a 2015 vale até 30/09/2029.",
- "seo_title": "ISO 9001: o que é, para que serve e requisitos (guia 2026)",
- "seo_description": "ISO 9001 é a norma de gestão da qualidade. Veja o que é, para que serve, a evidência que o auditor pede em cada requisito e o que muda na versão 2026.",
- "faq": [
-  {
-   "pergunta": "O que é certificação ISO 9001?",
-   "resposta": "<p>É a auditoria de um organismo acreditado que confirma o SGQ e emite o certificado (3 anos). Este guia explica a <strong>norma</strong>; o passo a passo de como certificar (7 etapas, prazo, custo) está em <a href=\"/passo-a-passo-certificacao-iso-9001/\">certificação ISO 9001: passo a passo</a>.</p>"
-  },
-  {
-   "pergunta": "NBR 9001 é a mesma coisa que ISO 9001?",
-   "resposta": "<p>Sim, no sentido prático para empresas no Brasil. A <strong>ABNT NBR ISO 9001</strong> é a adoção brasileira da norma internacional <strong>ISO 9001</strong>: os requisitos do SGQ são os mesmos. Editais e formulários de fornecedor costumam citar ISO 9001, NBR 9001 ou certificação ISO 9001 como a mesma exigência de sistema de gestão da qualidade.</p>\n<p>O certificado é emitido após auditoria de organismo acreditado, independentemente do nome que apareça no edital. <a href=\"#o-que-e\">O que é a norma</a>.</p>"
-  },
-  {
-   "pergunta": "O que é uma certificadora ISO 9001?",
-   "resposta": "<p>Uma <strong>certificadora ISO 9001</strong> (organismo de certificação, OCP) é a empresa independente que conduz a auditoria de certificação e emite o certificado. No Brasil, o organismo precisa estar acreditado pelo <strong>Inmetro</strong> para o escopo de sistemas de gestão da qualidade.</p>\n<p>Certificadora audita e certifica; <strong>consultoria</strong> ajuda a implantar o SGQ. Pelas regras de acreditação, quem consultou não pode certificar a mesma empresa. A Templum é consultoria. <a href=\"#certificadoras\">Quem certifica no Brasil</a>.</p>"
-  },
-  {
-   "pergunta": "Meu cliente aceita \"em implantação\" no lugar do certificado?",
-   "resposta": "<p>Com frequência, sim — desde que a declaração traga três informações: o <strong>escopo</strong> que será certificado, o <strong>organismo certificador contratado</strong> e a <strong>data da auditoria</strong>. O que comprador nenhum aceita é \"estamos avaliando\". A diferença entre as duas respostas é a existência de uma data.</p>\n<p>Não existe certificado provisório, nem certificado emitido por consultoria. Quem oferece isso está criando um problema seu para depois. <a href=\"#exigencia\">Veja o que fazer quando a exigência chega</a>.</p>"
-  },
-  {
-   "pergunta": "Um edital pode exigir ISO 9001 para habilitação?",
-   "resposta": "<p>Como requisito de <strong>habilitação</strong>, a exigência é questionável. O Acórdão 1065/2024-TCU-Plenário registra que exigir, como condição de habilitação, certificados de qualidade acreditados \"afronta a Lei 14.133/2021\" — ou seja, cabe impugnação, e a empresa não fica de fora por ainda não ter o certificado.</p>\n<p>Já quando a certificação <strong>pontua</strong> a proposta técnica, a exigência é legítima. Aí ter o certificado é vantagem direta contra quem não tem.</p>"
-  },
-  {
-   "pergunta": "Quanto custa a ISO 9001 para uma empresa de 10 funcionários?",
-   "resposta": "<p>Na Templum, a implantação para empresas de até 10 funcionários parte de <strong>R$ 2.000 por mês em um plano de 6 meses</strong> — cerca de R$ 12.000 no total. De 10 a 50 funcionários, parte de R$ 3.000 por mês em 12 meses; acima de 50, de R$ 3.500.</p>\n<p>A isso se soma uma segunda conta, paga direto ao organismo certificador: a auditoria de certificação, cobrada por dias de auditoria e renovada nas manutenções anuais e na recertificação a cada três anos. <a href=\"#custo\">Veja as duas contas em detalhe</a>.</p>"
-  },
-  {
-   "pergunta": "Consigo certificar a ISO 9001 em 3 meses?",
-   "resposta": "<p>Não. E o motivo não é burocracia: em cinco das sete cláusulas auditáveis, a evidência que o auditor pede envolve <strong>histórico</strong> — indicador com série, auditoria interna realizada, análise crítica feita, ação corretiva com eficácia verificada. Sistema montado no mês anterior não tem o que mostrar na fase 2.</p>\n<p>O piso realista entre a decisão e o certificado na mão é da ordem de sete meses para empresa pequena e de um ano para empresa média. Em 90 dias, o que se entrega é a declaração de implantação com auditoria agendada.</p>"
-  },
-  {
-   "pergunta": "Preciso de consultoria para certificar na ISO 9001?",
-   "resposta": "<p>Não é obrigatório: a norma não exige consultoria, e há empresas que implantam com equipe interna. O que decide é ter alguém com tempo dedicado e experiência em auditoria — porque o caro não é implantar, é implantar errado e descobrir na fase 2.</p>\n<p>O que <strong>não</strong> pode acontecer é a mesma empresa implantar e certificar: as regras de acreditação separam os dois papéis. Consultoria prepara; o organismo certificador audita e emite.</p>"
-  },
-  {
-   "pergunta": "A ISO 9001 é obrigatória por lei?",
-   "resposta": "<p>Não. Nenhuma lei brasileira obriga uma empresa a ter ISO 9001. A norma é de adesão voluntária.</p>\n<p>O que existe — e é o que leva a maioria das empresas a certificar — é <strong>exigência de mercado</strong>: cliente que só compra de fornecedor certificado, edital que pontua a certificação na proposta técnica, ou contrato que passa a pedir na renovação. Também não é preciso ter ISO 9001 para implantar outra norma: a ISO 14001, a 45001 e as demais são independentes, ainda que compartilhem a mesma estrutura e possam ser auditadas juntas.</p>"
-  },
-  {
-   "pergunta": "Preciso de um procedimento para cada setor? E o manual da qualidade?",
-   "resposta": "<p>Não, e não. Desde a versão 2015 a norma <strong>não exige manual da qualidade</strong> nem lista procedimentos obrigatórios — quem ainda pede isso está trabalhando com a lógica da ISO 9001:2008.</p>\n<p>O que a norma pede é <em>informação documentada</em> onde ela é necessária para o processo funcionar e para provar que funcionou. Quem decide o quanto é a empresa, com base no risco e na complexidade de cada processo. Uma operação simples pode ter meia dúzia de documentos; uma indústria regulada tem muitos mais. Procedimento escrito para cada gesto é insegurança de quem implanta, não requisito.</p>"
-  },
-  {
-   "pergunta": "Existe número mínimo de funcionários para certificar? Prestadores sem carteira contam?",
-   "resposta": "<p>Não existe mínimo. A norma não menciona número de funcionários em nenhum requisito — empresa de duas pessoas pode certificar.</p>\n<p>Sobre terceiros: o que importa para a auditoria não é o vínculo trabalhista, é <strong>quem executa processo dentro do seu escopo</strong>. Se um prestador faz parte da entrega, ele entra no sistema — com competência comprovada e critérios de controle, como qualquer outro provedor externo (cláusula 8.4). O número de pessoas afeta, sim, o <em>custo da auditoria</em>: o organismo dimensiona os dias de auditoria pelo tamanho da operação.</p>"
-  },
-  {
-   "pergunta": "E se a empresa não passar na auditoria de certificação?",
-   "resposta": "<p>\"Não passar\" quase nunca é reprovação seca. O que acontece é o auditor registrar <strong>não conformidades</strong>: as maiores exigem plano de ação e evidência de correção antes de o certificado sair; as menores costumam ser tratadas até a próxima auditoria.</p>\n<p>Se a correção exigir uma nova visita, ela é cobrada — e é aí que aparece o custo de uma implantação apressada. Por isso a auditoria interna e a análise crítica são exigidas <em>antes</em>: elas existem justamente para essas não conformidades aparecerem antes do auditor externo, quando corrigir ainda é barato.</p>"
-  },
-  {
-   "pergunta": "O auditor da ISO 9001 pode cobrar licença ambiental ou item de segurança do trabalho?",
-   "resposta": "<p>Ele não audita a ISO 14001 nem a 45001 numa auditoria de ISO 9001 — mas pode, sim, entrar no assunto por dois caminhos legítimos.</p>\n<p>O primeiro é o requisito de <strong>requisitos legais aplicáveis</strong>: se operar sem uma licença coloca em risco a capacidade de entregar o que foi combinado ao cliente, isso é risco do seu SGQ e cabe na cláusula 6.1. O segundo é o <strong>ambiente para a operação dos processos</strong> (7.1.4), que trata das condições em que o trabalho acontece. Fora disso, exigir conformidade ambiental ou de segurança como requisito da 9001 está fora do escopo da auditoria — e você pode registrar a discordância no relatório.</p>"
-  },
-  {
-   "pergunta": "Eu tenho uma empresa de serviços, posso certificar na ISO 9001?",
-   "resposta": "<p>Sim. A norma se aplica a organizações de qualquer ramo e porte — indústria, serviço, comércio, terceiro setor e órgão público. Entre os clientes da Templum há escritórios de advocacia, software houses, laboratórios, imobiliárias e prefeituras.</p>"
-  },
-  {
-   "pergunta": "Existem pré-requisitos para certificar?",
-   "resposta": "<p>A empresa precisa ter CNPJ formalizado e atender à legislação do seu ramo de atividade. Não há exigência de tamanho, faturamento ou tempo de mercado.</p>"
-  },
-  {
-   "pergunta": "Empresas com mais de uma unidade podem certificar na norma?",
-   "resposta": "<p>Podem. Nesse caso a empresa escolhe se certifica uma unidade ou todas juntas — é uma decisão de escopo, e ela afeta diretamente o custo da auditoria, que é cobrada por dias. No primeiro ciclo, começar por uma unidade e expandir depois costuma ser mais seguro que tentar tudo de uma vez.</p>"
-  },
-  {
-   "pergunta": "O que tenho que fazer para certificar na ISO 9001?",
-   "resposta": "<p>São seis etapas: diagnóstico, definição de escopo e contexto, desenho dos processos e das evidências, operação assistida (o sistema rodando e gerando histórico), auditoria interna somada à análise crítica pela direção e, por fim, a auditoria de certificação em duas fases. <a href=\"#caminho\">Veja o caminho completo</a>.</p>"
-  },
-  {
-   "pergunta": "A ISO 9001 tem validade?",
-   "resposta": "<p>Sim: o certificado vale <strong>três anos</strong>. Durante esse período há auditorias de manutenção anuais, e ao fim dele uma recertificação, conduzida pelo mesmo organismo. Se o sistema continuar atendendo aos requisitos, o certificado é renovado por mais três anos.</p>\n<p>Manter custa menos do que implantar — mas não custa zero, e é bom que esteja no orçamento desde o começo.</p>"
-  },
-  {
-   "pergunta": "Quanto tempo para certificar em uma norma ISO?",
-   "resposta": "<p>Nossos clientes levam de <strong>6 a 12 meses</strong> na implantação, conforme o porte e a maturidade de gestão que já existe. Depois disso vêm a auditoria de certificação, em duas fases, e a emissão do certificado.</p>\n<p>O trabalho não termina no certificado: o retorno de um sistema de gestão aparece no médio prazo, quando as decisões passam a usar o que o sistema mede.</p>"
-  },
-  {
-   "pergunta": "A ISO 9001:2026 já foi publicada?",
-   "resposta": "<p>Sim. A <strong>ISO 9001:2026 foi publicada em 16 de setembro de 2026</strong>. A FDIS de maio de 2026 foi a última etapa antes da publicação. Certificados na ISO 9001:2015 seguem válidos durante o período de transição. <a href=\"#iso-9001-2026\">Veja o que muda</a>.</p>"
-  },
-  {
-   "pergunta": "Estou começando agora: implanto na 2015 ou na 2026?",
-   "resposta": "<p>Prefira alinhar à 2026 desde o início, se o seu organismo certificador já estiver preparado para auditar a nova edição. Se ainda não estiver, implante na 2015 com plano de transição: a adequação entra nas auditorias de manutenção.</p>\n<p>Parar o projeto para \"esperar a versão certa\" sai mais caro: são meses sem sistema rodando, e é justamente o histórico de funcionamento que a auditoria de certificação pede.</p>"
-  },
-  {
-   "pergunta": "Quem já é certificado precisa fazer alguma coisa agora?",
-   "resposta": "<p>Não há urgência imediata, mas o relógio da transição já começou. As auditorias de manutenção são o momento natural de absorver as mudanças. O erro é deixar para a véspera: quanto mais maduro o sistema de gestão hoje, menor o esforço de adequação.</p>"
-  },
-  {
-   "pergunta": "O que significa ISO 9001?",
-   "resposta": "<p><strong>ISO</strong> é a sigla usada pela International Organization for Standardization, que publica normas internacionais. <strong>9001</strong> é o número da norma de requisitos para sistema de gestão da qualidade dentro da família ISO 9000. É a única norma dessa família que pode ser certificada.</p>"
-  },
-  {
-   "pergunta": "Qual a diferença entre ISO 9000 e ISO 9001?",
-   "resposta": "<p>A <strong>ISO 9000</strong> traz os fundamentos e o vocabulário da gestão da qualidade. A <strong>ISO 9001</strong> traz os requisitos do sistema de gestão da qualidade e é a única da família que pode ser certificada. Quando um cliente pede \"ISO 9000\", na prática ele quer o certificado ISO 9001. <a href=\"#significado\">O que significa ISO 9001</a>.</p>"
-  },
-  {
-   "pergunta": "Quais são os 7 princípios da ISO 9001?",
-   "resposta": "<p>Foco no cliente, liderança, engajamento das pessoas, abordagem de processo, melhoria, decisão baseada em evidência e gestão de relacionamento. Os princípios não são auditados, mas explicam a lógica de cada requisito. <a href=\"#principios\">Os sete princípios explicados</a>.</p>"
-  },
-  {
-   "pergunta": "Quais são as 10 cláusulas da ISO 9001?",
-   "resposta": "<p>1 Escopo, 2 Referência normativa, 3 Termos e definições, 4 Contexto da organização, 5 Liderança, 6 Planejamento, 7 Apoio, 8 Operação, 9 Avaliação de desempenho e 10 Melhoria. Só as cláusulas 4 a 10 têm requisitos auditáveis. <a href=\"#requisitos\">O que o auditor pede em cada uma</a>.</p>"
-  },
-  {
-   "pergunta": "Para que serve a ISO 9001?",
-   "resposta": "<p>Serve para organizar a empresa em torno de processos, indicadores e responsabilidades, para que ela entregue sempre o que combinou com o cliente e trate falhas pela causa. Na prática, ajuda a vender para clientes e editais que exigem o certificado e reduz retrabalho.</p>"
-  },
-  {
-   "pergunta": "Qual a diferença entre a ISO 9001:2015 e a ISO 9001:2026?",
-   "resposta": "<p>A estrutura de cláusulas 4 a 10 é a mesma. A 2026 reforça cultura da qualidade e ética, separa riscos de oportunidades e fortalece a gestão de mudanças. Certificados 2015 valem até 30/09/2029. Detalhes no <a href=\"/guia-definitivo-das-mudancas-iso-2026/\">guia da ISO 9001:2026</a>.</p>"
-  },
-  {
-   "pergunta": "Posso usar o selo ISO 9001 no meu produto?",
-   "resposta": "<p>Em geral, não da forma que sugira que o produto foi certificado, porque a ISO 9001 certifica o sistema de gestão. O selo pode ir em site, propostas e materiais institucionais, conforme o manual de uso de marca da certificadora. Consulte a certificadora antes de aplicar.</p>"
-  }
- ],
- "published_at": "2023-03-31T12:53:00+00:00",
- "tags": [
-  "ISO 9001",
-  "gestão da qualidade",
-  "SGQ",
-  "requisitos",
-  "certificação"
- ]
+  "title": "ISO 9001: o que é, requisitos e norma (2026)",
+  "tldr": "ISO 9001 é a norma internacional de requisitos para sistema de gestão da qualidade (SGQ), adotada no Brasil como ABNT NBR ISO 9001. Serve para padronizar a forma de trabalhar, tratar falhas pela causa e comprovar isso a clientes e editais. Os requisitos auditáveis estão nas cláusulas 4 a 10. A certificação é feita por organismo acreditado e vale três anos. A ISO 9001:2026 foi publicada em 16/09/2026 e a 2015 vale até 30/09/2029.",
+  "seo_title": "ISO 9001: o que é, para que serve e requisitos (guia 2026)",
+  "seo_description": "ISO 9001 é a norma de gestão da qualidade. Veja o que é, para que serve, a evidência que o auditor pede em cada requisito e o que muda na versão 2026.",
+  "faq": [
+    {
+      "pergunta": "O que é certificação ISO 9001?",
+      "resposta": "<p>É a auditoria de um organismo acreditado que confirma o SGQ e emite o certificado (3 anos). Este guia explica a <strong>norma</strong>; o passo a passo de como certificar (7 etapas, prazo, custo) está em <a href=\"/passo-a-passo-certificacao-iso-9001/\">certificação ISO 9001: passo a passo</a>.</p>"
+    },
+    {
+      "pergunta": "NBR 9001 é a mesma coisa que ISO 9001?",
+      "resposta": "<p>Sim, no sentido prático para empresas no Brasil. A <strong>ABNT NBR ISO 9001</strong> é a adoção brasileira da norma internacional <strong>ISO 9001</strong>: os requisitos do SGQ são os mesmos. Editais e formulários de fornecedor costumam citar ISO 9001, NBR 9001 ou certificação ISO 9001 como a mesma exigência de sistema de gestão da qualidade.</p>\n<p>O certificado é emitido após auditoria de organismo acreditado, independentemente do nome que apareça no edital. <a href=\"#o-que-e\">O que é a norma</a>.</p>"
+    },
+    {
+      "pergunta": "O que é uma certificadora ISO 9001?",
+      "resposta": "<p>Uma <strong>certificadora ISO 9001</strong> (organismo de certificação, OCP) é a empresa independente que conduz a auditoria de certificação e emite o certificado. No Brasil, o organismo precisa estar acreditado pelo <strong>Inmetro</strong> para o escopo de sistemas de gestão da qualidade.</p>\n<p>Certificadora audita e certifica; <strong>consultoria</strong> ajuda a implantar o SGQ. Pelas regras de acreditação, quem consultou não pode certificar a mesma empresa. A Templum é consultoria. <a href=\"#certificadoras\">Quem certifica no Brasil</a>.</p>"
+    },
+    {
+      "pergunta": "Meu cliente aceita \"em implantação\" no lugar do certificado?",
+      "resposta": "<p>Com frequência, sim — desde que a declaração traga três informações: o <strong>escopo</strong> que será certificado, o <strong>organismo certificador contratado</strong> e a <strong>data da auditoria</strong>. O que comprador nenhum aceita é \"estamos avaliando\". A diferença entre as duas respostas é a existência de uma data.</p>\n<p>Não existe certificado provisório, nem certificado emitido por consultoria. Quem oferece isso está criando um problema seu para depois. <a href=\"#exigencia\">Veja o que fazer quando a exigência chega</a>.</p>"
+    },
+    {
+      "pergunta": "Um edital pode exigir ISO 9001 para habilitação?",
+      "resposta": "<p>Como requisito de <strong>habilitação</strong>, a exigência é questionável. O Acórdão 1065/2024-TCU-Plenário registra que exigir, como condição de habilitação, certificados de qualidade acreditados \"afronta a Lei 14.133/2021\" — ou seja, cabe impugnação, e a empresa não fica de fora por ainda não ter o certificado.</p>\n<p>Já quando a certificação <strong>pontua</strong> a proposta técnica, a exigência é legítima. Aí ter o certificado é vantagem direta contra quem não tem.</p>"
+    },
+    {
+      "pergunta": "Quanto custa a ISO 9001 para uma empresa de 10 funcionários?",
+      "resposta": "<p>Na Templum, a implantação para empresas de até 10 funcionários parte de <strong>R$ 2.000 por mês em um plano de 6 meses</strong> — cerca de R$ 12.000 no total. De 10 a 50 funcionários, parte de R$ 3.000 por mês em 12 meses; acima de 50, de R$ 3.500.</p>\n<p>A isso se soma uma segunda conta, paga direto ao organismo certificador: a auditoria de certificação, cobrada por dias de auditoria e renovada nas manutenções anuais e na recertificação a cada três anos. <a href=\"#custo\">Veja as duas contas em detalhe</a>.</p>"
+    },
+    {
+      "pergunta": "Consigo certificar a ISO 9001 em 3 meses?",
+      "resposta": "<p>Não. E o motivo não é burocracia: em cinco das sete cláusulas auditáveis, a evidência que o auditor pede envolve <strong>histórico</strong> — indicador com série, auditoria interna realizada, análise crítica feita, ação corretiva com eficácia verificada. Sistema montado no mês anterior não tem o que mostrar na fase 2.</p>\n<p>O piso realista entre a decisão e o certificado na mão é da ordem de sete meses para empresa pequena e de um ano para empresa média. Em 90 dias, o que se entrega é a declaração de implantação com auditoria agendada.</p>"
+    },
+    {
+      "pergunta": "Preciso de consultoria para certificar na ISO 9001?",
+      "resposta": "<p>Não é obrigatório: a norma não exige consultoria, e há empresas que implantam com equipe interna. O que decide é ter alguém com tempo dedicado e experiência em auditoria — porque o caro não é implantar, é implantar errado e descobrir na fase 2.</p>\n<p>O que <strong>não</strong> pode acontecer é a mesma empresa implantar e certificar: as regras de acreditação separam os dois papéis. Consultoria prepara; o organismo certificador audita e emite.</p>"
+    },
+    {
+      "pergunta": "A ISO 9001 é obrigatória por lei?",
+      "resposta": "<p>Não. Nenhuma lei brasileira obriga uma empresa a ter ISO 9001. A norma é de adesão voluntária.</p>\n<p>O que existe — e é o que leva a maioria das empresas a certificar — é <strong>exigência de mercado</strong>: cliente que só compra de fornecedor certificado, edital que pontua a certificação na proposta técnica, ou contrato que passa a pedir na renovação. Também não é preciso ter ISO 9001 para implantar outra norma: a ISO 14001, a 45001 e as demais são independentes, ainda que compartilhem a mesma estrutura e possam ser auditadas juntas.</p>"
+    },
+    {
+      "pergunta": "Preciso de um procedimento para cada setor? E o manual da qualidade?",
+      "resposta": "<p>Não, e não. Desde a versão 2015 a norma <strong>não exige manual da qualidade</strong> nem lista procedimentos obrigatórios — quem ainda pede isso está trabalhando com a lógica da ISO 9001:2008.</p>\n<p>O que a norma pede é <em>informação documentada</em> onde ela é necessária para o processo funcionar e para provar que funcionou. Quem decide o quanto é a empresa, com base no risco e na complexidade de cada processo. Uma operação simples pode ter meia dúzia de documentos; uma indústria regulada tem muitos mais. Procedimento escrito para cada gesto é insegurança de quem implanta, não requisito.</p>"
+    },
+    {
+      "pergunta": "Existe número mínimo de funcionários para certificar? Prestadores sem carteira contam?",
+      "resposta": "<p>Não existe mínimo. A norma não menciona número de funcionários em nenhum requisito — empresa de duas pessoas pode certificar.</p>\n<p>Sobre terceiros: o que importa para a auditoria não é o vínculo trabalhista, é <strong>quem executa processo dentro do seu escopo</strong>. Se um prestador faz parte da entrega, ele entra no sistema — com competência comprovada e critérios de controle, como qualquer outro provedor externo (cláusula 8.4). O número de pessoas afeta, sim, o <em>custo da auditoria</em>: o organismo dimensiona os dias de auditoria pelo tamanho da operação.</p>"
+    },
+    {
+      "pergunta": "E se a empresa não passar na auditoria de certificação?",
+      "resposta": "<p>\"Não passar\" quase nunca é reprovação seca. O que acontece é o auditor registrar <strong>não conformidades</strong>: as maiores exigem plano de ação e evidência de correção antes de o certificado sair; as menores costumam ser tratadas até a próxima auditoria.</p>\n<p>Se a correção exigir uma nova visita, ela é cobrada — e é aí que aparece o custo de uma implantação apressada. Por isso a auditoria interna e a análise crítica são exigidas <em>antes</em>: elas existem justamente para essas não conformidades aparecerem antes do auditor externo, quando corrigir ainda é barato.</p>"
+    },
+    {
+      "pergunta": "O auditor da ISO 9001 pode cobrar licença ambiental ou item de segurança do trabalho?",
+      "resposta": "<p>Ele não audita a ISO 14001 nem a 45001 numa auditoria de ISO 9001 — mas pode, sim, entrar no assunto por dois caminhos legítimos.</p>\n<p>O primeiro é o requisito de <strong>requisitos legais aplicáveis</strong>: se operar sem uma licença coloca em risco a capacidade de entregar o que foi combinado ao cliente, isso é risco do seu SGQ e cabe na cláusula 6.1. O segundo é o <strong>ambiente para a operação dos processos</strong> (7.1.4), que trata das condições em que o trabalho acontece. Fora disso, exigir conformidade ambiental ou de segurança como requisito da 9001 está fora do escopo da auditoria — e você pode registrar a discordância no relatório.</p>"
+    },
+    {
+      "pergunta": "Eu tenho uma empresa de serviços, posso certificar na ISO 9001?",
+      "resposta": "<p>Sim. A norma se aplica a organizações de qualquer ramo e porte — indústria, serviço, comércio, terceiro setor e órgão público. Entre os clientes da Templum há escritórios de advocacia, software houses, laboratórios, imobiliárias e prefeituras.</p>"
+    },
+    {
+      "pergunta": "Existem pré-requisitos para certificar?",
+      "resposta": "<p>A empresa precisa ter CNPJ formalizado e atender à legislação do seu ramo de atividade. Não há exigência de tamanho, faturamento ou tempo de mercado.</p>"
+    },
+    {
+      "pergunta": "Empresas com mais de uma unidade podem certificar na norma?",
+      "resposta": "<p>Podem. Nesse caso a empresa escolhe se certifica uma unidade ou todas juntas — é uma decisão de escopo, e ela afeta diretamente o custo da auditoria, que é cobrada por dias. No primeiro ciclo, começar por uma unidade e expandir depois costuma ser mais seguro que tentar tudo de uma vez.</p>"
+    },
+    {
+      "pergunta": "O que tenho que fazer para certificar na ISO 9001?",
+      "resposta": "<p>São seis etapas: diagnóstico, definição de escopo e contexto, desenho dos processos e das evidências, operação assistida (o sistema rodando e gerando histórico), auditoria interna somada à análise crítica pela direção e, por fim, a auditoria de certificação em duas fases. <a href=\"#caminho\">Veja o caminho completo</a>.</p>"
+    },
+    {
+      "pergunta": "A ISO 9001 tem validade?",
+      "resposta": "<p>Sim: o certificado vale <strong>três anos</strong>. Durante esse período há auditorias de manutenção anuais, e ao fim dele uma recertificação, conduzida pelo mesmo organismo. Se o sistema continuar atendendo aos requisitos, o certificado é renovado por mais três anos.</p>\n<p>Manter custa menos do que implantar — mas não custa zero, e é bom que esteja no orçamento desde o começo.</p>"
+    },
+    {
+      "pergunta": "Quanto tempo para certificar em uma norma ISO?",
+      "resposta": "<p>Nossos clientes levam de <strong>6 a 12 meses</strong> na implantação, conforme o porte e a maturidade de gestão que já existe. Depois disso vêm a auditoria de certificação, em duas fases, e a emissão do certificado.</p>\n<p>O trabalho não termina no certificado: o retorno de um sistema de gestão aparece no médio prazo, quando as decisões passam a usar o que o sistema mede.</p>"
+    },
+    {
+      "pergunta": "A ISO 9001:2026 já foi publicada?",
+      "resposta": "<p>Sim. A <strong>ISO 9001:2026 foi publicada em 16 de setembro de 2026</strong>. A FDIS de maio de 2026 foi a última etapa antes da publicação. Certificados na ISO 9001:2015 seguem válidos durante o período de transição. <a href=\"#iso-9001-2026\">Veja o que muda</a>.</p>"
+    },
+    {
+      "pergunta": "Estou começando agora: implanto na 2015 ou na 2026?",
+      "resposta": "<p>Prefira alinhar à 2026 desde o início, se o seu organismo certificador já estiver preparado para auditar a nova edição. Se ainda não estiver, implante na 2015 com plano de transição: a adequação entra nas auditorias de manutenção.</p>\n<p>Parar o projeto para \"esperar a versão certa\" sai mais caro: são meses sem sistema rodando, e é justamente o histórico de funcionamento que a auditoria de certificação pede.</p>"
+    },
+    {
+      "pergunta": "Quem já é certificado precisa fazer alguma coisa agora?",
+      "resposta": "<p>Não há urgência imediata, mas o relógio da transição já começou. As auditorias de manutenção são o momento natural de absorver as mudanças. O erro é deixar para a véspera: quanto mais maduro o sistema de gestão hoje, menor o esforço de adequação.</p>"
+    },
+    {
+      "pergunta": "O que significa ISO 9001?",
+      "resposta": "<p><strong>ISO</strong> é a sigla usada pela International Organization for Standardization, que publica normas internacionais. <strong>9001</strong> é o número da norma de requisitos para sistema de gestão da qualidade dentro da família ISO 9000. É a única norma dessa família que pode ser certificada.</p>"
+    },
+    {
+      "pergunta": "Qual a diferença entre ISO 9000 e ISO 9001?",
+      "resposta": "<p>A <strong>ISO 9000</strong> traz os fundamentos e o vocabulário da gestão da qualidade. A <strong>ISO 9001</strong> traz os requisitos do sistema de gestão da qualidade e é a única da família que pode ser certificada. Quando um cliente pede \"ISO 9000\", na prática ele quer o certificado ISO 9001. <a href=\"#significado\">O que significa ISO 9001</a>.</p>"
+    },
+    {
+      "pergunta": "Quais são os 7 princípios da ISO 9001?",
+      "resposta": "<p>Foco no cliente, liderança, engajamento das pessoas, abordagem de processo, melhoria, decisão baseada em evidência e gestão de relacionamento. Os princípios não são auditados, mas explicam a lógica de cada requisito. <a href=\"#principios\">Os sete princípios explicados</a>.</p>"
+    },
+    {
+      "pergunta": "Quais são as 10 cláusulas da ISO 9001?",
+      "resposta": "<p>1 Escopo, 2 Referência normativa, 3 Termos e definições, 4 Contexto da organização, 5 Liderança, 6 Planejamento, 7 Apoio, 8 Operação, 9 Avaliação de desempenho e 10 Melhoria. Só as cláusulas 4 a 10 têm requisitos auditáveis. <a href=\"#requisitos\">O que o auditor pede em cada uma</a>.</p>"
+    },
+    {
+      "pergunta": "Para que serve a ISO 9001?",
+      "resposta": "<p>Serve para organizar a empresa em torno de processos, indicadores e responsabilidades, para que ela entregue sempre o que combinou com o cliente e trate falhas pela causa. Na prática, ajuda a vender para clientes e editais que exigem o certificado e reduz retrabalho.</p>"
+    },
+    {
+      "pergunta": "Qual a diferença entre a ISO 9001:2015 e a ISO 9001:2026?",
+      "resposta": "<p>A estrutura de cláusulas 4 a 10 é a mesma. A 2026 reforça cultura da qualidade e ética, separa riscos de oportunidades e fortalece a gestão de mudanças. Certificados 2015 valem até 30/09/2029. Detalhes no <a href=\"/guia-definitivo-das-mudancas-iso-2026/\">guia da ISO 9001:2026</a>.</p>"
+    },
+    {
+      "pergunta": "Posso usar o selo ISO 9001 no meu produto?",
+      "resposta": "<p>Em geral, não da forma que sugira que o produto foi certificado, porque a ISO 9001 certifica o sistema de gestão. O selo pode ir em site, propostas e materiais institucionais, conforme o manual de uso de marca da certificadora. Consulte a certificadora antes de aplicar.</p>"
+    },
+    {
+      "pergunta": "Existe certificação ISO 9001 para profissionais?",
+      "resposta": "<p>Não. A ISO 9001 certifica o sistema de gestão da qualidade de uma empresa, nunca uma pessoa. O profissional comprova conhecimento com cursos de interpretação da norma, de auditor interno ou de auditor líder, que emitem certificado de conclusão do curso. Para trabalhar na implantação, veja o <a href=\"/passo-a-passo-certificacao-iso-9001/\">passo a passo da certificação ISO 9001</a>.</p>"
+    }
+  ],
+  "published_at": "2023-03-31T12:53:00+00:00",
+  "tags": [
+    "ISO 9001",
+    "gestão da qualidade",
+    "SGQ",
+    "requisitos",
+    "certificação"
+  ]
 }
