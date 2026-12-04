@@ -2,7 +2,7 @@
   "title": "ISO 27001: o que é, requisitos e SGSI (2022)",
   "seo_title": "ISO 27001: o que é, requisitos e como certificar (2022)",
   "seo_description": "A ISO 27001 define o SGSI: riscos, controles e requisitos da versão 2022. Certificação por organismo acreditado. Consultoria prepara, não certifica.",
-  "tldr": "ISO/IEC 27001:2022 define requisitos do SGSI: contexto, riscos, SoA e evidência nas cláusulas 4 a 10. Este hub foca norma e controles. Certificação comprova conformidade via organismo acreditado (artigo dedicado). 27701 cobre privacidade; SOC 2 e NIST são outros referenciais.",
+  "tldr": "A ISO/IEC 27001:2022 define os requisitos do SGSI: contexto, riscos, Declaração de Aplicabilidade (SoA) e evidência nas cláusulas 4 a 10. Quem certifica é um organismo acreditado pela Cgcre/Inmetro; a consultoria prepara a empresa.",
   "faq": [
     {
       "pergunta": "O que é a ISO 27001?",
@@ -30,7 +30,7 @@
     },
     {
       "pergunta": "Como tirar a certificação ISO 27001?",
-      "resposta": "<p>Implante o SGSI (escopo, riscos, controles, evidência), rode auditoria interna e análise crítica, depois contrate um <strong>organismo acreditado</strong> para os estágios 1 e 2. A consultoria prepara; quem emite o certificado é o organismo. Guia completo: <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">certificação ISO 27001: etapas, prazo e custo</a> (não este hub).</p>"
+      "resposta": "<p>Implante o SGSI (escopo, riscos, controles, evidência), rode auditoria interna e análise crítica, depois contrate um <strong>organismo acreditado</strong> para os estágios 1 e 2. A consultoria prepara; quem emite o certificado é o organismo. Guia completo: <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">certificação ISO 27001: etapas, prazo e custo</a>.</p>"
     },
     {
       "pergunta": "Quem certifica a ISO 27001 no Brasil?",
