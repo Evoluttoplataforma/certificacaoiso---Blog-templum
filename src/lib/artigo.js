@@ -224,7 +224,12 @@ export function extrairYoutube(html) {
     html.match(/\bdata-poster=["']([^"']+)["']/i) ||
     html.match(/class="yt-facade"[\s\S]{0,1200}?<img[^>]+src=["']([^"']+)["']/i)
   )?.[1] || "";
-  return { id, poster };
+  // Dados do próprio vídeo (para o VideoObject): vêm de atributos no <iframe> do embed.
+  // title="…" data-upload="AAAA-MM-DD" data-desc="…" data-duration="PT51M55S".
+  // Sem eles, o VideoObject cai no título/data do artigo, que o Google pode ignorar.
+  const tag = (html.match(new RegExp(`<iframe\\b[^>]*${id}[^>]*>`, "i")) || [])[0] || "";
+  const attr = (n) => (tag.match(new RegExp(`\\b${n}\\s*=\\s*["']([^"']+)["']`, "i")) || [])[1] || "";
+  return { id, poster, title: attr("title"), upload: attr("data-upload"), desc: attr("data-desc"), duration: attr("data-duration") };
 }
 
 export function envolverYoutube(html, posterUnico) {

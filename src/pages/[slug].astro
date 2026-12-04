@@ -317,17 +317,21 @@ if (faq.length) {
 const ytMeta = extrairYoutube(post.content || "");
 const ytId = ytMeta?.id;
 if (ytId) {
+  // Com dados do vídeo no embed (data-upload), a miniatura é a do próprio vídeo;
+  // sem eles, mantém o comportamento antigo para não mexer nos posts já publicados.
   const thumbYt = ytMeta.poster
+    || (ytMeta.upload ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : null)
     || (d.heroImage ? new URL(d.heroImage, SITE).href : `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg`);
   const videoObject = {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    name: d.title,
-    description: seoDesc,
+    name: ytMeta.title || d.title,
+    description: ytMeta.desc || seoDesc,
     thumbnailUrl: thumbYt,
     embedUrl: `https://www.youtube.com/embed/${ytId}`,
     contentUrl: `https://www.youtube.com/watch?v=${ytId}`,
-    uploadDate: new Date(d.pubDate).toISOString(),
+    uploadDate: new Date(ytMeta.upload || d.pubDate).toISOString(),
+    ...(ytMeta.duration ? { duration: ytMeta.duration } : {}),
     inLanguage: "pt-BR",
     publisher: { "@id": `${SITE}/#organization` },
   };
