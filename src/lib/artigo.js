@@ -269,6 +269,12 @@ export function envolverYoutube(html, posterUnico) {
 export function injetarCtaMeio(html, bloco) {
   if (!html || !bloco) return html;
   if (html.includes("cta-olivia")) return html;
+  // Banner escrito à mão no corpo (banner-sgq, banner-sgsi...) pode conviver com o do meio,
+  // mas nunca colado nele: em ransomware os dois saíam empilhados (12/2026). Um h2 com
+  // banner a menos de ~600 caracteres de texto, antes ou depois, deixa de ser candidato.
+  const banners = [...html.matchAll(/<div class="banner-[\w-]+"/gi)].map((m) => m.index);
+  const colado = (i) => banners.some((b) =>
+    textoDe(b < i ? html.slice(b, i) : html.slice(i, b)).length < 600);
 
   const marcos = [...html.matchAll(/<h2[\s>]/gi)].map((m) => m.index);
   // Menos de 3 seções não tem "meio": o único candidato seria a primeira ou a última
@@ -281,7 +287,7 @@ export function injetarCtaMeio(html, bloco) {
   let melhor = -1, menorDist = Infinity;
   for (const i of marcos) {
     const razao = textoDe(html.slice(0, i)).length / totalTexto;
-    if (razao < 0.3 || razao > 0.7) continue;
+    if (razao < 0.3 || razao > 0.7 || colado(i)) continue;
     const dist = Math.abs(razao - 0.5);
     if (dist < menorDist) { menorDist = dist; melhor = i; }
   }

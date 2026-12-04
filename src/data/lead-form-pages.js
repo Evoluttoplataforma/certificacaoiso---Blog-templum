@@ -98,6 +98,8 @@ export const LEAD_FORM_PAGES = {
   "consultoria-iso-27701": { display: "ISO 27701", crm: "ISO 27701" },
   "iso-27000-vs-iso-27001": { display: "ISO 27001", crm: "ISO 27001" },
   "iso-27001-anexo-a-mapeamento-politicas": { display: "ISO 27001", crm: "ISO 27001" },
+  // Pedido da Raquel (04/12/2026): o artigo de ransomware fecha com o form, não com a caixa genérica.
+  "ransomware-e-iso-27001": { display: "ISO 27001", crm: "ISO 27001" },
   "semana-mundial-da-qualidade-2026": { display: "ISO 9001", crm: "ISO 9001" },
 
   // --- fundo de funil da vertical de FSSC 22000 (10/09/2026) ---
