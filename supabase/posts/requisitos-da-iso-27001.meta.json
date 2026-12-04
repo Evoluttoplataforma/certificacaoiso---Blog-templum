@@ -1,12 +1,12 @@
 {
  "title": "Requisitos da ISO 27001: cláusulas 4 a 10 explicadas",
- "seo_title": "ISO 27001 requisitos e cláusulas 4 a 10 (versão 2022)",
- "seo_description": "Requisitos da ISO 27001 cláusula a cláusula: o que a auditoria pede em contexto, riscos, SoA, operação, auditoria interna, análise crítica e ação corretiva.",
- "tldr": "Os requisitos auditáveis da ISO 27001 estão nas cláusulas 4 a 10. Este artigo explica cada uma com a evidência que a auditoria pede. O Anexo A (93 controles) não substitui essas cláusulas. Versão de referência: ISO/IEC 27001:2022.",
+ "seo_title": "Requisitos da ISO 27001: cláusulas 4 a 10 e Anexo A (2022)",
+ "seo_description": "Requisitos da ISO 27001 cláusula a cláusula: o que a norma pede, como aplicar na prática e que evidência o auditor pede, das cláusulas 4 a 10 ao Anexo A.",
+ "tldr": "Os requisitos auditáveis da ISO 27001 estão nas cláusulas 4 a 10. Este artigo explica cada uma: o que a norma pede, o que isso significa na prática e que evidência o auditor costuma pedir. O Anexo A (93 controles) não substitui essas cláusulas. Referência: ISO/IEC 27001:2022.",
  "faq": [
   {
    "pergunta": "Quais são as cláusulas da ISO 27001?",
-   "resposta": "<p>As cláusulas <strong>4 a 10</strong> são auditáveis: contexto (4), liderança (5), planejamento (6), apoio (7), operação (8), avaliação de desempenho (9) e melhoria (10). As cláusulas 1 a 3 são introdutórias. O Anexo A (93 controles) complementa, mas não substitui essas cláusulas. Volte ao <a href=\"/iso-27001/\">guia da ISO 27001</a> para o panorama.</p>"
+   "resposta": "<p>As cláusulas <strong>4 a 10</strong> são auditáveis: contexto da organização (4), liderança (5), planejamento (6), apoio (7), operação (8), avaliação de desempenho (9) e melhoria (10). As cláusulas 1 a 3 são introdutórias e não geram não conformidade. O Anexo A, com 93 controles, complementa essas cláusulas, mas não as substitui. Para o panorama geral, veja o <a href=\"/iso-27001/\">guia da ISO 27001</a>.</p>"
   },
   {
    "pergunta": "Quantos requisitos tem a ISO 27001?",
@@ -14,11 +14,15 @@
   },
   {
    "pergunta": "O Anexo A da ISO 27001 é obrigatório?",
-   "resposta": "<p>Não na forma de uma lista fechada. A empresa avalia quais dos <strong>93 controles</strong> são pertinentes aos riscos que identificou e justifica as exclusões na <strong>Declaração de Aplicabilidade (SoA)</strong>. O que é obrigatório é justificar a escolha — não implementar tudo.</p>"
+   "resposta": "<p>Não como lista fechada. A empresa compara os <strong>93 controles</strong> com os controles que escolheu a partir da avaliação de riscos e justifica as exclusões na <strong>Declaração de Aplicabilidade (SoA)</strong>. O obrigatório é fazer essa análise e fundamentar a escolha, e não implementar todos os controles.</p>"
   },
   {
    "pergunta": "Qual a diferença entre os requisitos e os controles da ISO 27001?",
    "resposta": "<p>Os <strong>requisitos</strong> (cláusulas 4 a 10) definem como o sistema de gestão deve funcionar: quem responde, como se avalia risco, como se audita. Os <strong>controles</strong> (Anexo A) são as medidas concretas de segurança que tratam os riscos encontrados. Sem os requisitos, os controles viram uma lista solta.</p>"
+  },
+  {
+   "pergunta": "Qual a relação entre a cláusula 7 e os controles de competência e conscientização do Anexo A?",
+   "resposta": "<p>As cláusulas 7.2 e 7.3 são requisitos obrigatórios: quem tem papel no SGSI precisa ser competente, e todos precisam conhecer a política e as consequências de não segui-la. O controle 6.3 do Anexo A trata de conscientização, educação e treinamento adequados à função de cada pessoa, conforme os riscos. Na prática, um único programa de capacitação, com registros, costuma atender às duas exigências.</p>"
   },
   {
    "pergunta": "Quais documentos a ISO 27001 exige?",
@@ -26,15 +30,15 @@
   },
   {
    "pergunta": "A ISO 27001 exige alguma tecnologia específica?",
-   "resposta": "<p>Não. A norma é interpretativa: diz o que precisa ser controlado, não com qual ferramenta. Firewall, antivírus, gestor de senhas ou SIEM podem ser a resposta certa para um risco identificado — mas nenhum deles é exigido por si só. Veja <a href=\"/certificacao-iso-27001-qual-e-a-infraestrutura-necessaria/\">que infraestrutura a ISO 27001 realmente exige</a>.</p>"
+   "resposta": "<p>Não. A norma diz o que precisa ser controlado, mas não com qual ferramenta. Firewall, antivírus, gestor de senhas ou SIEM podem ser a resposta certa para um risco identificado, mas nenhum deles é exigido por si só. Veja <a href=\"/certificacao-iso-27001-qual-e-a-infraestrutura-necessaria/\">que infraestrutura a ISO 27001 realmente exige</a>.</p>"
   },
   {
    "pergunta": "O que mudou nos requisitos da ISO 27001 de 2013 para 2022?",
-   "resposta": "<p>Nas cláusulas 4 a 10 a mudança é pontual, mas relevante: entrou a <strong>6.3, planejamento de mudanças</strong>; a cláusula 8.1 passou a exigir explicitamente o controle de processos, produtos e serviços fornecidos externamente; e na cláusula 10 a ordem inverteu — melhoria contínua virou 10.1 e não conformidade virou 10.2. A mudança maior foi no Anexo A, que saiu de 114 controles em 14 seções para <strong>93 controles em quatro temas</strong>, com cinco atributos de classificação. Depois disso, a <strong>Emenda 1 de 2024</strong> incluiu as mudanças climáticas no contexto (4.1 e 4.2) e como entrada da análise crítica (9.3). Os certificados na edição de 2013 perderam validade em outubro de 2025.</p>"
+   "resposta": "<p>Nas cláusulas 4 a 10 as mudanças foram pontuais: entrou a <strong>6.3, planejamento de mudanças</strong>; a 4.2 passou a pedir que a empresa defina quais requisitos das partes interessadas serão atendidos pelo SGSI; a 8.1 passou a exigir explicitamente o controle de processos, produtos e serviços fornecidos externamente; e na cláusula 10 a melhoria contínua virou 10.1 e a não conformidade virou 10.2. A mudança maior foi no Anexo A, que passou de 114 controles em 14 seções para <strong>93 controles em quatro temas</strong>. Depois, a <strong>Emenda 1 de 2024</strong> incluiu as mudanças climáticas na análise de contexto (4.1 e 4.2). A transição da edição de 2013 foi encerrada em 31/10/2025.</p>"
   },
   {
    "pergunta": "Quais são os requisitos-chave da ISO 27001 para pequenas empresas?",
-   "resposta": "<p>As mesmas cláusulas 4 a 10, com escopo e SoA proporcionais. Foco em ativos críticos, fornecedores relevantes e evidência simples. <a href=\"/iso-27001-para-pequenas-empresas/\">Guia PME</a>.</p>"
+   "resposta": "<p>São as mesmas cláusulas 4 a 10 que valem para qualquer empresa, mas aplicadas de forma proporcional: escopo bem recortado, avaliação de riscos focada nos ativos e fornecedores críticos, Declaração de Aplicabilidade coerente com o porte e evidências simples. Uma pequena empresa não precisa de dezenas de procedimentos, e sim de controles que funcionem e possam ser demonstrados. Veja o <a href=\"/iso-27001-para-pequenas-empresas/\">guia de ISO 27001 para pequenas empresas</a>.</p>"
   }
  ]
 }

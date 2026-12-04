@@ -1,31 +1,59 @@
-<p><strong>Resposta direta:</strong> a <strong>ISO/IEC 27000</strong> é a norma de <strong>visão geral e vocabulário</strong> da família 2700x (termos como SGSI, risco, controle). A <strong>ISO/IEC 27001</strong> define os <strong>requisitos certificáveis</strong> do SGSI (cláusulas 4 a 10). Para certificar a empresa, o auditor usa a <strong>27001</strong>, não a 27000 sozinha.</p>
-<p>Hub: <a href="/iso-27001/">ISO 27001</a> · Controles: <a href="/iso-27001-e-iso-27002/">ISO 27002</a> · Implementação: <a href="/como-implementar-a-iso-27001/">como implementar</a> · Estudo: <a href="/treinamento-iso-27001/">treinamento</a> (blog + <a href="/treinamento-iso-27001/#videos-youtube-templum">vídeos no YouTube</a>).</p>
+<p><strong>Resposta direta:</strong> a <strong>ISO/IEC 27000</strong> é a norma de <strong>visão geral e vocabulário</strong> da família de segurança da informação: ela define termos como SGSI, ativo, risco, controle e incidente. A <strong>ISO/IEC 27001</strong> traz os <strong>requisitos do SGSI</strong> (cláusulas 4 a 10 e Anexo A) e é a norma da família usada para certificar a empresa. Para obter o certificado, você implementa a 27001; a 27000 funciona como o dicionário que dá sentido às palavras da 27001.</p>
+<p>Neste artigo você vai entender o papel de cada norma da família ISO 27000, por que tanta gente confunde "ISO 27000" com "ISO 27001" e, principalmente, em que momentos do dia a dia de uma empresa cada uma delas aparece. Se quiser o panorama completo da certificação, o <a href="/iso-27001/">guia da ISO 27001</a> é o ponto de partida.</p>
 
-<h2 id="pergunta-27000-27001">What's the difference between ISO 27000 and ISO 27001, and which should my company follow?</h2>
-<p>Em português, a pergunta equivalente é: <strong>qual a diferença entre ISO 27000 e ISO 27001 e qual minha empresa deve seguir?</strong></p>
-<ul>
-<li><strong>ISO/IEC 27000:</strong> define termos e conceitos comuns (ISMS/SGSI, ativo, risco, controle). Ajuda a ler as outras normas com a mesma linguagem. <strong>Não é certificável.</strong></li>
-<li><strong>ISO/IEC 27001:2022:</strong> exige contexto, liderança, riscos, SoA, operação, auditoria interna e melhoria. <strong>É a norma de certificação.</strong></li>
-<li><strong>ISO/IEC 27002:2022:</strong> detalha os 93 controles do Anexo A; guia de implementação, não substitui a 27001.</li>
-</ul>
-<p><strong>Qual seguir:</strong> se a meta é <strong>certificado ISO 27001</strong>, implemente e audite contra a <strong>27001</strong>. Use a 27000 como glossário e a 27002 para profundar controles escolhidos na Declaração de Aplicabilidade.</p>
-
-<h2 id="familia-2700x">Família ISO 2700x (visão rápida)</h2>
+<h2 id="pergunta-27000-27001">Qual a diferença entre ISO 27000 e ISO 27001?</h2>
+<p>A ISO 27000 explica conceitos e padroniza a linguagem da segurança da informação, sem impor nenhuma obrigação. A ISO 27001 diz o que uma empresa precisa ter para operar um Sistema de Gestão da Segurança da Informação (SGSI) e é contra ela que o organismo certificador faz a auditoria.</p>
+<p>Uma comparação ajuda a fixar. Pense em um contrato de prestação de serviços: a primeira cláusula costuma ser a de definições, onde se explica o que o contrato entende por "serviço", "prazo" ou "dados confidenciais". Essa cláusula não obriga ninguém a nada, mas sem ela as outras ficam ambíguas. A ISO 27000 cumpre esse papel para toda a família: quando a 27001 pede que você avalie "riscos" e trate "não conformidades", é a 27000 que diz o que cada termo significa. Por isso a própria 27001 indica a 27000 como referência para termos e definições.</p>
+<p>Já a <strong>ISO/IEC 27001:2022</strong> é a norma de requisitos. Ela pede que a empresa defina o contexto e o escopo do SGSI, envolva a liderança, avalie e trate riscos, monte a Declaração de Aplicabilidade (SoA, o documento que lista quais dos 93 controles do Anexo A a empresa aplica e por quê), opere os controles, faça auditoria interna, análise crítica pela direção e melhoria contínua. É essa norma que aparece em editais, contratos e questionários de segurança de clientes.</p>
 <table>
-<thead><tr><th>Norma</th><th>Função</th><th>Certificável?</th></tr></thead>
+<thead><tr><th>Ponto</th><th>ISO/IEC 27000</th><th>ISO/IEC 27001</th></tr></thead>
 <tbody>
-<tr><td>27000</td><td>Vocabulário e visão geral</td><td>Não</td></tr>
-<tr><td>27001</td><td>Requisitos do SGSI</td><td>Sim (organização)</td></tr>
-<tr><td>27002</td><td>Controles de segurança</td><td>Não (guia)</td></tr>
-<tr><td>27701</td><td>Privacidade (SGPI)</td><td>Sim</td></tr>
+<tr><td>Função</td><td>Visão geral da família e vocabulário</td><td>Requisitos do sistema de gestão da segurança da informação</td></tr>
+<tr><td>Traz obrigações?</td><td>Não</td><td>Sim, nas cláusulas 4 a 10</td></tr>
+<tr><td>Certificável?</td><td>Não</td><td>Sim, por organismo certificador acreditado</td></tr>
+<tr><td>Quem usa no dia a dia</td><td>Quem escreve políticas, contratos e relatórios e precisa usar os termos com precisão</td><td>Direção, gestor do SGSI, equipes que implementam controles, auditores</td></tr>
+<tr><td>Onde aparece</td><td>Glossários, treinamentos, definições de políticas</td><td>Editais, contratos, questionários de clientes, auditorias</td></tr>
 </tbody>
 </table>
-<p>Comparativo com SOC 2 e NIST: <a href="/iso-27001/#iso-27001-vs-mercado">ISO 27001 vs outras normas</a>.</p>
 
-<h2 id="ordem-estudo">Ordem de estudo recomendada</h2>
-<ol>
-<li><a href="/requisitos-da-iso-27001/">Requisitos 27001</a> (cláusulas 4 a 10).</li>
-<li><a href="/iso-27001-anexo-a-mapeamento-politicas/">Mapear Anexo A</a> para políticas e procedimentos.</li>
-<li><a href="/como-implementar-a-iso-27001/">Implementação</a> e <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação</a>.</li>
-</ol>
-<p><a href="/consultoria-iso-27001/">Consultoria ISO 27001</a> · <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27000-vs-27001&amp;norma=ISO%2027001">Falar com especialista</a></p>
+<h2 id="dia-a-dia">Quando cada norma entra no dia a dia da empresa?</h2>
+<p>A ISO 27000 aparece quando a empresa precisa falar a mesma língua sobre segurança da informação; a ISO 27001 aparece quando alguém de fora quer prova de que a segurança é gerida de forma sistemática. Os exemplos abaixo são ilustrativos, mas mostram situações bem comuns.</p>
+<h3>Quando a ISO 27000 entra</h3>
+<p><strong>Na hora de escrever a política de segurança e os procedimentos.</strong> Imagine um cartório que está montando seu primeiro conjunto de políticas. A equipe discute se um computador desligado no arquivo conta como "ativo", e se uma tentativa de acesso bloqueada pelo firewall é um "incidente" ou apenas um "evento". A ISO 27000 resolve a discussão: ela diferencia evento de segurança (algo que pode indicar um problema) de incidente (um evento que de fato compromete ou ameaça comprometer a informação). Com isso, o procedimento de resposta a incidentes deixa de acionar a diretoria a cada alerta do antivírus.</p>
+<p><strong>Em treinamentos e conscientização.</strong> Quando uma clínica treina recepcionistas sobre prontuários, termos como confidencialidade, integridade e disponibilidade precisam ser explicados de forma consistente. A ISO 27000 é a fonte desses conceitos, e usá-la evita que cada instrutor invente sua própria definição.</p>
+<p><strong>Em contratos e questionários de clientes.</strong> Uma fintech que recebe um questionário de segurança de um banco parceiro encontra perguntas como "vocês mantêm um SGSI?" ou "qual o critério de aceitação de risco?". Entender exatamente o que esses termos significam na família ISO evita respostas vagas e retrabalho na negociação.</p>
+<h3>Quando a ISO 27001 entra</h3>
+<p><strong>Quando um cliente, edital ou parceiro exige o certificado.</strong> Uma software house que vende para grandes empresas costuma receber, na etapa de homologação de fornecedores, a pergunta direta: "vocês têm ISO 27001?". O certificado, com escopo que cubra o serviço contratado, encurta questionários e demonstra que existe gestão contínua da segurança.</p>
+<p><strong>Quando a empresa quer organizar a segurança de forma sistemática.</strong> Mesmo sem exigência externa, a 27001 dá a estrutura: quem é responsável, como os riscos são avaliados, como os controles são escolhidos, como se mede se funcionam e como se corrige o que falha. Uma indústria que guarda projetos e desenhos técnicos de clientes, por exemplo, usa a 27001 para garantir que a proteção desses arquivos não dependa da boa vontade de uma única pessoa.</p>
+<p><strong>No ciclo de auditorias.</strong> Depois de certificada, a empresa passa por auditorias de manutenção anuais e por recertificação a cada três anos. Em todas elas, o critério é a ISO 27001. A 27000 só entra se houver dúvida sobre o significado de um termo.</p>
+
+<h2 id="familia-2700x">Família ISO 27000: o que cada norma faz</h2>
+<p>A família ISO 27000 reúne dezenas de normas sobre segurança da informação, segurança cibernética e privacidade. Poucas delas são certificáveis: a principal é a ISO 27001, e as demais servem de vocabulário, guia de implementação ou regra para os organismos que certificam. Estas são as que mais aparecem nos projetos:</p>
+<table>
+<thead><tr><th>Norma</th><th>Função</th><th>Certificável?</th><th>Quando você vai usar</th></tr></thead>
+<tbody>
+<tr><td>ISO/IEC 27000</td><td>Vocabulário e visão geral da família</td><td>Não</td><td>Para alinhar termos em políticas, contratos e treinamentos</td></tr>
+<tr><td>ISO/IEC 27001</td><td>Requisitos do SGSI</td><td>Sim (a organização)</td><td>Para implantar o sistema e obter o certificado</td></tr>
+<tr><td>ISO/IEC 27002</td><td>Guia de implementação dos 93 controles do Anexo A</td><td>Não (orientação)</td><td>Para desenhar cada controle escolhido na SoA</td></tr>
+<tr><td>ISO/IEC 27003</td><td>Orientações sobre a implementação do SGSI</td><td>Não (orientação)</td><td>Para interpretar as cláusulas 4 a 10 durante o projeto</td></tr>
+<tr><td>ISO/IEC 27004</td><td>Monitoramento, medição, análise e avaliação</td><td>Não (orientação)</td><td>Para montar indicadores do SGSI</td></tr>
+<tr><td>ISO/IEC 27005</td><td>Gestão de riscos de segurança da informação</td><td>Não (orientação)</td><td>Para estruturar a avaliação e o tratamento de riscos</td></tr>
+<tr><td>ISO/IEC 27006-1</td><td>Regras para os organismos que certificam SGSI, incluindo o cálculo dos dias de auditoria</td><td>Não se aplica à empresa</td><td>Para entender por que a auditoria tem a duração orçada</td></tr>
+<tr><td>ISO/IEC 27017 e 27018</td><td>Controles para serviços em nuvem e proteção de dados pessoais em nuvem pública</td><td>Não isoladamente; costumam ser auditadas junto com a 27001</td><td>Para empresas que oferecem ou usam muito serviço em nuvem</td></tr>
+<tr><td>ISO/IEC 27701</td><td>Sistema de gestão da privacidade da informação (SGPI)</td><td>Sim</td><td>Para empresas que tratam muitos dados pessoais e querem demonstrar gestão da privacidade</td></tr>
+</tbody>
+</table>
+<p>Se a privacidade de dados pessoais também está no seu radar, vale entender <a href="/qual-a-relacao-da-iso-27001-com-a-iso-27701/">a relação entre a ISO 27001 e a ISO 27701</a> e o que mudou na <a href="/iso-27701-2025-o-que-muda-independencia-da-iso-27001/">ISO 27701:2025</a>. Para os controles, o artigo sobre <a href="/iso-27001-e-iso-27002/">ISO 27001 e ISO 27002</a> explica a estrutura em temas e atributos, e o guia da <a href="/iso-iec-27005-gestao-riscos-seguranca-informacao/">ISO 27005</a> aprofunda a gestão de riscos.</p>
+
+<h2 id="certificavel">A ISO 27000 é certificável?</h2>
+<p>Não. Nenhuma empresa é certificada na ISO 27000, porque ela não contém requisitos a cumprir. Quando alguém fala em "certificação ISO 27000", quase sempre está se referindo à <strong>certificação ISO 27001</strong>, emitida por um <a href="/iso-27001/#quem-certifica">organismo certificador acreditado</a>.</p>
+<p>Essa confusão é comum porque "ISO 27000" também é usado como nome informal da família inteira, do mesmo jeito que se diz "família ISO 9000" para falar das normas de qualidade. Se um cliente pedir "ISO 27000" em um questionário, a resposta adequada é apresentar o certificado ISO 27001 e, se fizer sentido, explicar que a 27000 é o vocabulário da família e não gera certificado.</p>
+
+<h2 id="qual-seguir">Qual norma a empresa deve seguir?</h2>
+<p>Se a meta é o certificado, a empresa segue a ISO 27001, porque é ela que o auditor verifica e que os editais e contratos exigem. As outras normas da família entram como apoio, cada uma em um momento do projeto.</p>
+<p>Na prática, a combinação costuma ser esta: a <strong>27001</strong> define o que precisa existir e serve de critério de auditoria; a <strong>27000</strong> fica à mão como glossário sempre que um termo gerar dúvida; a <strong>27005</strong> ajuda a montar a metodologia de riscos; e a <strong>27002</strong> orienta a implementação de cada controle escolhido na SoA. Uma empresa pequena pode começar só com a 27001 e consultar as demais conforme a necessidade. Uma empresa com equipe de segurança dedicada geralmente usa todas.</p>
+<p>Se você está comparando a ISO 27001 com outros referenciais do mercado, como SOC 2 e NIST, veja <a href="/iso-27001/#iso-27001-vs-mercado">ISO 27001 e outras normas do mercado</a>.</p>
+
+<h2 id="ordem-estudo">Por onde começar os estudos</h2>
+<p>Para quem está começando, a ordem que mais rende é partir dos requisitos e só depois descer para os controles e o projeto. Comece pelos <a href="/requisitos-da-iso-27001/">requisitos da ISO 27001</a>, que explicam cláusula por cláusula o que a norma pede e que evidência o auditor costuma solicitar. Em seguida, use o <a href="/iso-27001-anexo-a-mapeamento-politicas/">mapeamento do Anexo A</a> para relacionar os controles às políticas e aos procedimentos que sua empresa já tem. Com essa base, o roteiro de <a href="/como-implementar-a-iso-27001/">como implementar a ISO 27001</a> e o artigo sobre <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação: etapas, prazo e custo</a> mostram como transformar tudo em um projeto com começo, meio e fim.</p>
+<p>Se preferir ter alguém conduzindo esse caminho, conheça <a href="/consultoria-iso-27001/">como funciona a consultoria ISO 27001</a> ou <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27000-vs-27001&amp;norma=ISO%2027001">fale com um especialista da Templum</a>.</p>

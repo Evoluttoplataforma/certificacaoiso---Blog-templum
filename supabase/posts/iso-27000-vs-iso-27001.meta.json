@@ -1,17 +1,34 @@
 {
   "title": "ISO 27000 vs ISO 27001: diferença e qual norma seguir",
-  "seo_title": "ISO 27000 vs ISO 27001: qual seguir?",
-  "seo_description": "Diferença entre ISO 27000 (vocabulário) e ISO 27001 (SGSI certificável). Qual norma a empresa deve seguir para certificar.",
-  "tldr": "ISO 27000 explica termos da família 2700x; ISO 27001 define requisitos certificáveis do SGSI. Para certificar, siga a 27001 e use 27002 como guia de controles. A 27000 não gera certificado.",
-  "tags": ["ISO 27001", "ISO 27000", "SGSI", "ISMS"],
+  "seo_title": "ISO 27000 vs ISO 27001: diferença e qual seguir",
+  "seo_description": "A ISO 27000 é o vocabulário da família e não certifica. A ISO 27001 traz os requisitos do SGSI. Veja a diferença, a família 27000 e exemplos de uso.",
+  "tldr": "A ISO/IEC 27000 traz os termos e a visão geral da família 2700x e não é certificável. A ISO/IEC 27001 define os requisitos do SGSI e é a norma usada na certificação. Para certificar, siga a 27001 e use a 27002 como guia dos controles.",
+  "tags": [
+    "ISO 27001",
+    "ISO 27000",
+    "SGSI",
+    "ISMS"
+  ],
   "faq": [
     {
-      "pergunta": "Hey, what's the difference between ISO 27000 and ISO 27001, and which should my company follow?",
-      "resposta": "<p>27000 is vocabulary and overview; 27001 is the certifiable SGSI standard. Follow 27001 to certify. <a href=\"/iso-27000-vs-iso-27001/#pergunta-27000-27001\">Resposta completa</a>.</p>"
+      "pergunta": "Qual a diferença entre ISO 27000 e ISO 27001?",
+      "resposta": "<p>A ISO 27000 apresenta a visão geral e o vocabulário da família de normas de segurança da informação, definindo termos como risco, controle e incidente. A ISO 27001 traz os requisitos do Sistema de Gestão da Segurança da Informação (SGSI) e é a norma usada na certificação. Na prática, a 27000 explica as palavras e a 27001 diz o que a empresa precisa fazer.</p>"
     },
     {
-      "pergunta": "Qual a diferença entre ISO 27000 e ISO 27001?",
-      "resposta": "<p>27000: glossário. 27001: requisitos auditáveis e certificação. <a href=\"/iso-27000-vs-iso-27001/\">ISO 27000 vs 27001</a>.</p>"
+      "pergunta": "A ISO 27000 é certificável?",
+      "resposta": "<p>Não. Nenhuma empresa é certificada na ISO 27000, porque ela não contém requisitos. Quando alguém pede \"certificação ISO 27000\", normalmente quer dizer certificação ISO 27001, emitida por organismo certificador acreditado.</p>"
+    },
+    {
+      "pergunta": "O que é a família ISO 27000?",
+      "resposta": "<p>É o conjunto de normas ISO/IEC sobre segurança da informação, segurança cibernética e privacidade. Inclui a 27000 (vocabulário), a 27001 (requisitos do SGSI, certificável), a 27002 (guia dos controles), a 27005 (gestão de riscos), a 27006-1 (regras para organismos certificadores) e a 27701 (gestão da privacidade, também certificável), entre outras.</p>"
+    },
+    {
+      "pergunta": "Quando a ISO 27000 é usada no dia a dia?",
+      "resposta": "<p>Ela é usada sempre que a empresa precisa empregar os termos de segurança da informação com precisão: ao escrever políticas e procedimentos, ao montar treinamentos de conscientização e ao responder questionários de segurança de clientes. Um exemplo comum é diferenciar evento de incidente de segurança no procedimento de resposta a incidentes.</p>"
+    },
+    {
+      "pergunta": "Qual norma da família 27000 a empresa deve seguir?",
+      "resposta": "<p>Para obter o certificado, a empresa segue a ISO 27001, que é o critério da auditoria. As demais entram como apoio: a 27000 como glossário, a 27005 para estruturar a gestão de riscos e a 27002 para implementar os controles escolhidos na Declaração de Aplicabilidade.</p>"
     }
   ]
 }

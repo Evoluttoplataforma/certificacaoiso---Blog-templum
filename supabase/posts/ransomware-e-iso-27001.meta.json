@@ -1,32 +1,40 @@
 {
   "title": "ISO 27001 protege contra ataques hackers?",
   "seo_title": "ISO 27001 protege contra ataques hackers? Controles e certificação",
-  "seo_description": "ISO 27001 e ataques hackers: o que a norma cobre (backup, incidentes, continuidade), o que o certificado prova e como começar o SGSI no Brasil.",
-  "tldr": "A ISO 27001 não é antivírus e não garante zero ataque hacker. Ela organiza o SGSI: riscos, controles, backup que se restaura, resposta a incidente e continuidade. O certificado prova auditoria independente desse sistema; o que limita o prejuízo é evidência operacional, não só documento.",
+  "seo_description": "ISO 27001 e ransomware: o que a norma faz e não faz contra ataques hackers, os controles do Anexo A que mais ajudam e um cenário de ataque comentado.",
+  "tldr": "A ISO 27001 não deixa a empresa imune a ataques hackers. Ela reduz chance e impacto com controles como backup testado, gestão de vulnerabilidades, conscientização, controle de acesso, resposta a incidentes e continuidade. O certificado prova que esse sistema foi auditado.",
   "faq": [
     {
       "pergunta": "A ISO 27001 protege contra ataques hackers?",
-      "resposta": "<p>Não como escudo absoluto. A norma organiza prevenção, detecção, resposta, backup testado e continuidade. Isso reduz probabilidade e impacto; não elimina a invasão. <a href=\"#iso-27001-protege\">Veja como a norma entra</a>.</p>"
+      "resposta": "<p>Ela reduz a probabilidade e o impacto dos ataques, porque obriga a empresa a avaliar o risco, implantar controles de prevenção, detecção, resposta e recuperação e provar que eles funcionam. Nenhuma norma deixa a empresa imune: o ataque ainda pode acontecer, mas tende a encontrar mais barreiras e uma equipe preparada para responder. <a href=\"#iso-27001-protege\">Veja como a norma atua</a>.</p>"
+    },
+    {
+      "pergunta": "O que é ransomware?",
+      "resposta": "<p>Ransomware é um ataque em que o invasor bloqueia sistemas e arquivos, normalmente cifrando os dados, e exige pagamento para devolver o acesso. Muitas vezes os dados também são copiados antes, com ameaça de divulgação. A entrada costuma ser por e-mail falso, senha vazada, falha não corrigida ou acesso de fornecedor. <a href=\"#o-que-e-ransomware\">Entenda por que ele para a empresa</a>.</p>"
     },
     {
       "pergunta": "O certificado ISO 27001 impede ataque hacker?",
-      "resposta": "<p>Não. O certificado prova que um organismo acreditado auditou o SGSI. Continuidade e backup com teste de restauração são o que limitam o prejuízo depois da invasão. <a href=\"#certificacao\">O que o auditor quer ver</a>.</p>"
+      "resposta": "<p>Não. O certificado prova que um organismo acreditado auditou o sistema de gestão da segurança da informação e encontrou os controles funcionando. O que limita o prejuízo de um ataque é a operação por trás do certificado, como backup com teste de restauração, acessos controlados e plano de resposta a incidentes. <a href=\"#certificacao\">Veja o que o auditor verifica</a>.</p>"
     },
     {
-      "pergunta": "Quais controles da ISO 27001 importam contra ataques hackers?",
-      "resposta": "<p>Backup e restauração (8.13), gestão de incidentes (5.24 a 5.28), continuidade (5.29 e 5.30), além de acessos, malware, mudanças e fornecedores. <a href=\"#iso-27001-protege\">Detalhe dos controles</a>.</p>"
+      "pergunta": "Quais controles da ISO 27001 ajudam contra ransomware?",
+      "resposta": "<p>Os mais decisivos são backup e restauração (8.13), gestão de vulnerabilidades técnicas (8.8) e proteção contra malware (8.7), conscientização (6.3), controle de acesso e contas privilegiadas (5.15, 5.18, 8.2 e 8.5), gestão de incidentes (5.24 a 5.28) e continuidade (5.29 e 5.30). Monitoramento, segregação de redes e gestão de fornecedores reforçam essas camadas. <a href=\"#controles-ransomware\">Detalhe de cada controle</a>.</p>"
     },
     {
       "pergunta": "Backup sem teste de restauração serve na auditoria?",
-      "resposta": "<p>Não. Existe arquivo e restaura com sucesso são coisas diferentes. O controle 8.13 pede evidência de teste. Guia: <a href=\"/backup-e-copia-de-seguranca-iso-27001-controle-8-13/\">backup ISO 27001</a>.</p>"
+      "resposta": "<p>Não. Ter o arquivo de backup e conseguir restaurá-lo são coisas diferentes, e o controle 8.13 pede testes regulares de restauração com registro. Contra ransomware, também é essencial que pelo menos uma cópia fique fora do alcance da rede atingida. Veja o guia de <a href=\"/backup-e-copia-de-seguranca-iso-27001-controle-8-13/\">backup na ISO 27001</a>.</p>"
+    },
+    {
+      "pergunta": "Vale a pena pagar o resgate de um ransomware?",
+      "resposta": "<p>Pagar não oferece garantia: a chave de recuperação pode não funcionar e os dados copiados podem ser divulgados mesmo assim. A decisão envolve jurídico, seguradora e, quando há dados pessoais, as obrigações da LGPD. Por isso, a ISO 27001 foca em evitar a entrada e em recuperar a operação a partir de backup próprio, sem depender do criminoso.</p>"
     },
     {
       "pergunta": "Como obter a certificação ISO 27001 no Brasil?",
-      "resposta": "<p>Monte o SGSI (escopo, riscos, SoA, controles com registro), faça auditoria interna e análise crítica, contrate organismo acreditado e conclua estágios 1 e 2. <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">Etapas, prazo e custo</a>.</p>"
+      "resposta": "<p>A empresa implanta o sistema de gestão (escopo, avaliação de riscos, Declaração de Aplicabilidade e controles com registro), faz auditoria interna e análise crítica pela direção e contrata um organismo certificador acreditado, que conduz a auditoria em estágios 1 e 2. Em pequenas e médias empresas, o projeto costuma levar de 6 a 12 meses. <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">Etapas, prazo e custo</a>.</p>"
     },
     {
-      "pergunta": "O que a empresa faz agora, antes de certificar?",
-      "resposta": "<p>Liste sistemas críticos, teste restauração do backup, defina dono da primeira hora do incidente e revise acessos privilegiados. <a href=\"#o-que-fazer\">Passos práticos</a>.</p>"
+      "pergunta": "O que a empresa pode fazer agora, antes de certificar?",
+      "resposta": "<p>Listar os sistemas que param faturamento ou atendimento, testar a restauração do backup em ambiente separado, definir quem decide e quem comunica na primeira hora de um incidente e revisar contas privilegiadas e acesso remoto, com autenticação em dois fatores. Esses passos reduzem o risco desde já e geram evidência útil para o SGSI. <a href=\"#o-que-fazer\">Passos práticos</a>.</p>"
     }
   ]
 }

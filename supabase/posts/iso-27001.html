@@ -1,126 +1,167 @@
-<p><strong>Resposta direta:</strong> a <strong>ISO 27001</strong> é a norma que diz como a empresa protege informações importantes (dados de clientes, contratos, sistemas): mapear riscos, aplicar controles proporcionais e guardar provas. Esse conjunto chama-se <strong>SGSI</strong> (sistema de gestão da segurança da informação). <strong>Certificar</strong> é passar por auditoria de organismo acreditado; consultoria prepara, não emite certificado.</p>
-<p>Guia <strong>Certificação ISO</strong> (Templum). <a href="/requisitos-da-iso-27001/">Requisitos 4 a 10</a> · <a href="/como-implementar-a-iso-27001/">como implementar</a> · <a href="/consultoria-iso-27001/">consultoria</a> · <a href="/iso-27001-para-pequenas-empresas/">PME</a> · <a href="/qual-a-relacao-da-iso-27001-com-a-iso-27701/">27001 e 27701</a>.</p>
-<div class="post-aviso post-aviso-atualizacao"><p><strong>Quer certificar?</strong> Use as páginas dedicadas: <a href="/certificacao-iso-27001-etapas-prazo-custo/"><strong>certificação ISO 27001: etapas, prazo e custo</strong></a> · <a href="/quanto-custa-iso-27001/"><strong>quanto custa a ISO 27001</strong></a> · <a href="/consultoria-iso-27001/"><strong>consultoria ISO 27001</strong></a>.</p></div>
+<p><strong>Resposta direta:</strong> a <strong>ISO 27001</strong> (oficialmente ISO/IEC 27001:2022) é a norma internacional que define como uma empresa deve proteger as informações importantes para o negócio, como dados de clientes, contratos, código-fonte e sistemas. Ela pede que você descubra quais riscos essas informações correm, aplique controles proporcionais a esses riscos e guarde provas de que eles funcionam. Esse conjunto organizado chama-se <strong>SGSI</strong>, sigla de Sistema de Gestão da Segurança da Informação.</p>
+<p>Na prática, a maioria das empresas chega à norma por um motivo bem concreto: um cliente grande mandou um questionário de segurança com dezenas de perguntas, um edital passou a exigir o certificado ou um contrato novo trouxe uma cláusula sobre proteção de dados. Este guia explica o que a norma pede, como ela está organizada na versão 2022, quem emite o certificado no Brasil e por onde começar.</p>
+<div class="post-aviso post-aviso-atualizacao"><p><strong>Já decidiu certificar?</strong> Veja o passo a passo em <a href="/certificacao-iso-27001-etapas-prazo-custo/"><strong>certificação ISO 27001: etapas, prazo e custo</strong></a>, a conta completa em <a href="/quanto-custa-iso-27001/"><strong>quanto custa a ISO 27001</strong></a> e o que esperar de um apoio externo em <a href="/consultoria-iso-27001/"><strong>consultoria ISO 27001</strong></a>.</p></div>
 
 <div class="post-portas">
-  <a href="#respostas-diretas"><strong>Respostas diretas</strong><span>Certificação, 2022, prazo</span></a>
-  <a href="/consultoria-iso-27001/"><strong>Consultoria ISO 27001</strong><span>Implantação, SoA e preparação para certificar</span></a>
-  <a href="/certificacao-iso-27001-etapas-prazo-custo/"><strong>Certificar</strong><span>Estágios 1 e 2</span></a>
-  <a href="#anexo-a"><strong>Anexo A</strong><span>93 controles, SoA</span></a>
-  <a href="#incidentes"><strong>Incidentes</strong><span>Vazamento e protocolo</span></a>
-  <a href="/auditoria-iso-27001/"><strong>Auditoria</strong><span>Interna e externa</span></a>
+  <a href="#respostas-diretas"><strong>Respostas rápidas</strong><span>O que é, versão, prazo</span></a>
+  <a href="#requisitos"><strong>Requisitos</strong><span>Cláusulas 4 a 10</span></a>
+  <a href="#anexo-a"><strong>Anexo A</strong><span>93 controles e SoA</span></a>
+  <a href="#como-obter-certificacao-brasil"><strong>Certificação</strong><span>Quem certifica e como</span></a>
+  <a href="#incidentes"><strong>Incidentes</strong><span>Vazamento e resposta</span></a>
+  <a href="#comecar"><strong>Por onde começar</strong><span>Primeiras decisões</span></a>
 </div>
 
-
-<div id="deo-lote-27001-27701-2026-10-12">
-<h3 id="deo-qa-hub27001-certificar">Onde está o guia completo da certificação ISO 27001?</h3>
-<p>O passo a passo completo está no guia <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001: etapas, prazo e custo</a>. Esta página explica o que é a norma, o Anexo A e o SGSI.</p>
-<h3 id="deo-qa-hub27001-grc">ISO 27001 substitui ferramenta GRC?</h3>
-<p>Não. A norma exige sistema de gestão com riscos, Declaração de Aplicabilidade (SoA) e evidência. Software pode apoiar registros; conformidade vem de processo e auditoria, não de licença de plataforma.</p>
-</div>
-
-<h2 id="respostas-diretas">Respostas diretas: ISO 27001 e certificação</h2>
-<p>Resumo da ISO 27001 e da certificação no Brasil. Os detalhes de preço e das etapas estão nas páginas indicadas em cada item.</p>
+<h2 id="respostas-diretas">Respostas rápidas sobre a ISO 27001</h2>
+<p>Se você tem pouco tempo, estas são as respostas que mais aparecem em reunião de diretoria e em conversa com cliente. Cada uma é desenvolvida nas seções seguintes.</p>
 <ul>
-<li><strong>O que é a ISO 27001:</strong> norma internacional de <strong>segurança da informação</strong> (SGSI). Exige cláusulas 4 a 10 (gestão) e controles do Anexo A escolhidos por risco (SoA).</li>
-<li><strong>Versão:</strong> <strong>ISO/IEC 27001:2022</strong> (Emenda 1:2024, clima no contexto). Edição 2013 não certifica mais.</li>
-<li><strong>Quem emite certificado:</strong> organismo acreditado. Consultoria prepara; não emite. <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a>.</li>
-<li><strong>Passos:</strong> escopo, riscos, SoA, operação com evidência, auditoria interna, análise crítica, estágios 1 e 2. <a href="/certificacao-iso-27001-etapas-prazo-custo/">Etapas, prazo e custo</a>.</li>
-<li><strong>Prazo típico:</strong> cerca de <strong>6 a 12 meses</strong> na primeira certificação (PME), conforme maturidade e disponibilidade da equipe.</li>
-<li><strong>Preço e custo:</strong> como referência, a consultoria de implantação costuma ser a partir de R$ 40 mil, mas varia bastante conforme porte e escopo; só o diagnóstico define o valor. A auditoria do organismo é contratada à parte. Conta completa em <a href="/quanto-custa-iso-27001/">quanto custa a ISO 27001</a>.</li>
-<li><strong>Treinamento / ISMS:</strong> curso não certifica a empresa; trilha antes de lead auditor. <a href="/treinamento-iso-27001/">Recursos e treinamento ISO 27001</a>.</li>
-<li><strong>27001 vs SOC 2, NIST:</strong> SGSI certificável vs relatório AICPA vs framework. <a href="#iso-27001-vs-mercado">Comparativo</a>.</li>
-<li><strong>LGPD:</strong> SGSI ajuda na dimensão segurança; não substitui LGPD. <a href="/relacao-do-lgpd-com-a-iso-27001/">LGPD e ISO 27001</a>.</li>
-<li><strong>27701:</strong> privacidade (PIMS), norma independente desde 2025. <a href="/iso-27701-2025-o-que-muda-independencia-da-iso-27001/">ISO 27701:2025</a> · <a href="/quanto-custa-iso-27701/">custo ISO 27701</a>.</li>
-<li><strong>Consultoria e certificação:</strong> <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a> · <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001</a> · <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27001&amp;norma=ISO%2027001">Diagnóstico gratuito</a>.</li>
+<li><strong>O que é:</strong> a norma internacional de segurança da informação que estabelece os requisitos do SGSI. Ela não manda comprar um produto: manda gerir riscos e provar que os controles escolhidos funcionam.</li>
+<li><strong>Versão vigente:</strong> ISO/IEC 27001:2022, com a Emenda 1 de 2024. A transição da edição 2013 terminou em 31 de outubro de 2025, então nenhum certificado vale mais na versão antiga.</li>
+<li><strong>Quem certifica:</strong> um organismo certificador acreditado, no Brasil pela Cgcre/Inmetro ou por acreditador membro do IAF. A ISO não emite certificado, e a consultoria prepara a empresa, mas não certifica.</li>
+<li><strong>Prazo típico:</strong> de 6 a 12 meses na primeira certificação de uma pequena ou média empresa, conforme a maturidade de partida e o tempo que a equipe consegue dedicar.</li>
+<li><strong>É obrigatória?</strong> Não por lei. Ela se torna obrigatória quando um cliente, um edital ou um regulador do seu setor passa a exigi-la.</li>
+<li><strong>Quer saber o que falta na sua empresa?</strong> Um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27001&amp;norma=ISO%2027001">diagnóstico gratuito</a> mostra as lacunas antes de qualquer investimento.</li>
 </ul>
+
+<h2 id="o-que-e">O que é a ISO 27001?</h2>
+<p>A ISO 27001 é a norma que define os requisitos para criar, operar e melhorar um sistema de gestão da segurança da informação. Ela exige que a empresa saiba quais informações precisa proteger, quais riscos elas correm e quais controles são proporcionais a esses riscos, sempre com registro que comprove a decisão e a execução.</p>
+<p>O ponto que mais surpreende quem lê a norma pela primeira vez é que ela não traz uma lista de tecnologias. Não há um artigo dizendo "compre este firewall" ou "use este antivírus". A norma pede um método: entender o contexto, avaliar riscos, decidir o tratamento, executar e medir. Uma empresa de 30 pessoas e um banco podem estar em conformidade com a mesma norma usando soluções completamente diferentes, porque os riscos de cada um são diferentes.</p>
+<p>A norma protege três propriedades da informação, que aparecem em quase toda conversa sobre o tema (a sigla é CID):</p>
+<ul>
+<li><strong>Confidencialidade:</strong> só quem deve acessar, acessa. Pense em uma clínica: o prontuário de um paciente não pode ficar visível para a recepção inteira nem ser enviado por WhatsApp pessoal.</li>
+<li><strong>Integridade:</strong> a informação não é alterada sem controle. Em um escritório de contabilidade, uma planilha de apuração fiscal editada por engano, sem histórico de versão, pode gerar uma guia errada para o cliente.</li>
+<li><strong>Disponibilidade:</strong> a informação está acessível quando o negócio precisa. Para um e-commerce, o sistema fora do ar na semana da Black Friday é um incidente de segurança tão sério quanto um vazamento.</li>
+</ul>
+<p>Outro detalhe importante: a ISO 27001 cobre informação em qualquer formato. Contrato impresso esquecido na impressora, conversa sobre um cliente em um café e pendrive com backup na gaveta também estão dentro do assunto.</p>
+
+<h3 id="para-que-serve">Para que serve a ISO 27001?</h3>
+<p>A ISO 27001 serve para a empresa proteger suas informações de forma organizada e conseguir provar isso para quem pergunta. O certificado mostra a clientes, parceiros e órgãos públicos que existe um sistema de gestão auditado por terceiro independente, e não apenas boas intenções descritas em um documento.</p>
+<p>Imagine uma software house de 40 pessoas que vende um sistema para uma rede de varejo. Na renovação do contrato, o time de compras do cliente envia um questionário de segurança com 150 perguntas: como vocês controlam acessos, onde ficam os backups, quem é avisado em caso de incidente. Sem um SGSI, cada resposta vira uma investigação interna e algumas viram promessas difíceis de cumprir. Com o sistema implantado, as respostas já existem, estão documentadas e são verificáveis, e em muitos casos o próprio certificado com o escopo correto substitui boa parte do questionário.</p>
+<p>Além de abrir portas comerciais, a norma reduz a dependência de pessoas específicas (o conhecimento sai da cabeça do "rapaz da TI" e vira processo), organiza a resposta a incidentes e ajuda a sustentar a parte de segurança exigida pela LGPD. Os ganhos mais comuns estão detalhados em <a href="/7-beneficios-da-iso-27001-para-o-seu-negocio/">os 7 benefícios da ISO 27001 para o seu negócio</a>.</p>
+
+<h3 id="seguranca-da-informacao">Qual a relação entre a ISO 27001 e a segurança da informação?</h3>
+<p>Segurança da informação é a disciplina, e a ISO 27001 é a forma reconhecida internacionalmente de geri-la como um sistema. Uma empresa pode ter bons controles de segurança sem a norma; o que a norma acrescenta é a lógica de gestão que garante que esses controles sejam escolhidos pelo risco, revisados com frequência e comprovados.</p>
+<p>A diferença aparece no dia a dia. Sem um sistema, a segurança costuma depender de iniciativas soltas: alguém ativou autenticação em dois fatores no e-mail, outra pessoa contratou um backup em nuvem, mas ninguém sabe se o backup já foi restaurado alguma vez. Com o SGSI, cada controle tem um dono, um motivo registrado e uma forma de verificar se está funcionando. Para entender o conceito em profundidade, veja <a href="/sgsi/">o que é o SGSI</a> e o guia geral de <a href="/seguranca-da-informacao/">segurança da informação</a>.</p>
+
+<h2 id="quem-precisa">Quem precisa da ISO 27001?</h2>
+<p>Nenhuma lei brasileira obriga todas as empresas a ter a ISO 27001. Ela se torna necessária quando o mercado em que você atua passa a exigi-la: em contratos com grandes empresas, em editais de licitação, em processos de homologação de fornecedores e em setores regulados que tratam dados sensíveis.</p>
+<p>Os casos mais frequentes são empresas de tecnologia que atendem bancos, seguradoras e grandes varejistas, fintechs, empresas de saúde que tratam prontuários e exames, escritórios que guardam dados fiscais e societários de clientes, cartórios e operadoras do mercado de apostas regulado. Um cenário comum: uma empresa de suporte de TI com 60 pessoas descobre, ao ler o edital de um órgão público, que a certificação é critério de habilitação. Ela tem a competência técnica para o serviço, mas fica de fora da disputa por não ter como comprovar a gestão da segurança.</p>
+<p>Um cuidado que vale desde já: o certificado precisa cobrir o serviço que o cliente contrata. Uma empresa que certifica apenas o setor administrativo e vende um software em nuvem não atende a exigência de quem quer saber como esse software é protegido. A lista completa de situações está em <a href="/empresas-que-precisam-da-iso-27001/">quais empresas precisam da ISO 27001</a>.</p>
+
+<h2 id="versao-2022">ISO 27001:2022: o que mudou e como ficou a transição</h2>
+<p>A versão vigente é a ISO/IEC 27001:2022, atualizada pela Emenda 1 de 2024, que incluiu a consideração das mudanças climáticas na análise de contexto da empresa. A edição anterior, de 2013, deixou de valer: o prazo de transição dos certificados terminou em 31 de outubro de 2025.</p>
+<p>A mudança mais visível está no Anexo A, a lista de controles de referência. A edição 2013 tinha 114 controles distribuídos em 14 seções; a de 2022 reorganizou tudo em <strong>93 controles e quatro temas</strong>: organizacionais, de pessoas, físicos e tecnológicos. Alguns controles foram fundidos, outros surgiram para refletir riscos atuais, como inteligência de ameaças, segurança no uso de serviços em nuvem, mascaramento de dados e prevenção de vazamento.</p>
+<p>As cláusulas 4 a 10, que trazem os requisitos de gestão, seguem a estrutura comum às normas ISO de sistema de gestão. Na prática, isso significa que quem já tem ISO 9001 ou ISO 14001 reconhece a lógica (contexto, liderança, planejamento, apoio, operação, avaliação e melhoria) e consegue integrar os sistemas. Se você encontrar material falando em "14 domínios" ou "114 controles", ele é da edição antiga e não serve mais como referência para implantar.</p>
+
+<h3 id="norma-em-portugues">Onde encontrar a norma ISO 27001 em português (e em PDF)?</h3>
+<p>A versão oficial em português é a <strong>ABNT NBR ISO/IEC 27001:2022</strong>, vendida pela ABNT no <a href="https://www.abntcatalogo.com.br/" target="_blank" rel="noopener">ABNT Catálogo</a>. Os PDFs gratuitos e as traduções livres que circulam na internet não são o texto oficial e, com frequência, ainda são da edição 2013.</p>
+<p>O risco de usar um arquivo desses é concreto. Uma equipe que monta toda a sua Declaração de Aplicabilidade a partir de uma tradução antiga vai trabalhar com controles que não existem mais na numeração atual, e o auditor vai perceber na primeira conversa. Para implantar e ser auditado, compre a edição vigente e, se for usar a ISO 27002 como guia de implementação dos controles, adquira também a versão 2022 dela.</p>
+
+<h2 id="requisitos">Quais são os requisitos da ISO 27001 (cláusulas 4 a 10)?</h2>
+<p>Os requisitos obrigatórios da ISO 27001 estão nas cláusulas 4 a 10. Elas descrevem o sistema de gestão: entender o contexto, ter liderança comprometida, planejar a partir dos riscos, dar apoio com pessoas e documentos, operar os controles, avaliar o desempenho e melhorar. Todas são auditadas, e nenhuma pode ser excluída.</p>
+<p>A tabela abaixo resume o que cada cláusula pede, com um exemplo do que o auditor costuma querer ver.</p>
+<table>
+<thead><tr><th>Cláusula</th><th>O que pede</th><th>Exemplo do que se mostra na auditoria</th></tr></thead>
+<tbody>
+<tr><td>4. Contexto</td><td>Entender a empresa, as partes interessadas e definir o escopo do SGSI</td><td>Documento de escopo dizendo que o sistema cobre "o desenvolvimento e a operação da plataforma X", com as dependências do provedor de nuvem</td></tr>
+<tr><td>5. Liderança</td><td>Direção comprometida, política de segurança e papéis definidos</td><td>Política aprovada pela diretoria e responsáveis nomeados</td></tr>
+<tr><td>6. Planejamento</td><td>Avaliar e tratar riscos, montar a Declaração de Aplicabilidade e definir objetivos</td><td>Planilha ou sistema de riscos com critérios, donos e plano de tratamento</td></tr>
+<tr><td>7. Apoio</td><td>Recursos, competência, conscientização, comunicação e documentação</td><td>Registros de treinamento e evidência de que as pessoas conhecem a política</td></tr>
+<tr><td>8. Operação</td><td>Executar o planejado e reavaliar riscos quando algo muda</td><td>Revisões de acesso feitas, mudanças registradas, fornecedores avaliados</td></tr>
+<tr><td>9. Avaliação de desempenho</td><td>Medir, fazer auditoria interna e análise crítica pela direção</td><td>Relatório de auditoria interna e ata da reunião de análise crítica com decisões</td></tr>
+<tr><td>10. Melhoria</td><td>Tratar não conformidades e melhorar continuamente</td><td>Ações corretivas com análise de causa e verificação de eficácia</td></tr>
+</tbody>
+</table>
+<p>Cada cláusula está explicada em detalhe, com o que costuma gerar achado de auditoria, em <a href="/requisitos-da-iso-27001/">requisitos da ISO 27001: as cláusulas 4 a 10</a>.</p>
+
+<h2 id="anexo-a">Anexo A: os 93 controles e a Declaração de Aplicabilidade (SoA)</h2>
+<p>O Anexo A da ISO 27001:2022 é uma lista de referência com 93 controles de segurança, organizados em quatro temas. Nenhum deles é obrigatório por si só: a empresa escolhe os controles a partir da avaliação de riscos e justifica cada inclusão e cada exclusão em um documento chamado Declaração de Aplicabilidade, conhecido pela sigla em inglês SoA (Statement of Applicability).</p>
+<p>Os quatro temas ajudam a entender o alcance da norma:</p>
+<ul>
+<li><strong>37 controles organizacionais:</strong> políticas, gestão de ativos, relação com fornecedores, gestão de incidentes, continuidade, uso de serviços em nuvem.</li>
+<li><strong>8 controles de pessoas:</strong> verificação na contratação, termos de confidencialidade, conscientização, processo disciplinar, trabalho remoto.</li>
+<li><strong>14 controles físicos:</strong> perímetro, controle de entrada, mesa limpa e tela limpa, proteção de equipamentos, descarte seguro de mídias.</li>
+<li><strong>34 controles tecnológicos:</strong> gestão de acessos, autenticação, backup, registro de eventos (logs), criptografia, desenvolvimento seguro, prevenção de vazamento de dados.</li>
+</ul>
+<p>A SoA é o documento que liga tudo. Para cada um dos 93 controles, ela diz se ele se aplica, por quê, e se já está implementado. Uma empresa 100% em home office, por exemplo, pode justificar que boa parte dos controles de perímetro físico de escritório tem aplicação limitada, mas vai precisar mostrar como protege os notebooks na casa dos colaboradores e como trata o trabalho remoto. A justificativa precisa fazer sentido diante dos riscos levantados, não da conveniência.</p>
+<p>O achado mais comum nas auditorias é o que chamamos de SoA de fachada: o controle está marcado como implementado, mas não existe nenhum registro que o auditor possa conferir. Dizer que "os acessos são revisados trimestralmente" e não ter a última revisão salva equivale, para o auditor, a não ter o controle.</p>
+<p>Para aprofundar: a <a href="/iso-27001-e-iso-27002/">ISO 27002</a> traz a orientação de como implementar cada controle, a <a href="/iso-iec-27005-gestao-riscos-seguranca-informacao/">ISO/IEC 27005</a> orienta a gestão de riscos que sustenta a SoA, e o guia de <a href="/iso-27001-anexo-a-mapeamento-politicas/">mapeamento do Anexo A para políticas</a> mostra como transformar os controles em documentos que a equipe usa.</p>
+
+<h2 id="incidentes">A ISO 27001 evita vazamento de dados? Como ela trata incidentes</h2>
+<p>Nenhuma certificação impede que um incidente aconteça. O que a ISO 27001 exige é que a empresa esteja preparada para detectar, conter, comunicar e aprender com cada ocorrência, com papéis definidos, registro do que aconteceu e revisão posterior. Essa é a gestão de incidentes de segurança da informação, prevista nos controles organizacionais do Anexo A.</p>
+<p>Pense em uma situação comum: uma pessoa do financeiro clica em um e-mail falso que imita um fornecedor e digita a senha em uma página fraudulenta. Em uma empresa sem processo, o caso é descoberto dias depois, ninguém sabe quais dados foram acessados e a primeira reação é trocar senhas aleatoriamente. Em uma empresa com SGSI, a pessoa sabe a quem avisar, a conta é bloqueada, os registros de acesso mostram o que foi consultado, a área jurídica avalia se há comunicação obrigatória pela LGPD e, no fim, o caso vira um treinamento para o restante da equipe.</p>
+<p>Antes da auditoria externa, o auditor espera ver esse processo funcionando: incidentes registrados (mesmo os pequenos), testes de restauração de backup realizados e lições aprendidas aplicadas. Se o tema que preocupa você é sequestro de dados, veja <a href="/ransomware-e-iso-27001/">ransomware e ISO 27001</a>; para o controle que mais aparece nesses casos, leia o guia de <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">backup e cópia de segurança (controle 8.13)</a>.</p>
 
 <h2 id="como-obter-certificacao-brasil">Como obter a certificação ISO 27001 no Brasil?</h2>
-<p>No Brasil, a certificação ISO 27001 segue a <strong>ABNT NBR ISO/IEC 27001</strong>. Você opera um SGSI auditável (escopo, riscos, SoA, controles com registro, auditoria interna), contrata organismo <strong>acreditado pelo Inmetro/Cgcre</strong>, conclui estágios 1 e 2 e mantém o certificado por três anos. Consultoria prepara; certificadora emite.</p>
-<p>Resumo: <a href="/certificacao-iso-27001-etapas-prazo-custo/">etapas, prazo e custo</a> · <a href="/consultoria-iso-27001/">consultoria ISO 27001</a> · <a href="/como-implementar-a-iso-27001/">como implementar</a>.</p>
+<p>Para obter a certificação ISO 27001 no Brasil, a empresa implanta e opera o SGSI conforme a ABNT NBR ISO/IEC 27001, faz auditoria interna e análise crítica pela direção e contrata um organismo certificador acreditado, que realiza a auditoria em dois estágios. Aprovada, a empresa recebe o certificado, válido por três anos com auditorias de manutenção anuais.</p>
+<p>Em linhas gerais, o caminho tem esta sequência:</p>
+<ol>
+<li>Definir o escopo: quais serviços, unidades e pessoas o sistema vai cobrir.</li>
+<li>Avaliar os riscos e montar a Declaração de Aplicabilidade.</li>
+<li>Implantar os controles e operar o sistema por tempo suficiente para gerar registros.</li>
+<li>Fazer a auditoria interna e a análise crítica pela direção.</li>
+<li>Passar pela auditoria do organismo certificador, nos estágios 1 e 2, e tratar eventuais não conformidades.</li>
+</ol>
+<p>Cada etapa, com o que costuma atrasar o cronograma, está em <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001: etapas, prazo e custo</a>.</p>
+
 <h3 id="quem-certifica">Quem certifica a ISO 27001 no Brasil?</h3>
-<p>Quem certifica a ISO 27001 no Brasil são os <strong>organismos certificadores acreditados</strong> pela Cgcre/Inmetro ou por acreditadores membros do IAF. O certificado, que muita gente chama de selo ISO 27001, só vale quando emitido por um deles. A ISO não emite certificado, e a consultoria prepara a empresa, mas não certifica. Antes de contratar, confira a acreditação na <a href="http://www.inmetro.gov.br/organismos/" target="_blank" rel="noopener">consulta de organismos acreditados do Inmetro</a>.</p>
+<p>Quem certifica a ISO 27001 no Brasil são os <strong>organismos certificadores acreditados</strong> pela Cgcre/Inmetro ou por acreditadores membros do IAF (o fórum internacional que garante o reconhecimento mútuo dos certificados entre países). O certificado, que muita gente chama de selo ISO 27001, só tem valor quando emitido por um deles. A ISO, a organização que escreve a norma, não emite certificado, e a consultoria prepara a empresa, mas não certifica.</p>
+<p>O "selo" que aparece em sites e propostas é a marca de certificação do organismo, usada conforme as regras dele. O que o seu cliente vai conferir, porém, é o certificado: qual organismo emitiu, se ele é acreditado para a ISO/IEC 27001 e qual escopo está escrito ali. Antes de contratar, confira a acreditação na <a href="http://www.inmetro.gov.br/organismos/" target="_blank" rel="noopener">consulta de organismos acreditados do Inmetro</a>.</p>
 
+<h3 id="certificacao">Como funciona a auditoria de certificação?</h3>
+<p>A auditoria inicial acontece em dois estágios. No estágio 1, o auditor verifica se a empresa está pronta: escopo, avaliação de riscos, Declaração de Aplicabilidade, auditoria interna e análise crítica. No estágio 2, ele confere se o sistema funciona na prática, entrevistando quem executa e amostrando registros. Depois da certificação, vêm auditorias de manutenção anuais e, no terceiro ano, a recertificação.</p>
+<p>A quantidade de dias de auditoria não é escolhida livremente pelo organismo: ela segue a ISO/IEC 27006-1, a norma que define como os certificadores de SGSI devem trabalhar, e parte do número de pessoas dentro do escopo. O que acontece em cada estágio, com exemplos de perguntas do auditor, está no guia de <a href="/certificacao-iso-27001-etapas-prazo-custo/#fases">estágio 1 e estágio 2 da certificação</a>.</p>
+<p><strong>Caso real:</strong> na BB Tecnologia e Serviços (Conglomerado Banco do Brasil), o projeto conduzido pela Templum, com a consultora Jennifer à frente, concluiu a auditoria de certificação ISO 27001:2022 com <strong>zero não conformidades</strong> e recomendação para certificação pela QMS.</p>
 
-<div id="deo-lote-plano-p0-27001-cert-consult-2026-10-19">
-<h3 id="deo-qa-hub27001-brasil-orcamento">Como pedir orçamento de certificação e consultoria ISO 27001?</h3>
-<p>Informe pessoas no escopo, unidades, o que a empresa faz e maturidade de segurança. Separe proposta de <strong>consultoria</strong> (SGSI) e de <strong>organismo certificador</strong> (ciclo de 3 anos). <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27001&amp;norma=ISO%2027001">Diagnóstico gratuito</a> · <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a>.</p>
-<h3 id="deo-qa-hub27001-brasil-edital">Certificação ISO 27001 é exigida em contrato B2B ou edital?</h3>
-<p>Sim, em SaaS, dados sensíveis, financeiro e cadeias reguladas. O certificado precisa cobrir o serviço que o cliente contrata. <a href="/empresas-que-precisam-da-iso-27001/">Quem precisa da ISO 27001</a>.</p>
-</div>
-
-
-<h2 id="o-que-e">O que é a ISO 27001</h2>
-<p>A norma exige saber quais informações proteger, quais riscos existem e quais controles são proporcionais, com evidência. Não prescreve firewall ou produto: prescreve gestão de risco e melhoria contínua.</p>
-<p>Protege confidencialidade, integridade e disponibilidade (CID). Inclui papel, contrato físico e processo, não só dado digital.</p>
-<h3 id="para-que-serve">Para que serve a ISO 27001?</h3>
-<p>A ISO 27001 serve para proteger as informações da empresa com um sistema de gestão: identificar riscos, aplicar os controles necessários e provar isso com evidência. Na prática, a certificação ajuda a atender exigências de clientes, licitações e contratos com dados sensíveis, a reduzir incidentes e a sustentar a conformidade com a LGPD.</p>
-
-<h2 id="versao-2022">ISO 27001:2022 e transição</h2>
-<p>Anexo A: <strong>93 controles</strong> em quatro temas (organizacionais, pessoas, físicos, tecnológicos). Cláusulas 4 a 10 alinham ao Anexo SL (integração com ISO 9001/14001).</p>
-<p>Certificados na edição 2013 perderam validade após <strong>31 de outubro de 2025</strong>. Implementação nova já nasce na 2022.</p>
-<h3 id="norma-em-portugues">Onde encontrar a norma ISO 27001 em português?</h3>
-<p>A versão oficial em português é a <strong>ABNT NBR ISO/IEC 27001:2022</strong>, vendida pela ABNT no <a href="https://www.abntcatalogo.com.br/" target="_blank" rel="noopener">ABNT Catálogo</a>. Os PDFs gratuitos e as traduções livres que circulam na internet não são o texto oficial: podem ser da edição 2013 ou divergir da norma. Para implantar e ser auditado, use a edição oficial vigente.</p>
-
-<h2 id="quem-precisa">Quem precisa e por que exigem</h2>
-<p>Não é lei universal, mas virou exigência de contrato, RFP, due diligence e cadeia de fornecedores. <a href="/empresas-que-precisam-da-iso-27001/">Quais empresas precisam da ISO 27001</a>.</p>
-
-<h2 id="requisitos">Requisitos (cláusulas 4 a 10)</h2>
-<p>Contexto, liderança, planejamento (riscos e SoA), apoio, operação, avaliação (auditoria interna) e melhoria. Detalhe: <a href="/requisitos-da-iso-27001/">requisitos da ISO 27001</a>.</p>
-
-<h2 id="anexo-a">Anexo A e Declaração de Aplicabilidade (SoA)</h2>
-<p>93 controles; nenhum é obrigatório por lista fixa. A empresa justifica inclusão e exclusão na SoA com base em riscos. Guia de implementação: ISO/IEC 27002. Gestão de riscos: <a href="/iso-iec-27005-gestao-riscos-seguranca-informacao/">ISO/IEC 27005</a>. Mapeamento: <a href="/iso-27001-anexo-a-mapeamento-politicas/">Anexo A para políticas</a>.</p>
-<p>Achado frequente: controle marcado como implementado sem registro amostrável (SoA de fachada).</p>
-
-<h2 id="incidentes">Vazamento, incidente e protocolo</h2>
-<p>Certificação não impede incidente; exige <strong>gestão de incidentes de segurança da informação</strong>: papéis, registro, contenção, comunicação e lições aprendidas (Anexo A, tema organizacional).</p>
-<p>Se dados confidenciais vazaram e ninguém sabe escopo ou quem acessou, falta procedimento operacional, não só ferramenta. Antes da auditoria externa, o auditor espera evidência de tratamento de incidentes e testes (ex.: restauração de backup). <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">Backup 8.13</a> · <a href="/auditoria-iso-27001/">Auditoria ISO 27001</a>.</p>
-
-<h2 id="certificacao">Como funciona a certificação</h2>
-<p>O passo a passo da <strong>certificação ISO 27001</strong> (etapas, prazo e estágios 1 e 2) está no guia <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001: etapas, prazo e custo</a>. Resumo: estágio 1 (prontidão) e estágio 2 (evidência); certificado em ciclo de <strong>3 anos</strong> com manutenções. Implantar: <a href="/como-implementar-a-iso-27001/">passo a passo</a>.</p>
+<h3 id="orcamento">Como pedir orçamento de consultoria e de certificação?</h3>
+<p>Peça duas propostas separadas: uma de consultoria, para implantar o SGSI, e outra do organismo certificador, para as auditorias do ciclo de três anos. Para que as duas sejam realistas, tenha em mãos o número de pessoas no escopo, as unidades envolvidas, o que a empresa faz e como está a segurança hoje.</p>
+<p>Uma comparação justa olha para o ciclo inteiro e para o mesmo escopo. Proposta de certificadora que mostra só o primeiro ano esconde as manutenções; proposta de consultoria que não diz o que a sua equipe precisará fazer esconde a maior parte do esforço. Se quiser essa leitura para o seu caso, peça um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27001&amp;norma=ISO%2027001">diagnóstico gratuito</a>.</p>
 
 <h2 id="preco">Quanto custa a ISO 27001?</h2>
-<p>Como referência (dez/2026), projetos de consultoria para implantar o SGSI costumam ser <strong>a partir de R$ 40 mil</strong>, mas o valor varia bastante conforme o porte da empresa, o escopo (pessoas, unidades e serviços), a maturidade de segurança e o prazo. Não é preço fixo: só o diagnóstico define o investimento. A auditoria do organismo certificador é contratada à parte, por dias de auditoria, e se repete no ciclo de 3 anos. Conta completa em <a href="/quanto-custa-iso-27001/">quanto custa a ISO 27001</a> · fatores 27006-1: <a href="/certificacao-iso-27001-etapas-prazo-custo/#custo">custo na certificação</a>.</p>
+<p>O custo da ISO 27001 tem duas partes: a implantação do SGSI e a auditoria do organismo certificador. Como referência, a consultoria de implantação costuma ser <strong>a partir de R$ 40 mil</strong>. Esse valor varia bastante conforme o porte, o escopo e a maturidade de segurança da empresa, e só o diagnóstico define o investimento. A auditoria do organismo é paga à parte e se repete ao longo do ciclo de três anos.</p>
+<p>Na conta também entram as horas da sua equipe, a compra da norma e os controles que a avaliação de riscos indicar, como uma ferramenta de backup que ainda não existe. Para ver como cada fator pesa, leia <a href="/quanto-custa-iso-27001/">quanto custa a ISO 27001</a> e a explicação sobre <a href="/certificacao-iso-27001-etapas-prazo-custo/#custo">como os dias de auditoria são calculados</a>.</p>
 
-<h2 id="iso-27001-vs-mercado">ISO 27001 vs SOC 2, NIST e 27701</h2>
-<p>27001: SGSI certificável. SOC 2: relatório AICPA. NIST CSF: framework. 27701: privacidade. <a href="/iso-27000-vs-iso-27001/">27000 vs 27001</a> · <a href="/qual-a-relacao-da-iso-27001-com-a-iso-27701/">27001 e 27701</a>.</p>
+<h2 id="iso-27001-vs-mercado">ISO 27001, SOC 2, NIST CSF e ISO 27701: qual a diferença?</h2>
+<p>A ISO 27001 é a única desta lista que define um sistema de gestão certificável por organismo acreditado em qualquer país. As outras referências têm propósitos diferentes: algumas são relatórios de auditoria, outras são guias voluntários, e a ISO 27701 trata especificamente de privacidade.</p>
+<table>
+<thead><tr><th>Referência</th><th>O que é</th><th>Gera certificado?</th><th>Quando costuma aparecer</th></tr></thead>
+<tbody>
+<tr><td>ISO/IEC 27001</td><td>Requisitos do sistema de gestão da segurança da informação</td><td>Sim, por organismo acreditado</td><td>Contratos B2B, editais, homologação de fornecedores</td></tr>
+<tr><td>ISO/IEC 27002</td><td>Guia de implementação dos controles do Anexo A</td><td>Não</td><td>Durante a implantação, como manual de apoio</td></tr>
+<tr><td>SOC 2</td><td>Relatório de auditoria emitido por firma de auditoria segundo padrões do AICPA, entidade norte-americana</td><td>Não; gera um relatório</td><td>Clientes dos Estados Unidos, principalmente em SaaS</td></tr>
+<tr><td>NIST CSF</td><td>Estrutura voluntária de boas práticas criada pelo NIST, instituto norte-americano</td><td>Não</td><td>Programas internos de segurança e avaliações de maturidade</td></tr>
+<tr><td>ISO/IEC 27701</td><td>Sistema de gestão da privacidade da informação (dados pessoais)</td><td>Sim; desde 2025 pode ser certificada sem a 27001</td><td>Empresas que tratam grande volume de dados pessoais</td></tr>
+<tr><td>LGPD</td><td>Lei brasileira de proteção de dados pessoais</td><td>Não; é obrigação legal</td><td>Toda empresa que trata dados pessoais no Brasil</td></tr>
+</tbody>
+</table>
+<p>Para empresas brasileiras, a combinação mais comum é a ISO 27001 para a segurança como um todo e, quando o volume de dados pessoais é grande, a ISO 27701 para a privacidade. Veja a <a href="/qual-a-relacao-da-iso-27001-com-a-iso-27701/">relação entre a ISO 27001 e a ISO 27701</a>, a <a href="/relacao-do-lgpd-com-a-iso-27001/">relação entre a LGPD e a ISO 27001</a> e a <a href="/iso-27000-vs-iso-27001/">diferença entre a ISO 27000 e a ISO 27001</a>.</p>
 
-<h2 id="comecar">Por onde começar</h2>
-<p>Cinco decisões antes de comprar ferramenta ou contratar certificadora. Ordem importa: escopo e risco vêm antes de checklist de controles.</p>
+<h2 id="comecar">Por onde começar a implementar a ISO 27001?</h2>
+<p>Comece pelo motivo e pelo escopo, e não pelos documentos. As primeiras decisões definem o tamanho do projeto: por que certificar, qual serviço precisa estar coberto e quais riscos são mais relevantes. Só depois disso faz sentido escrever políticas, comprar ferramentas ou falar com certificadora.</p>
+<p>Imagine uma indústria de autopeças que guarda desenhos técnicos enviados pelas montadoras. A exigência veio de um cliente específico, preocupado com a confidencialidade desses projetos. Se a empresa começar baixando um pacote de 40 modelos de política, vai gastar meses documentando coisas que não reduzem o risco que o cliente apontou. Se começar pelo escopo (engenharia e o servidor de projetos) e pela avaliação de riscos, descobre rapidamente que o ponto crítico é o compartilhamento de arquivos com fornecedores, e concentra o esforço ali.</p>
+<p>Na prática, a sequência que funciona é esta:</p>
 <ol>
-<li>Definir por que certificar (cliente, edital, risco).</li>
-<li>Recortar escopo pelo serviço exigido.</li>
-<li>Avaliar riscos antes de documentar controles à toa.</li>
-<li>Operar tempo suficiente para gerar evidência.</li>
-<li>Auditoria interna e análise crítica antes do organismo.</li>
+<li><strong>Definir por que certificar.</strong> Exigência de cliente, edital ou redução de risco: o motivo orienta o escopo e o prazo.</li>
+<li><strong>Recortar o escopo pelo serviço exigido.</strong> Escopo largo demais multiplica o trabalho; estreito demais gera um certificado que não resolve a exigência.</li>
+<li><strong>Avaliar os riscos antes de documentar.</strong> É a avaliação que diz quais controles você precisa e em que profundidade.</li>
+<li><strong>Operar por tempo suficiente para gerar evidência.</strong> Revisões trimestrais precisam de trimestres; testes de backup precisam ter sido feitos.</li>
+<li><strong>Fazer a auditoria interna e a análise crítica antes do organismo.</strong> Sem elas, a certificação para no estágio 1.</li>
 </ol>
+<p>O passo a passo completo está em <a href="/como-implementar-a-iso-27001/">como implementar a ISO 27001</a>. Se a sua empresa tem menos de 50 pessoas, o guia de <a href="/iso-27001-para-pequenas-empresas/">ISO 27001 para pequenas empresas</a> mostra como manter o sistema proporcional ao porte.</p>
 
-<h2 id="nao-faz">O que a certificação não faz</h2>
+<h2 id="nao-faz">O que a certificação ISO 27001 não faz</h2>
+<p>A certificação comprova que existe um sistema de gestão funcionando dentro de um escopo definido. Ela não torna a empresa imune a ataques, não substitui a LGPD e não vale para áreas que ficaram fora do escopo. Conhecer esses limites evita expectativas erradas na diretoria e promessas exageradas para clientes.</p>
+<p>O certificado também não é permanente. Se o sistema parar de rodar depois da primeira auditoria, a manutenção anual vai mostrar isso, e não conformidades graves sem tratamento podem levar à suspensão. Da mesma forma, nenhuma ferramenta de GRC (software de governança, riscos e conformidade) entrega a certificação sozinha: o software ajuda a organizar registros, mas quem audita olha para o processo, para as decisões e para as pessoas que executam.</p>
+
+<p class="post-cta"><strong>Quer certificar com apoio?</strong> Conheça a <a href="https://templum.com.br/consultoria/iso-27001/">consultoria Templum para ISO 27001</a>, peça um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27001&amp;norma=ISO%2027001">diagnóstico gratuito</a> ou veja o <a href="/certificacao-iso-27001-etapas-prazo-custo/">guia de certificação ISO 27001</a>.</p>
+
+<h2 id="aprofunde">Para continuar: outros guias sobre a ISO 27001</h2>
+<p>Escolha o próximo passo conforme a sua dúvida:</p>
 <ul>
-<li>Não garante zero incidentes.</li>
-<li>Não substitui LGPD sozinha.</li>
-<li>Não cobre o que ficou fora do escopo.</li>
-<li>Não é permanente sem manutenção anual.</li>
+<li>Para planejar o projeto: <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001: etapas, prazo e custo</a> e <a href="/como-implementar-a-iso-27001/">como implementar a ISO 27001 passo a passo</a>.</li>
+<li>Para montar o orçamento: <a href="/quanto-custa-iso-27001/">quanto custa a ISO 27001 no Brasil</a>.</li>
+<li>Para entender cada exigência: <a href="/requisitos-da-iso-27001/">requisitos da ISO 27001, cláusula por cláusula</a> e <a href="/auditoria-iso-27001/">o que o auditor pede na auditoria ISO 27001</a>.</li>
+<li>Para decidir sobre apoio externo: <a href="/consultoria-iso-27001/">o que faz uma consultoria ISO 27001</a> e <a href="/como-escolher-consultoria-iso/">como escolher uma consultoria ISO</a>.</li>
+<li>Para preparar a equipe: <a href="/treinamento-iso-27001/">treinamentos e recursos sobre ISO 27001</a>.</li>
+<li>Para tratar privacidade junto: <a href="/iso-27701-2025-o-que-muda-independencia-da-iso-27001/">o que mudou na ISO 27701:2025</a> e <a href="/consultoria-iso-27701/">consultoria ISO 27701</a>.</li>
 </ul>
-
-
-<p class="post-cta"><strong>Quer certificar com apoio?</strong> <a href="https://templum.com.br/consultoria/iso-27001/">Consultoria Templum ISO 27001</a> · <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27001&amp;norma=ISO%2027001">Diagnóstico gratuito</a> · <a href="/certificacao-iso-27001-etapas-prazo-custo/">Guia de certificação ISO 27001</a></p>
-
-<h2 id="aprofunde">Leia também sobre a ISO 27001</h2>
-<ul>
-<li><a href="/certificacao-iso-27001-etapas-prazo-custo/">Certificação: etapas, prazo e custo</a></li>
-<li><a href="/quanto-custa-iso-27001/">Quanto custa a ISO 27001 (preço no Brasil)</a></li>
-<li><a href="/requisitos-da-iso-27001/">Requisitos cláusulas 4 a 10</a></li>
-<li><a href="/como-implementar-a-iso-27001/">Como implementar</a></li>
-<li><a href="/consultoria-iso-27001/">Consultoria ISO 27001</a></li>
-<li><a href="/auditoria-iso-27001/">Auditoria ISO 27001</a></li>
-<li><a href="/iso-27001-para-pequenas-empresas/">ISO 27001 para PME</a></li>
-<li><a href="/relacao-do-lgpd-com-a-iso-27001/">LGPD e ISO 27001</a></li>
-<li><a href="/treinamento-iso-27001/">Treinamento ISO 27001</a></li>
-<li><a href="/como-escolher-consultoria-iso/">Como escolher consultoria</a></li>
-<li><a href="/iso-27701-2025-o-que-muda-independencia-da-iso-27001/">ISO 27701:2025 (privacidade)</a></li>
-<li><a href="/como-implementar-a-iso-27701/">Implementar ISO 27701</a></li>
-<li><a href="/certificacao-iso-27701-etapas-e-requisitos/">Certificar ISO 27701</a></li>
-<li><a href="/consultoria-iso-27701/">Consultoria ISO 27701</a></li>
-</ul>
-<p><a href="https://templum.com.br/consultoria/iso-27001/">Consultoria Templum ISO 27001</a> · <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27001&amp;norma=ISO%2027001">Diagnóstico gratuito</a></p>
+<p>Se preferir conversar sobre o seu cenário, conheça a <a href="https://templum.com.br/consultoria/iso-27001/">consultoria Templum para ISO 27001</a> ou solicite um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-27001&amp;norma=ISO%2027001">diagnóstico gratuito</a>.</p>

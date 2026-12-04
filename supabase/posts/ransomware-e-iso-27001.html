@@ -1,79 +1,101 @@
-<p><strong>A ISO 27001 não é um antivírus e não promete zero ataque hacker.</strong> O que a norma faz é organizar um sistema de gestão da segurança da informação (SGSI): riscos mapeados, controles no dia a dia, backup que se restaura, resposta a incidente com dono e um jeito de seguir operando se o sistema cair. Quem pergunta se a ISO 27001 protege contra ataques hackers precisa dessa resposta direta: reduz probabilidade e impacto; não elimina a invasão.</p>
-<p>Este guia do blog Certificação ISO (Templum) amarra a dor do ataque hacker (incluindo o tipo que trava sistemas e pede pagamento, o ransomware) à <a href="/iso-27001/">ISO 27001</a>, aos controles do Anexo A e ao caminho de <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação</a>. Implantação: <a href="/consultoria-iso-27001/">consultoria ISO 27001</a>.</p>
+<p><strong>A ISO 27001 protege contra ataques hackers e ransomware no sentido de reduzir a chance de o ataque dar certo e o tamanho do estrago quando ele acontece.</strong> Ela não deixa nenhuma empresa imune. O que a norma faz é organizar um sistema de gestão da segurança da informação (SGSI): riscos mapeados, controles funcionando no dia a dia, backup que de fato se restaura, resposta a incidente com dono e um plano para continuar operando se os sistemas caírem.</p>
+<p>A pergunta que mais ajuda é outra: se um ataque travasse todos os seus sistemas amanhã às sete da manhã, quanto tempo sua empresa ficaria parada, e quem saberia o que fazer na primeira hora? Este guia mostra o que a <a href="/iso-27001/">ISO 27001</a> cobre, quais controles fazem mais diferença, um ataque realista com e sem SGSI e o que o auditor verifica na <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação</a>, com ou sem apoio de uma <a href="/consultoria-iso-27001/">consultoria ISO 27001</a>.</p>
 
 <div class="geo-fro" style="display:grid;gap:12px;margin:20px 0 28px;">
-<div style="border-left:4px solid var(--orange,#e85d04);padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Fato.</strong> Ataque hacker que cifra ou trava sistemas e pede pagamento (ransomware) é um dos cenários mais comuns de parada. A ISO 27001 exige avaliação de risco, Declaração de Aplicabilidade (SoA) e evidência de controles como backup (8.13), gestão de incidentes (5.24 a 5.28) e continuidade (5.29 e 5.30).</div>
-<div style="border-left:4px solid #b45309;padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Risco.</strong> Tratar ataque hacker só com ferramenta pontual (antimalware na ponta) e deixar backup sem teste de restauração, acesso privilegiado solto ou incidente sem protocolo costuma transformar a invasão em parada de dias e em não conformidade na auditoria.</div>
-<div style="border-left:4px solid #0f766e;padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Oportunidade.</strong> Com SGSI operando, a empresa sabe o que é crítico, quem responde na primeira hora, se o backup sobrevive ao mesmo erro do principal e como provar isso ao cliente, ao edital e ao organismo certificador.</div>
+<div style="border-left:4px solid var(--orange,#e85d04);padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Fato.</strong> A ISO 27001 exige avaliação de riscos, Declaração de Aplicabilidade e evidência de que os controles escolhidos funcionam. Para ransomware, os mais decisivos são backup (8.13), gestão de vulnerabilidades (8.8), conscientização (6.3), controle de acesso, gestão de incidentes (5.24 a 5.28) e continuidade (5.29 e 5.30).</div>
+<div style="border-left:4px solid #b45309;padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Risco.</strong> Confiar só no antivírus, com backup sem teste, contas de administrador soltas e nenhum protocolo de incidente, costuma transformar uma invasão em dias de parada.</div>
+<div style="border-left:4px solid #0f766e;padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Oportunidade.</strong> Com o SGSI operando, a empresa sabe o que é crítico, quem age na primeira hora, se o backup sobrevive ao ataque e como provar isso ao cliente, ao edital e ao organismo certificador.</div>
 </div>
 
-<h2 id="respostas-diretas">Respostas diretas: ataques hackers e ISO 27001</h2>
-<p>Resumo para quem precisa decidir rápido se a norma entra na conversa de proteção, certificação e orçamento. O detalhe está nas seções abaixo.</p>
-<ul>
-<li><strong>A ISO 27001 protege contra ataques hackers?</strong> Não como escudo absoluto. Ela organiza prevenção, detecção, resposta, backup testado e continuidade. Sem isso, o ataque encontra empresa sem dono na primeira hora.</li>
-<li><strong>O certificado impede o ataque?</strong> Não. O certificado prova que um organismo acreditado auditou o SGSI. Continuidade e backup testado são o que limitam o prejuízo depois da invasão.</li>
-<li><strong>Quais controles mais importam nesse cenário?</strong> Backup e restauração (8.13), gestão de incidentes (5.24 a 5.28), continuidade (5.29 e 5.30), acessos e privilégios, malware, mudanças e fornecedores. Mapa: <a href="/iso-27001-anexo-a-mapeamento-politicas/">Anexo A e políticas</a>.</li>
-<li><strong>Backup “existe” basta?</strong> Não. O auditor e a operação precisam de teste de restauração em ambiente separado. Arquivo que some junto com o servidor principal não segura o negócio. Guia: <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">controle 8.13</a>.</li>
-<li><strong>Como obter a certificação ISO 27001?</strong> Escopo, riscos, SoA, controles com registro, auditoria interna, análise crítica, organismo acreditado (estágios 1 e 2). <a href="/certificacao-iso-27001-etapas-prazo-custo/">Etapas, prazo e custo</a>.</li>
-<li><strong>Onde pedir apoio?</strong> <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a> · <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=ransomware-e-iso-27001&amp;norma=ISO%2027001">diagnóstico gratuito</a> · <a href="/quanto-custa-iso-27001/">quanto custa</a>.</li>
-</ul>
+<h2 id="respostas-diretas">Respostas diretas: ataques hackers, ransomware e ISO 27001</h2>
+<p><strong>A ISO 27001 protege contra ataques hackers?</strong> Ela reduz a probabilidade e o impacto, porque obriga a empresa a tratar o risco com controles de prevenção, detecção, resposta e recuperação. Nenhuma norma garante que o ataque não vai acontecer.</p>
+<p><strong>O certificado impede o ataque?</strong> Não. Ele prova que um organismo acreditado auditou o SGSI e o encontrou funcionando. Quem limita o prejuízo é o que está por trás: backup testado, acessos controlados e uma equipe que sabe o que fazer.</p>
+<p><strong>Quais controles mais importam contra ransomware?</strong> Backup, gestão de vulnerabilidades e proteção contra malware, conscientização, controle de acesso, gestão de incidentes e continuidade, explicados abaixo. O mapa completo está em <a href="/iso-27001-anexo-a-mapeamento-politicas/">Anexo A e políticas</a>.</p>
+<p><strong>Ter backup basta?</strong> Só se ele estiver separado da rede atingida e tiver sido restaurado com sucesso num teste recente. Backup cifrado junto com o servidor principal não salva ninguém. Veja o guia do <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">controle 8.13 de backup</a>.</p>
+<p><strong>Onde pedir apoio?</strong> Para saber como sua empresa está nesses pontos, peça um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=ransomware-e-iso-27001&amp;norma=ISO%2027001">diagnóstico gratuito</a>. Para entender o investimento de um projeto, veja <a href="/quanto-custa-iso-27001/">quanto custa a ISO 27001</a> e como funciona a <a href="/consultoria-iso-27001/">consultoria ISO 27001</a>.</p>
 
-<h2 id="o-que-e-ransomware">O que é um ataque hacker desse tipo e por que a empresa para</h2>
-<p>Quando a gente fala de ataque hacker no dia a dia da empresa, um dos tipos mais comuns é o que bloqueia o acesso a sistemas ou dados (em geral com criptografia) e exige pagamento para devolver o controle. Esse tipo tem nome técnico: ransomware. O prejuízo raramente é só o pedido de resgate. A fila começa quando pedido, nota fiscal, atendimento ou produção dependem do sistema que caiu.</p>
-<p>Na prática, três falhas se repetem depois do incidente:</p>
-<ul>
-<li><strong>Backup que não restaura</strong> ou que está na mesma rede atingida.</li>
-<li><strong>Acesso privilegiado amplo</strong>, sem revisão e sem segregação.</li>
-<li><strong>Incidente sem dono</strong>: ninguém decide contenção, comunicação com cliente e registro na primeira hora.</li>
-</ul>
-<p>Esses três pontos são exatamente o tipo de evidência que a auditoria de ISO 27001 procura quando o risco de indisponibilidade e de sequestro de dados está na avaliação de riscos da empresa.</p>
+<h2 id="o-que-e-ransomware">O que é ransomware e por que ele para a empresa?</h2>
+<p>Ransomware é um tipo de ataque em que o invasor bloqueia o acesso a sistemas e arquivos, em geral cifrando os dados, e exige pagamento para devolver o controle. Em muitos casos, antes de cifrar, o criminoso copia informações e ameaça publicá-las, o que soma um problema de vazamento ao de indisponibilidade.</p>
+<p>O ataque raramente começa no dia do pedido de resgate. A porta de entrada costuma ser comum: um e-mail falso que leva alguém a digitar a senha numa página clonada, uma senha vazada no acesso remoto, uma falha num equipamento que ninguém atualizou ou um fornecedor com permissões demais. Depois, o invasor procura contas com mais privilégio, mapeia servidores e backups e escolhe o momento de agir, muitas vezes numa noite de sexta ou num feriado.</p>
+<p>O prejuízo maior quase nunca é o valor pedido: ele aparece quando o pedido de venda não entra, a nota fiscal não sai e a produção para. Pagar também não resolve com segurança, porque não há garantia de que a chave funcione nem de que os dados copiados não sejam divulgados, e a decisão envolve jurídico, seguradora e, havendo dados pessoais, a LGPD. A pergunta útil é como evitar a entrada e quanto tempo sua empresa leva para voltar a operar sem depender do criminoso.</p>
 
 <h2 id="iso-27001-protege">A ISO 27001 protege contra ataques hackers?</h2>
-<p>Sim no sentido de <strong>sistema</strong>: a norma obriga a empresa a tratar o risco de forma explícita, escolher controles na SoA e operar com registro. Não no sentido de garantia absoluta: nenhuma norma substitui patch, higiene de acesso e gente treinada.</p>
-<p>O encaixe com ataque hacker (incluindo ransomware) passa por estes blocos do SGSI. Cada um precisa de parágrafo de evidência, não de política na gaveta:</p>
-<ul>
-<li><strong>Avaliação de riscos (cláusula 6.1).</strong> Nomear ataque hacker, indisponibilidade e perda de dados como cenários, com impacto no negócio e tratamento escolhido.</li>
-<li><strong>Backup (controle 8.13).</strong> Cópia, frequência, retenção e <strong>teste de restauração</strong>. Sem teste, o controle é declaração. Detalhe em <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">backup e cópia de segurança</a>.</li>
-<li><strong>Incidentes (controles 5.24 a 5.28).</strong> Quem decide, quem fala com cliente, o que se registra, o que se aprende depois. Vazamento ou sequestro sem protocolo gera achado no estágio 2. Contexto no hub: <a href="/iso-27001/#incidentes">incidentes na ISO 27001</a>.</li>
-<li><strong>Continuidade (controles 5.29 e 5.30).</strong> Como o serviço essencial segue durante a interrupção. O ataque pode durar horas; a fila do cliente dura dias se não houver plano.</li>
-<li><strong>Acessos, malwares, mudanças e fornecedores.</strong> Contas privilegiadas, proteção contra malware, mudança com aprovação e volta atrás, e terceiros que operam pedaço crítico. Visão do Anexo A: <a href="/iso-27001-anexo-a-mapeamento-politicas/">mapeamento de políticas</a>.</li>
-</ul>
-<p>Requisitos auditáveis das cláusulas 4 a 10: <a href="/requisitos-da-iso-27001/">requisitos da ISO 27001</a>.</p>
+<p>A ISO 27001 protege no sentido de sistema: obriga a empresa a nomear o risco de ataque, decidir como tratá-lo, implantar controles proporcionais e provar que funcionam. Não protege no sentido de garantia, porque nenhuma norma substitui sistemas atualizados, disciplina de acessos e pessoas atentas.</p>
+<p>Na prática, a norma exige quatro coisas: uma avaliação de riscos (cláusula 6.1) em que ransomware e perda de dados aparecem com impacto medido no negócio; a Declaração de Aplicabilidade, documento que lista os controles do Anexo A aplicáveis à empresa e o motivo; evidência de operação, como testes de backup, revisões de acesso e registros de incidente; e melhoria contínua, em que cada incidente ou quase incidente vira aprendizado registrado.</p>
+<p>A norma não escolhe ferramentas por você nem exige o mesmo nível de proteção de todos: uma distribuidora regional e um banco terão controles diferentes, porque os riscos são diferentes. Os requisitos completos das cláusulas 4 a 10 estão explicados em <a href="/requisitos-da-iso-27001/">requisitos da ISO 27001</a>.</p>
+
+<h2 id="controles-ransomware">Quais controles do Anexo A mais ajudam contra ransomware?</h2>
+<p>O Anexo A da ISO 27001:2022 reúne 93 controles em quatro temas: 37 organizacionais, 8 de pessoas, 14 físicos e 34 tecnológicos. Contra ransomware, seis grupos fazem a maior diferença, cada um atuando num momento do ataque, da porta de entrada à recuperação.</p>
+
+<h3>Backup e teste de restauração (8.13)</h3>
+<p>O controle 8.13 pede cópias de informações, sistemas e configurações, com frequência e retenção definidas e testes de restauração. Contra ransomware, dois detalhes decidem: uma cópia fora do alcance de quem invadiu a rede (desconectada ou protegida contra alteração) e restauração testada. Imagine um escritório que faz backup diário num disco ligado ao próprio servidor: no dia do ataque, o disco é cifrado junto. O controle bem aplicado evita isso e responde, antes da crise, quanto tempo o sistema principal leva para voltar.</p>
+
+<h3>Gestão de vulnerabilidades técnicas e proteção contra malware (8.8 e 8.7)</h3>
+<p>Muitos ataques entram por falhas já corrigidas pelo fabricante, em equipamentos que ninguém atualizou. O controle 8.8 exige que a empresa saiba quais sistemas tem, acompanhe as vulnerabilidades publicadas e corrija num prazo proporcional ao risco, começando pelo que fica exposto à internet, como acesso remoto e firewall. O 8.7 vai além do antivírus: bloqueia anexos perigosos e restringe quem instala programas.</p>
+
+<h3>Conscientização da equipe (6.3)</h3>
+<p>O controle 6.3 pede conscientização e treinamento recorrentes, compatíveis com a função. É o que faz a assistente financeira desconfiar do e-mail de "segunda via de boleto" com link estranho e avisar a TI em vez de clicar. A conscientização eficaz usa exemplos reconhecíveis, ensina a reportar sem medo de bronca e é medida com simulações de e-mail falso.</p>
+
+<h3>Controle de acesso e contas privilegiadas (5.15, 5.18, 8.2 e 8.5)</h3>
+<p>Depois de entrar, o invasor precisa de privilégio para chegar aos servidores e apagar backups. Os controles de acesso (5.15), revisão de direitos de acesso (5.18), acesso privilegiado (8.2) e autenticação segura (8.5) tiram esse caminho. Isso significa contas de administrador separadas das de uso diário, dois fatores no acesso remoto e no e-mail, remoção rápida de acessos de quem saiu e revisão periódica. Um ataque que compromete a conta de um vendedor sem privilégio tende a ficar contido; o mesmo ataque numa conta de administrador compartilhada por toda a TI alcança a empresa inteira.</p>
+
+<h3>Gestão de incidentes (5.24 a 5.28)</h3>
+<p>Os controles de 5.24 a 5.28 cobrem o planejamento da resposta, a avaliação dos eventos, a resposta em si, o aprendizado e a coleta de evidências. No dia a dia: quem decide desligar a rede, quem fala com os clientes, quem aciona jurídico e seguradora, como se avalia a comunicação à ANPD e aos titulares e o que se registra para entender a causa. Sem isso, a primeira hora vira uma sequência de ligações desencontradas. Veja mais em <a href="/iso-27001/#incidentes">incidentes na ISO 27001</a>.</p>
+
+<h3>Continuidade de negócios (5.29 e 5.30)</h3>
+<p>O controle 5.29 trata da segurança da informação durante uma interrupção, e o 5.30 da prontidão da tecnologia para a continuidade. Juntos, respondem como o serviço essencial continua enquanto os sistemas são recuperados: notas fiscais em contingência, lista impressa dos pedidos do dia, prioridade de restauração definida antes (primeiro o faturamento). O ataque pode durar horas; sem plano, a fila de clientes dura semanas.</p>
+
+<p>Monitoramento (8.15 e 8.16), segregação de redes (8.20 e 8.22) e segurança com fornecedores (5.19 a 5.22) reforçam esses seis, na profundidade que a sua avaliação de riscos indicar.</p>
 
 <style>.banner-sgsi{position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px}.banner-sgsi>div{min-width:0}.banner-sgsi img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none}.banner-sgsi strong{display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px}.banner-sgsi p{font-size:14.5px;color:var(--text-mid);margin:0 0 14px}.banner-sgsi a.btn{text-decoration:none}.banner-sgsi a.btn::after{content:"";position:absolute;inset:0}@media(max-width:560px){.banner-sgsi{flex-direction:column;align-items:flex-start}}</style>
 <div class="banner-sgsi" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Quer isso avaliado na sua empresa?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Diagnóstico gratuito do seu SGSI: onde estão as lacunas de backup, incidente e continuidade, antes de o auditor apontar.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=ransomware-e-iso-27001&amp;utm_term=iso-27001&amp;norma=ISO%2027001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-27001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
 
-<h2 id="certificacao">Certificação ISO 27001: o que o auditor quer ver</h2>
-<p>Certificar é provar, com auditoria independente, que o SGSI funciona. No estágio 1 o organismo olha prontidão documental. No estágio 2 pergunta “mostre a última vez que isso aconteceu”: restauração testada, incidente registrado, acesso revisado.</p>
-<p>Para o cenário de ataque hacker, a evidência típica inclui:</p>
-<ul>
-<li>risco de ataque hacker ou indisponibilidade tratado na avaliação de riscos;</li>
-<li>controles correspondentes marcados na SoA;</li>
-<li>registros de teste de backup e de exercícios ou incidentes reais;</li>
-<li>auditoria interna e análise crítica pela direção já feitas.</li>
-</ul>
-<p>Passo a passo, prazo e custo: <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001</a>. Consultoria prepara; organismo acreditado emite. Não podem ser a mesma empresa no mesmo ciclo. <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a>.</p>
+<h2 id="cenario-ataque">Cenário realista: o mesmo ataque com e sem SGSI</h2>
+<p>Acompanhe um ataque do começo ao fim. O cenário é ilustrativo e não descreve nenhuma empresa real. Imagine uma indústria de embalagens com 180 funcionários no interior, com sistema de gestão (ERP) em servidor próprio, faturamento diário e caminhões que saem às seis da manhã.</p>
 
-<h2 id="o-que-fazer">O que fazer agora (antes do próximo ataque)</h2>
-<p>O passo útil é pequeno e dá para verificar na próxima reunião de direção. Não espere o certificado para começar:</p>
-<ul>
-<li><strong>Liste os sistemas que param faturamento ou atendimento em 24 horas.</strong> Sem essa lista, o risco de ataque hacker não está nomeado.</li>
-<li><strong>Teste a restauração do backup em ambiente separado.</strong> Anote data, responsável e tempo de retorno. Isso é evidência do 8.13.</li>
-<li><strong>Defina quem decide e quem fala na primeira hora.</strong> Contenção, cliente e registro. Depois vem a causa técnica.</li>
-<li><strong>Revise contas privilegiadas e acesso remoto.</strong> Menos privilégio permanente, mais registro de quem entrou.</li>
-<li><strong>Se a meta é certificado,</strong> feche escopo, riscos e SoA e rode auditoria interna antes de chamar o organismo. Guia: <a href="/certificacao-iso-27001-etapas-prazo-custo/#passos-e-prazo-certificacao">passos da certificação</a>.</li>
-</ul>
+<h3>Versão 1: a empresa sem sistema de gestão</h3>
+<p>Numa terça-feira, um comprador recebe um e-mail que parece de um fornecedor, com o assunto "atualização de dados bancários", clica no link e digita a senha numa página idêntica à de login. Sem autenticação em dois fatores, o invasor entra no e-mail e encontra a senha da VPN que o comprador tinha enviado para si mesmo. Dentro da rede, descobre que a TI usa uma única conta de administrador em todos os servidores. Por duas semanas, sem monitoramento, ninguém percebe nada. Na sexta à noite, o ransomware cifra o ERP, o servidor de arquivos e o disco de backup, que ficava ligado à mesma rede. Na segunda às seis, os caminhões não saem porque não há nota fiscal. O diretor descobre pelo gerente de expedição, ninguém sabe quem liga para quem, e a primeira decisão é religar os servidores, o que espalha o problema para as estações ainda limpas.</p>
 
-<p class="post-cta"><strong>Quer montar o SGSI com apoio?</strong> <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a> · <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=ransomware-e-iso-27001&amp;norma=ISO%2027001">Diagnóstico gratuito</a> · <a href="/certificacao-iso-27001-etapas-prazo-custo/">Certificação: etapas, prazo e custo</a></p>
+<h3>Versão 2: a mesma empresa com SGSI operando</h3>
+<p>O e-mail falso chega igual. O comprador, que fez uma simulação de e-mail falso dois meses antes, estranha o pedido e reporta pelo canal de segurança, e a TI bloqueia o domínio (6.3). Se outra pessoa clicar e digitar a senha, os dois fatores impedem o acesso ao e-mail e à VPN (8.5). Se o invasor tentasse uma falha no firewall, ela já teria sido corrigida no ciclo mensal, porque o equipamento exposto à internet era prioridade (8.8). Com uma conta comum, o invasor não alcança os servidores, porque as contas de administrador são separadas (8.2), e o monitoramento acusa acessos fora do padrão (8.16). Se a cifragem acontecer mesmo assim, o plano de resposta define quem isola a rede, quem fala com clientes e quem avalia a comunicação à ANPD (5.24 a 5.28). O backup fora da rede está intacto, e o último teste registrado mostrou quanto tempo o ERP leva para voltar (8.13). Enquanto isso, a expedição emite notas em contingência e prioriza os pedidos dos clientes principais, conforme o plano de continuidade (5.29 e 5.30).</p>
+
+<h3>O que mudou entre as duas versões</h3>
+<table>
+<thead><tr><th>Momento do ataque</th><th>Sem SGSI</th><th>Com SGSI</th></tr></thead>
+<tbody>
+<tr><td>E-mail falso</td><td>Clique e senha entregue</td><td>Funcionário reconhece e reporta; dois fatores barram quem clicou</td></tr>
+<tr><td>Entrada na rede</td><td>Senha da VPN encontrada no e-mail</td><td>Falha do firewall já corrigida; VPN exige segundo fator</td></tr>
+<tr><td>Movimento interno</td><td>Uma conta de administrador abre todos os servidores</td><td>Contas privilegiadas separadas e monitoradas</td></tr>
+<tr><td>Cifragem</td><td>ERP, arquivos e backup cifrados juntos</td><td>Backup separado e intacto</td></tr>
+<tr><td>Primeira hora</td><td>Ninguém sabe quem decide</td><td>Plano de incidente com responsáveis definidos</td></tr>
+<tr><td>Operação</td><td>Expedição parada sem previsão</td><td>Notas em contingência e restauração na ordem planejada</td></tr>
+</tbody>
+</table>
+<p>A versão 2 não promete que o ataque falha: cada camada reduz a chance de ele avançar ou o tempo de recuperação se avançar. É essa lógica de camadas, com evidência, que a ISO 27001 organiza.</p>
+
+<h2 id="certificacao">Certificação ISO 27001: o que o auditor verifica nesse tema</h2>
+<p>Certificar é provar, com auditoria de um organismo certificador acreditado, que o SGSI funciona. Para ransomware, o auditor quer ver o risco nomeado na avaliação, os controles correspondentes na Declaração de Aplicabilidade e registros de que eles operam, como testes de backup e incidentes tratados.</p>
+<p>A auditoria acontece em dois estágios. No estágio 1, o auditor avalia se escopo, metodologia de riscos, Declaração de Aplicabilidade e políticas estão prontos. No estágio 2, pede evidência de operação: "mostre o último teste de restauração", "mostre a revisão de acessos do trimestre", "mostre como foi tratado o último incidente". Antes disso, a empresa precisa ter feito ao menos uma auditoria interna e uma análise crítica pela direção. A consultoria prepara a empresa e o organismo acreditado emite o certificado, funções que não podem ser exercidas pela mesma empresa no mesmo ciclo. O passo a passo está em <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001: etapas, prazo e custo</a>.</p>
+
+<h2 id="o-que-fazer">O que fazer agora, antes do próximo ataque</h2>
+<p>Você não precisa esperar o certificado para reduzir o risco. Estes cinco passos cabem em poucas semanas e já produzem evidência útil para o SGSI:</p>
+<ol>
+<li><strong>Liste os sistemas que param faturamento ou atendimento em 24 horas.</strong> É o que proteger e restaurar primeiro, e o ponto de partida da avaliação de riscos.</li>
+<li><strong>Teste a restauração do backup em ambiente separado.</strong> Restaure o sistema mais crítico, anote data, responsável e tempo até voltar e confirme que uma cópia fica fora da rede.</li>
+<li><strong>Defina quem decide e quem comunica na primeira hora.</strong> Contenção, contato com clientes, jurídico e registro. Coloque os nomes e telefones num documento que exista também fora dos sistemas.</li>
+<li><strong>Revise contas privilegiadas e acesso remoto.</strong> Separe contas de administrador, ative autenticação em dois fatores no e-mail e na VPN e remova acessos de ex-funcionários e fornecedores antigos.</li>
+<li><strong>Se a meta é certificar,</strong> defina o escopo, faça a avaliação de riscos e monte a Declaração de Aplicabilidade antes de chamar o organismo. O roteiro está em <a href="/certificacao-iso-27001-etapas-prazo-custo/#passos-e-prazo-certificacao">passos da certificação ISO 27001</a>.</li>
+</ol>
+
+<p class="post-cta"><strong>Quer montar o SGSI com apoio?</strong> Conheça a <a href="/consultoria-iso-27001/">consultoria ISO 27001</a>, peça um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=ransomware-e-iso-27001&amp;norma=ISO%2027001">diagnóstico gratuito</a> ou veja as <a href="/certificacao-iso-27001-etapas-prazo-custo/">etapas, prazos e custos da certificação</a>.</p>
 
 <div class="banner-sgsi" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Quer isso avaliado na sua empresa?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Diagnóstico gratuito do seu SGSI: lacunas de controle ligadas a ataque hacker, antes de o auditor apontar.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=ransomware-e-iso-27001&amp;utm_term=fechamento&amp;norma=ISO%2027001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-27001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
 
 <h2 id="aprofunde">Aprofunde</h2>
-<p>Se a pergunta era ataque hacker e ISO 27001, o próximo detalhe costuma ser certificação, backup ou implementação do SGSI. Use estes guias:</p>
 <ul>
-<li><a href="/iso-27001/">ISO 27001: o que é</a> · <a href="/requisitos-da-iso-27001/">requisitos (cláusulas 4 a 10)</a></li>
-<li><a href="/certificacao-iso-27001-etapas-prazo-custo/">Certificação ISO 27001: etapas, prazo e custo</a></li>
-<li><a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">Backup e cópia de segurança (8.13)</a></li>
-<li><a href="/como-implementar-a-iso-27001/">Como implementar a ISO 27001</a> · <a href="/consultoria-iso-27001/">consultoria</a></li>
-<li><a href="/apagao-de-voos-nos-eua-foi-ataque-hacker/">Pane aérea e ISO 27001</a> · <a href="/queda-da-microsoft-roubo-binance-foi-ataque-hacker/">queda da Microsoft e ISO 27001</a></li>
+<li>Para o panorama da norma, leia <a href="/iso-27001/">o que é a ISO 27001</a> e o detalhamento dos <a href="/requisitos-da-iso-27001/">requisitos das cláusulas 4 a 10</a>.</li>
+<li>Para o caminho até o certificado, veja <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001: etapas, prazo e custo</a>.</li>
+<li>Para aprofundar a recuperação de dados, leia o guia de <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">backup e cópia de segurança (controle 8.13)</a>.</li>
+<li>Para organizar o projeto, siga <a href="/como-implementar-a-iso-27001/">como implementar a ISO 27001</a> ou conheça a <a href="/consultoria-iso-27001/">consultoria ISO 27001</a>.</li>
+<li>Para casos de grande repercussão analisados pela ótica da norma, veja <a href="/apagao-de-voos-nos-eua-foi-ataque-hacker/">o apagão de voos nos EUA</a> e <a href="/queda-da-microsoft-roubo-binance-foi-ataque-hacker/">a queda da Microsoft e o roubo na Binance</a>.</li>
 </ul>

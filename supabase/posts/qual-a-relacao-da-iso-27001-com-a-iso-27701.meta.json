@@ -1,24 +1,32 @@
 {
  "title": "Qual a relação da ISO 27001 com a ISO 27701?",
  "seo_title": "ISO 27001 e ISO 27701: qual a diferença?",
- "seo_description": "A ISO 27701 trata da privacidade de dados pessoais e, desde a edição de 2025, é certificável sem a ISO 27001. Veja o que mudou e o que as duas compartilham.",
- "tldr": "A ISO 27001 cuida da segurança de toda a informação; a ISO 27701 estende essa estrutura para a privacidade de dados pessoais, separando os papéis de controlador e de operador. Até a edição de 2019, a 27701 só podia ser certificada junto com a ISO 27001. Desde a ISO/IEC 27701:2025 ela é um sistema de gestão independente e não exige mais a 27001 — mas quem já tem o SGSI aproveita a maior parte dos controles, e a transição vai até 2028.",
+ "seo_description": "A ISO 27701 trata da privacidade de dados pessoais e, desde a edição de 2025, é certificável sem a ISO 27001. Veja o que mudou e o que têm em comum.",
+ "tldr": "A ISO 27001 cuida da segurança de toda a informação; a ISO 27701 organiza a privacidade de dados pessoais, com papéis de controlador e operador e risco avaliado para o titular. Desde 2025 a 27701 é certificável sem a 27001, e quem já tem o SGSI aproveita boa parte dos controles.",
  "faq": [
   {
    "pergunta": "Qual a diferença entre ISO 27001 e ISO 27701?",
-   "resposta": "<p>A ISO 27001 trata da <strong>segurança</strong> de toda informação da organização. A ISO 27701 estende esse sistema para a <strong>privacidade</strong>, com requisitos e controles específicos para o tratamento de dados pessoais, distinguindo os papéis de controlador e de operador.</p>"
+   "resposta": "<p>A ISO 27001 trata da <strong>segurança</strong> de toda informação relevante para a organização, por meio de um SGSI. A ISO 27701 trata da <strong>privacidade</strong> de dados pessoais, por meio de um SGPI, com controles separados para quem decide sobre os dados (controlador) e para quem os trata em nome de outra empresa (operador). A 27001 pergunta qual o impacto de um risco para a empresa; a 27701 pergunta também qual o impacto para a pessoa titular dos dados.</p>"
   },
   {
    "pergunta": "Posso certificar na ISO 27701 sem ter a ISO 27001?",
-   "resposta": "<p><strong>Sim, desde a edição de 2025.</strong> A ISO/IEC 27701:2025 tornou-se um sistema de gestão independente e deixou de exigir a ISO 27001 certificada como pré-requisito. Até a edição de 2019 a resposta era não: a 27701 só era auditada sobre um SGSI já conforme à ISO 27001. Quem já tem a 27001 continua levando vantagem, porque boa parte dos controles é compartilhada e as duas podem ser auditadas juntas. O prazo de transição para a nova edição vai até 2028.</p>"
+   "resposta": "<p><strong>Sim, desde a edição de 2025.</strong> A ISO/IEC 27701:2025 tornou-se um sistema de gestão independente e deixou de exigir a ISO 27001 certificada como pré-requisito. Até a edição de 2019 a resposta era não: a 27701 só era auditada sobre um SGSI já conforme à ISO 27001. Quem já tem a 27001 continua levando vantagem, porque boa parte dos controles de segurança é compartilhada e as duas podem ser auditadas juntas. Certificados na edição de 2019 têm até 2028 para migrar.</p>"
   },
   {
    "pergunta": "A ISO 27701 resolve a LGPD?",
-   "resposta": "<p>É a norma que mais se aproxima disso, porque foi desenhada para dar estrutura de gestão à privacidade. Mas ela é internacional e a LGPD é lei brasileira: continua sendo necessário mapear as exigências específicas da lei, como base legal, direitos do titular e o papel do encarregado.</p>"
+   "resposta": "<p>Não. A ISO 27701 é a norma que mais se aproxima da LGPD, porque dá estrutura de gestão à privacidade: inventário de tratamentos, direitos dos titulares, contratos com operadores e avaliação de risco ao titular. Mas ela é uma norma internacional voluntária e a LGPD é lei brasileira obrigatória. Decisões como a base legal de cada tratamento e o papel do encarregado continuam exigindo análise própria da lei.</p>"
   },
   {
    "pergunta": "Qual é a relação entre ISO 27701 e ISO 27001 no âmbito de gestão de privacidade?",
-   "resposta": "<p>Na gestão de privacidade, a ISO 27001 cobre segurança da informação (SGSI); a ISO 27701 acrescenta requisitos e controles de privacidade (SGPI), com papéis de controlador e operador. Desde 2025 a 27701 certifica de forma independente, embora integrar os dois sistemas ainda reduza retrabalho.</p><p>Contexto completo: <a href=\"/qual-a-relacao-da-iso-27001-com-a-iso-27701/#relacao-27001-27701\">relação 27001 e 27701 neste artigo</a>.</p>"
+   "resposta": "<p>Na gestão de privacidade, a ISO 27001 entra com a segurança da informação (SGSI) e a ISO 27701 acrescenta requisitos e controles de privacidade (SGPI), com papéis de controlador e operador e avaliação de risco centrada no titular. Desde 2025 a 27701 pode ser certificada de forma independente, mas integrar os dois sistemas reduz retrabalho, porque escopo, inventário, auditoria interna e muitos controles se repetem.</p><p>Contexto completo: <a href=\"/qual-a-relacao-da-iso-27001-com-a-iso-27701/#relacao-27001-27701\">relação entre ISO 27001 e ISO 27701 neste artigo</a>.</p>"
+  },
+  {
+   "pergunta": "O que é a ISO 27701?",
+   "resposta": "<p>A ISO/IEC 27701 é a norma internacional de gestão da privacidade de dados pessoais. Ela define como a empresa organiza um SGPI: quais dados trata, com que finalidade, em qual papel (controladora ou operadora), quais riscos o tratamento traz para as pessoas e que evidências mantém para auditoria. A edição atual é a ISO/IEC 27701:2025, certificável por organismo acreditado.</p>"
+  },
+  {
+   "pergunta": "Qual certificar primeiro, ISO 27001 ou ISO 27701?",
+   "resposta": "<p>Depende do que os clientes cobram. Se a exigência é de segurança da informação de forma ampla (código, infraestrutura, continuidade), a ISO 27001 costuma vir primeiro. Se a cobrança é sobre tratamento de dados pessoais, em especial quando a empresa atua como operadora, a 27701 pode ser certificada sozinha desde 2025. Quando as duas exigências aparecem juntas, um projeto com escopo integrado tende a ser mais curto.</p>"
   }
  ]
 }

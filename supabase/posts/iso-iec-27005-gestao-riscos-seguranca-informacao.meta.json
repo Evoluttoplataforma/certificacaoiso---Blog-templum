@@ -1,38 +1,48 @@
 {
   "title": "ISO/IEC 27005: gestão de riscos de segurança da informação",
   "seo_title": "ISO/IEC 27005: gestão de riscos e ligação com ISO 27001",
-  "seo_description": "ISO/IEC 27005 explica gestão de riscos de segurança da informação, passos, documentação e ligação com ISO 27001 e SoA. Norma de apoio, não certificável.",
-  "tldr": "A ISO/IEC 27005 orienta identificar, analisar, tratar e revisar riscos de segurança da informação. Não é certificável: o certificado vem da ISO 27001. Use a 27005 para estruturar avaliação de riscos, plano de tratamento e SoA com critérios definidos antes da matriz.",
+  "seo_description": "ISO/IEC 27005 na prática: etapas da gestão de riscos de segurança da informação, exemplo completo e ligação com a ISO 27001 e a SoA.",
+  "tldr": "A ISO/IEC 27005 orienta como identificar, analisar, avaliar, tratar e monitorar riscos de segurança da informação. Não é certificável: o certificado vem da ISO 27001, cuja cláusula 6 exige avaliação e tratamento de riscos que alimentam a Declaração de Aplicabilidade.",
   "published_at": "2026-10-22T21:00:00.000Z",
-  "tags": ["ISO 27001", "ISO 27005", "Gestão de riscos", "SGSI", "SoA"],
+  "tags": [
+    "ISO 27001",
+    "ISO 27005",
+    "Gestão de riscos",
+    "SGSI",
+    "SoA"
+  ],
   "faq": [
     {
       "pergunta": "O que é a ISO/IEC 27005?",
-      "resposta": "<p>A <strong>ISO/IEC 27005</strong> é norma de apoio que descreve <strong>gestão de riscos de segurança da informação</strong>: contexto, critérios, identificação, análise, tratamento e revisão. Ela complementa o SGSI da <a href=\"/iso-27001/\">ISO 27001</a> e não substitui seus requisitos certificáveis.</p>"
+      "resposta": "<p>A <strong>ISO/IEC 27005</strong> é a norma internacional que orienta a <strong>gestão de riscos de segurança da informação</strong>: definir contexto e critérios, identificar, analisar e avaliar riscos, tratá-los e monitorar o resultado. Ela é um guia de apoio ao SGSI da <a href=\"/iso-27001/\">ISO 27001</a> e ajuda a empresa a cumprir o requisito de avaliação de riscos com um método que se repete e se sustenta na auditoria.</p>"
     },
     {
       "pergunta": "A ISO 27005 gera certificado?",
-      "resposta": "<p><strong>Não.</strong> Certificação de sistema de gestão da segurança da informação é feita contra a <strong>ISO/IEC 27001</strong>, por organismo de certificação acreditado. A 27005 é guia metodológico.</p>"
+      "resposta": "<p><strong>Não.</strong> Nenhuma empresa recebe certificado ISO 27005. A certificação de segurança da informação é feita contra a <strong>ISO/IEC 27001</strong>, por organismo certificador acreditado, depois de auditoria em dois estágios. A 27005 serve como referência de boa prática para a parte de riscos desse sistema.</p>"
     },
     {
       "pergunta": "Qual a diferença entre ISO 27001 e ISO 27005?",
-      "resposta": "<p>A <strong>27001</strong> define requisitos auditáveis do SGSI (cláusulas 4 a 10 e SoA). A <strong>27005</strong> detalha <strong>como conduzir gestão de riscos</strong> que alimenta o planejamento e o tratamento exigidos pela 27001. Só a 27001 é certificável.</p>"
+      "resposta": "<p>A <strong>ISO 27001</strong> define os requisitos auditáveis do sistema de gestão da segurança da informação (cláusulas 4 a 10 e Anexo A) e é a única certificável. A <strong>ISO 27005</strong> explica como conduzir a gestão de riscos que a 27001 exige na cláusula 6. Na prática, a 27001 diz o que precisa existir e a 27005 ensina a fazer a parte de riscos.</p>"
     },
     {
-      "pergunta": "Quais passos a ISO 27005 sugere para gestão de riscos?",
-      "resposta": "<p>Em linha geral: definir contexto e critérios, identificar riscos sobre confidencialidade, integridade e disponibilidade, analisar e priorizar, tratar (reduzir, transferir, evitar ou aceitar), registrar aceites residuais e revisar após mudanças ou incidentes. Passo a passo no SGSI: <a href=\"/como-implementar-a-iso-27001/#passos\">implementar ISO 27001</a>.</p>"
+      "pergunta": "Quais são as etapas da gestão de riscos na ISO 27005?",
+      "resposta": "<p>São seis etapas em ciclo: estabelecer o contexto e os critérios, identificar os riscos, analisá-los (probabilidade e impacto), avaliá-los contra os critérios de aceitação, tratá-los (reduzir, evitar, transferir ou aceitar) e monitorar e revisar. Comunicação e registro acompanham todo o processo, e a revisão deve acontecer em intervalos planejados e depois de incidentes ou mudanças relevantes.</p>"
+    },
+    {
+      "pergunta": "Como a ISO 27005 se relaciona com a Declaração de Aplicabilidade?",
+      "resposta": "<p>O tratamento de riscos define quais controles a empresa precisa, e a cláusula 6.1.3 da ISO 27001 pede que esses controles sejam comparados com os 93 do Anexo A. O resultado vai para a <strong>Declaração de Aplicabilidade (SoA)</strong>, que lista cada controle com aplicabilidade, justificativa e situação de implementação. Quando a SoA nasce da avaliação de riscos, cada justificativa pode ser rastreada até um risco, uma lei ou um contrato.</p>"
     },
     {
       "pergunta": "Que documentos de risco a ISO 27001 costuma exigir na auditoria?",
-      "resposta": "<p>Metodologia de avaliação de riscos, critérios de aceitação, resultado da avaliação (8.2), plano de tratamento, aceites formais de risco residual e <strong>Declaração de Aplicabilidade</strong> ligada aos riscos. A 27005 orienta o desenho; a evidência é auditada na 27001.</p>"
+      "resposta": "<p>O auditor costuma pedir a metodologia de avaliação de riscos com os critérios de aceitação, o registro de riscos com o resultado da avaliação (cláusula 8.2), o plano de tratamento com responsáveis e prazos, os aceites formais do risco residual e a <strong>Declaração de Aplicabilidade</strong> ligada aos riscos. No estágio 2, ele também verifica se as ações do plano foram executadas de fato.</p>"
     },
     {
       "pergunta": "PME precisa seguir a ISO 27005 completa?",
-      "resposta": "<p>Precisa de <strong>processo proporcional</strong>: inventário enxuto, critérios simples, foco em ativos críticos e fornecedores relevantes. A lógica da 27005 vale; o volume de registro adapta-se ao porte. <a href=\"/iso-27001-para-pequenas-empresas/\">ISO 27001 para pequenas empresas</a>.</p>"
+      "resposta": "<p>A lógica é a mesma, mas o volume se adapta ao porte. Uma pequena empresa pode trabalhar com critérios que cabem numa página, um registro de quinze a vinte riscos bem descritos e revisão semestral ou a cada mudança relevante. O foco deve estar nos ativos que guardam dados de clientes e nos que param a operação. Veja <a href=\"/iso-27001-para-pequenas-empresas/\">ISO 27001 para pequenas empresas</a>.</p>"
     },
     {
       "pergunta": "Matriz de riscos substitui a ISO 27005?",
-      "resposta": "<p><strong>Não.</strong> Matriz é ferramenta de priorização. O auditor verifica se há critérios, donos, tratamento e revisão. Veja <a href=\"/matriz-de-riscos-o-que-e-e-como-aplicar/\">matriz de riscos</a> e o guia <a href=\"/iso-iec-27005-gestao-riscos-seguranca-informacao/\">ISO/IEC 27005</a>.</p>"
+      "resposta": "<p><strong>Não.</strong> A matriz é uma ferramenta para visualizar e priorizar riscos por probabilidade e impacto. O que o auditor verifica é o processo por trás dela: critérios definidos antes da análise, dono para cada risco, decisão de tratamento, aceite do risco residual e revisão periódica. Veja como usar a ferramenta em <a href=\"/matriz-de-riscos-o-que-e-e-como-aplicar/\">matriz de riscos</a>.</p>"
     }
   ]
 }

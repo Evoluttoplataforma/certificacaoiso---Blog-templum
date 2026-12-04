@@ -1,0 +1,36 @@
+{
+  "title": "ISO 27001 e ISO 27002: diferença, controles e quando usar cada uma",
+  "seo_title": "ISO 27001 e ISO 27002: diferença e quando usar",
+  "seo_description": "O que é a ISO 27002, como ela detalha os 93 controles do Anexo A da ISO 27001, os 4 temas e 5 atributos da edição 2022 e um exemplo prático.",
+  "tldr": "A ISO/IEC 27001 define os requisitos do SGSI e é a norma de certificação. A ISO/IEC 27002:2022 detalha como implementar os mesmos 93 controles do Anexo A, organizados em 4 temas e 5 atributos. Ela orienta a implantação de cada controle e não é certificável.",
+  "faq": [
+    {
+      "pergunta": "O que é a ISO 27002?",
+      "resposta": "<p>A ISO/IEC 27002 é a norma internacional de orientação para implementar controles de segurança da informação. Para cada um dos 93 controles, ela explica o propósito e como colocá-lo em prática. A versão vigente é a ISO/IEC 27002:2022, publicada no Brasil pela ABNT como ABNT NBR ISO/IEC 27002.</p>"
+    },
+    {
+      "pergunta": "Qual a diferença entre ISO 27001 e ISO 27002?",
+      "resposta": "<p>A <strong>ISO 27001</strong> traz os requisitos do sistema de gestão (cláusulas 4 a 10) e a lista resumida de controles no Anexo A, e é a norma usada na certificação. A <strong>ISO 27002</strong> descreve os mesmos controles com orientação detalhada de implementação. O auditor verifica a 27001; a equipe consulta a 27002 para desenhar cada controle.</p>"
+    },
+    {
+      "pergunta": "Quantos controles tem a ISO 27002:2022?",
+      "resposta": "<p>São 93 controles, divididos em quatro temas: 37 organizacionais, 8 de pessoas, 14 físicos e 34 tecnológicos. Eles têm a mesma numeração do Anexo A da ISO 27001:2022. A edição de 2013 tinha 114 controles em 14 seções.</p>"
+    },
+    {
+      "pergunta": "Quais são os atributos da ISO 27002:2022?",
+      "resposta": "<p>São cinco: tipo de controle (preventivo, detectivo, corretivo), propriedades de segurança da informação (confidencialidade, integridade, disponibilidade), conceitos de segurança cibernética (identificar, proteger, detectar, responder, recuperar), capacidades operacionais e domínios de segurança. Eles servem para filtrar e agrupar os controles e não criam requisitos novos.</p>"
+    },
+    {
+      "pergunta": "Preciso comprar as duas normas?",
+      "resposta": "<p>Para certificar, a norma de referência é a ISO 27001, e ela é indispensável. A ISO 27002 não é obrigatória, mas ajuda muito quem vai implementar os controles, porque mostra o que um controle bem desenhado precisa cobrir. Muitas equipes usam as duas: a 27001 para saber o que o auditor exige e a 27002 para decidir como fazer.</p>"
+    },
+    {
+      "pergunta": "A ISO 27002 substitui o Anexo A da 27001?",
+      "resposta": "<p>Não. O Anexo A da ISO 27001 continua sendo a lista de referência que a empresa compara com seus controles ao montar a Declaração de Aplicabilidade. A ISO 27002 aprofunda cada controle dessa lista, mas não elimina a obrigação de analisar a aplicabilidade e justificar exclusões conforme a 27001.</p>"
+    },
+    {
+      "pergunta": "Posso me certificar na ISO 27002?",
+      "resposta": "<p>Não. Não existe certificação de empresa na ISO 27002, porque ela é uma norma de orientação. O certificado de segurança da informação é emitido contra a ISO/IEC 27001 por organismo certificador acreditado. Quando um edital pede \"ISO 27001/27002\", o documento que comprova é o certificado ISO 27001.</p>"
+    }
+  ]
+}

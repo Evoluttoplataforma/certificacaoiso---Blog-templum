@@ -1,36 +1,82 @@
-<p><strong>ISO 27001 para pequenas empresas</strong> usa os mesmos requisitos da norma (cláusulas 4 a 10), mas com <strong>escopo delimitado</strong>, <strong>SoA enxuta</strong> e evidências proporcionais. Não existe “ISO 27001 light” certificável: existe SGSI do tamanho do negócio.</p>
-<p>Hub: <a href="/iso-27001/">ISO 27001</a> · Requisitos: <a href="/requisitos-da-iso-27001/">cláusulas 4 a 10</a> · Certificação: <a href="/certificacao-iso-27001-etapas-prazo-custo/">passos e prazo</a>.</p>
+<p><strong>ISO 27001 para pequenas empresas</strong> segue exatamente os mesmos requisitos da norma aplicada a uma multinacional (as cláusulas 4 a 10 e a avaliação dos 93 controles do Anexo A), mas com <strong>escopo delimitado</strong>, controles escolhidos pelo risco real e evidências do tamanho da operação. Não existe uma "ISO 27001 light" certificável. Existe um sistema de gestão da segurança da informação do tamanho do seu negócio, e é isso que torna a certificação viável para uma empresa de 10, 30 ou 80 pessoas.</p>
+<p>A seguir, as respostas para o que o gestor de uma PME pergunta antes de decidir. Se quiser a visão geral da norma antes, veja o <a href="/iso-27001/">guia completo da ISO 27001</a>.</p>
 <div class="post-portas">
-  <a href="#respostas-diretas"><strong>Respostas diretas</strong><span>PME, escopo, SoA</span></a>
+  <a href="#respostas-diretas"><strong>Respostas diretas</strong><span>PME, escopo, prazo</span></a>
   <a href="#requisitos-chave-pme"><strong>Requisitos</strong><span>4 a 10 na prática</span></a>
   <a href="#escopo-soa"><strong>Escopo enxuto</strong><span>SoA proporcional</span></a>
   <a href="/certificacao-iso-27001-etapas-prazo-custo/#custo"><strong>Custo</strong><span>Escopo e auditoria</span></a>
 </div>
 
 <h2 id="respostas-diretas">Respostas diretas: ISO 27001 em pequenas empresas</h2>
-<ul>
-<li><strong>Existe ISO light?</strong> <strong>Não.</strong> Mesmos requisitos; diferença é escopo delimitado e evidência proporcional.</li>
-<li><strong>Requisitos-chave:</strong> contexto/escopo, riscos/SoA, pessoas, operação (backup, acesso), auditoria interna. <a href="#requisitos-chave-pme">Lista</a>.</li>
-<li><strong>Custo:</strong> escopo estreito reduz dias de auditoria; escopo largo “para impressionar” encarece. <a href="/certificacao-iso-27001-etapas-prazo-custo/#custo">27006-1 e escopo</a>.</li>
-<li><strong>Consultoria remota:</strong> funciona com dono interno e evidência digital. <a href="/consultoria-iso-27001/#pme">Consultoria PME</a>.</li>
-<li><strong>Treinamento:</strong> conscientização por função, não curso nos 93 controles. <a href="/treinamento-iso-27001/">Recursos ISO 27001</a>.</li>
-</ul>
+<p><strong>Existe versão simplificada para PME?</strong> Não. A norma é uma só e o organismo certificador audita os mesmos requisitos em qualquer porte. O que muda numa pequena empresa é o tamanho do escopo, a quantidade de controles aplicáveis e o volume de evidência.</p>
+<p><strong>Quanto tempo leva?</strong> Em PME, o prazo típico fica entre 6 e 12 meses do diagnóstico à auditoria de certificação, porque o auditor precisa de histórico dos controles funcionando.</p>
+<p><strong>A equipe vai parar para fazer isso?</strong> Não precisa. O projeto acontece com a empresa funcionando, com um responsável interno que dedica um bloco fixo de horas por semana. <a href="#esforco-equipe">Veja como dividir o esforço</a>.</p>
+<p><strong>Precisa de muito investimento em tecnologia?</strong> Raramente no começo. Boa parte dos controles é de processo, contrato e comportamento, e ferramenta só entra quando resolve um risco concreto.</p>
+<p><strong>Consultoria remota funciona para PME?</strong> Funciona bem quando existe um dono interno do projeto e as evidências são digitais. É o modelo que detalhamos em <a href="/consultoria-iso-27001/#pme">consultoria ISO 27001 para PME</a>.</p>
 
+<h2 id="vale-a-pena">Vale a pena a ISO 27001 para uma pequena empresa?</h2>
+<p>Vale a pena quando existe um motivo comercial concreto: um cliente que exige o certificado, uma licitação que pede a norma, uma homologação de fornecedor travada no questionário de segurança ou um mercado em que os concorrentes já são certificados. Nesses casos, a certificação deixa de ser despesa e passa a ser condição para fechar ou manter contratos.</p>
+<p>Imagine uma software house de 25 pessoas na reta final para atender uma rede varejista. O questionário de segurança do cliente tem dezenas de perguntas, e a primeira é se a empresa tem ISO 27001. Sem o certificado, ela responde item por item, anexa evidências e espera semanas, com risco de reprovação. Com o certificado, boa parte do questionário se resolve com um documento emitido por terceiro independente.</p>
+<p>Outro cenário comum: um escritório de contabilidade com 15 colaboradores guarda folhas de pagamento, declarações e dados bancários de dezenas de clientes. Um deles, fornecedor de uma multinacional, passa a exigir evidências de segurança dos parceiros, e perder esse cliente puxaria outros junto. Aqui, a certificação protege a carteira. Esse raciocínio está aprofundado em <a href="/iso-27001-na-contabilidade-escritorio-de-contabilidade-deveriam-pensar-na-iso-27001-e-nao-apenas-na-lgpd/">ISO 27001 na contabilidade</a>.</p>
+<p>Sem gatilho comercial, costuma fazer mais sentido começar pelos controles básicos (acessos, backup testado, contratos com fornecedores, conscientização) e certificar quando o mercado pedir. Se ainda está avaliando se o seu segmento costuma ser cobrado, veja <a href="/empresas-que-precisam-da-iso-27001/">quais empresas precisam da ISO 27001</a>.</p>
 
 <h2 id="requisitos-chave-pme">Quais são os requisitos-chave da ISO 27001 em pequenas empresas?</h2>
-<ul>
-<li><strong>4 Contexto e escopo:</strong> um serviço ou unidade por vez, não “a empresa inteira” sem necessidade.</li>
-<li><strong>6 Riscos e SoA:</strong> poucos ativos críticos bem tratados valem mais que planilha genérica.</li>
-<li><strong>7 Pessoas:</strong> conscientização e competência (senha, phishing, incidentes).</li>
-<li><strong>8 Operação:</strong> backup, acesso, fornecedores relevantes.</li>
-<li><strong>9 Avaliação:</strong> auditoria interna curta porém real.</li>
-</ul>
-<h2 id="escopo-soa">Escopo e Declaração de Aplicabilidade enxutos</h2>
-<p>Defina o que entra no certificado (produto, SaaS, filial). Fora do escopo fica explícito. A SoA lista controles do Anexo A aplicáveis, com justificativa. PME certifica com dezenas de controles bem operados, não com 93 marcados sem evidência.</p>
-<h2 id="erros-pme">Erros que atrasam PME na certificação</h2>
-<ul>
-<li>Comprar ferramenta antes do risco.</li>
-<li>Documentação copiada de template grande.</li>
-<li>Escopo gigante para “impressionar” (aumenta custo de auditoria).</li>
-</ul>
-<p><a href="/como-implementar-a-iso-27001/">Como implementar a ISO 27001</a> · <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a>.</p>
+<p>Os requisitos obrigatórios estão nas cláusulas 4 a 10 da norma e valem integralmente para PME: contexto e escopo, liderança, planejamento com avaliação de riscos, apoio (pessoas e documentos), operação, avaliação de desempenho e melhoria. A diferença está na forma de atender, que pode ser enxuta desde que funcione e deixe registro.</p>
+<p>Essas cláusulas formam o SGSI (Sistema de Gestão da Segurança da Informação), o conjunto de regras, responsáveis e rotinas que a empresa usa para identificar e tratar riscos sobre suas informações. Veja como cada bloco costuma ficar numa empresa pequena. O detalhamento cláusula por cláusula está em <a href="/requisitos-da-iso-27001/">requisitos da ISO 27001</a>.</p>
+<table>
+<thead>
+<tr><th>Cláusula</th><th>O que a norma pede</th><th>Como costuma ficar numa PME</th></tr>
+</thead>
+<tbody>
+<tr><td>4. Contexto</td><td>Entender a empresa, as partes interessadas e definir o escopo do SGSI</td><td>Um documento curto que diz o que entra no certificado (por exemplo, o produto SaaS e as áreas que o sustentam) e o que cada cliente ou regulador exige</td></tr>
+<tr><td>5. Liderança</td><td>Direção envolvida, política aprovada e papéis definidos</td><td>O sócio aprova a política, nomeia o responsável pelo SGSI e participa das decisões de risco</td></tr>
+<tr><td>6. Planejamento</td><td>Avaliar riscos, decidir o tratamento e montar a Declaração de Aplicabilidade</td><td>Uma planilha ou sistema com os riscos dos ativos que realmente importam, com dono e plano de ação</td></tr>
+<tr><td>7. Apoio</td><td>Recursos, competência, conscientização, comunicação e documentos</td><td>Treinamento curto por função, registros simples e documentos controlados num único lugar</td></tr>
+<tr><td>8. Operação</td><td>Executar o que foi planejado e tratar os riscos</td><td>Revisão de acessos, backup testado, contratos com fornecedores críticos e registro de incidentes</td></tr>
+<tr><td>9. Avaliação</td><td>Medir, fazer auditoria interna e análise crítica pela direção</td><td>Poucos indicadores bem escolhidos, uma auditoria interna real e uma reunião de análise com decisões registradas</td></tr>
+<tr><td>10. Melhoria</td><td>Tratar não conformidades e melhorar continuamente</td><td>Registro de problemas encontrados, causa e ação corretiva com prazo</td></tr>
+</tbody>
+</table>
+<p>No escritório de contabilidade do exemplo, a cláusula 8 vira perguntas concretas: quem acessa a pasta de folha de pagamento de cada cliente, como os arquivos chegam, onde ficam as cópias de segurança e o que acontece quando um colaborador sai. Nada disso exige equipe de segurança dedicada, mas tudo precisa estar decidido, registrado e funcionando.</p>
+
+<h2 id="escopo-soa">Como definir um escopo enxuto e uma Declaração de Aplicabilidade proporcional?</h2>
+<p>O escopo enxuto cobre exatamente o produto, serviço ou unidade que o cliente exige, com os processos e pessoas que o sustentam, e deixa explícito o que fica de fora. A Declaração de Aplicabilidade (em inglês, SoA) lista os 93 controles do Anexo A e justifica quais se aplicam e quais não, sempre a partir dos riscos identificados.</p>
+<p>O escopo é a decisão mais importante do projeto para uma PME, porque define o tamanho do trabalho e os dias de auditoria que o organismo certificador vai cobrar. Na software house, se o cliente contratou o sistema de estoque, o escopo pode ser "desenvolvimento, operação e suporte da plataforma X", com as pessoas de desenvolvimento, infraestrutura e atendimento. Comercial e financeiro, que não tocam os dados do cliente, podem ficar fora, desde que a fronteira esteja clara e justificada. Como montar essa delimitação está em <a href="/iso-27001-e-o-escopo-do-sistema-de-gestao-da-seguranca-da-informacao/">como definir o escopo do SGSI</a>.</p>
+<p>O Anexo A é a lista de referência de controles da norma: 93 na versão 2022, divididos em 37 organizacionais, 8 de pessoas, 14 físicos e 34 tecnológicos. A empresa avalia todos e aplica os pertinentes. Uma empresa 100% em home office trata vários controles físicos de outro jeito (proteção do notebook, descarte de papel em casa), e uma empresa sem desenvolvimento de software pode excluir os controles de desenvolvimento seguro. O cuidado é não excluir controle que a operação usa todo dia, porque o auditor confere a justificativa contra a prática. Para entender a lógica dos controles, veja <a href="/iso-27001-e-iso-27002/">ISO 27001 e ISO 27002</a>.</p>
+
+<h2 id="prazo-pme">Quanto tempo leva para uma pequena empresa se certificar?</h2>
+<p>O prazo típico de uma PME fica entre 6 e 12 meses, do diagnóstico à auditoria de certificação. Escrever documentos leva semanas. O que define o calendário é o tempo que os controles precisam operar para gerar histórico e a agenda do organismo certificador.</p>
+<p>O projeto passa por três fases: diagnóstico, escopo e avaliação de riscos; implantação e operação dos controles; auditoria interna, análise crítica pela direção e auditoria de certificação. Esta acontece em dois estágios: o estágio 1 confere se a documentação está pronta, e o estágio 2 verifica, por amostragem e entrevistas, se o que está escrito acontece de fato.</p>
+<p>O que costuma alongar o prazo é o responsável acumular funções, o escopo crescer no meio do caminho ou a auditoria ser marcada antes de haver registros suficientes. Um escritório de contabilidade que tenta implantar controles em plena entrega de declarações quase sempre perde semanas. O detalhe das etapas está em <a href="/certificacao-iso-27001-etapas-prazo-custo/#prazo">certificação ISO 27001: etapas e prazo</a>.</p>
+
+<h2 id="esforco-equipe">Quanto esforço da equipe a ISO 27001 exige numa PME?</h2>
+<p>O esforço se concentra em uma pessoa responsável pelo SGSI, com horas fixas na semana, e em participações pontuais da direção, dos donos de processo e da TI. A norma não exige uma equipe de segurança dedicada, mas exige que alguém conduza o projeto e que as decisões não fiquem paradas esperando.</p>
+<p>Numa empresa de 20 a 50 pessoas, o responsável interno (de operações, qualidade, TI ou administrativo) organiza o cronograma e cobra evidências. A direção aprova a política e o escopo, aceita os riscos residuais e participa da análise crítica. Os gestores mapeiam os riscos do seu setor e executam os controles da rotina, e a TI implanta a parte técnica e fornece registros como logs e relatórios de backup.</p>
+<p>Um ponto que pega muitas PMEs é a TI terceirizada: o fornecedor entra na sua avaliação de riscos e precisa de contrato com cláusulas de segurança e confidencialidade. Imagine uma clínica de exames de imagem com 30 funcionários que descobre, durante o projeto, que o técnico do fornecedor usa a mesma senha de administrador para todos os clientes. Resolver isso pode exigir até troca de fornecedor, por isso vale mapear os fornecedores críticos cedo.</p>
+
+<h2 id="custo-pme">Quanto custa a ISO 27001 para uma pequena empresa?</h2>
+<p>O custo tem três partes: a implantação (horas internas e, se houver, consultoria), a auditoria do organismo certificador e eventuais ajustes técnicos que a avaliação de riscos apontar. Como referência, a consultoria de implantação costuma ser a partir de R$ 40 mil, mas o investimento varia bastante conforme porte, escopo e maturidade, só o diagnóstico define o valor do seu caso e a auditoria do organismo é paga à parte.</p>
+<p>A auditoria segue outra lógica. O número de dias é calculado pelo organismo certificador com base na ISO/IEC 27006-1, a norma que orienta os certificadores e que considera, entre outros fatores, quantas pessoas estão no escopo e a complexidade da operação. Por isso um escopo largo "para impressionar" encarece a certificação sem benefício comercial. Há ainda o custo que não aparece na proposta: as horas da sua equipe, que crescem muito numa implantação mal planejada. A composição completa está em <a href="/quanto-custa-iso-27001/">quanto custa a ISO 27001</a>.</p>
+
+<h2 id="erros-pme">O que costuma travar a ISO 27001 em pequenas empresas?</h2>
+<p>Os travamentos mais comuns em PME vêm de decisão e organização, e quase nunca de tecnologia. Estes são os quatro que mais aparecem.</p>
+<p><strong>O sócio centraliza tudo.</strong> Em empresa pequena, é comum o próprio dono assumir o projeto. Funciona até a primeira semana de fechamento de contrato, quando o SGSI para por um mês. O dono decide e apoia, mas a condução do dia a dia precisa estar com alguém que tenha tempo reservado.</p>
+<p><strong>Documentação de empresa grande.</strong> Um modelo de política com 40 páginas, feito para um banco, descreve comitês e processos que a sua empresa não tem. Na auditoria, o auditor pergunta como aquilo funciona e a resposta não existe. Documento bom para PME é curto e descreve o que vocês fazem.</p>
+<p><strong>Comprar ferramenta antes do risco.</strong> Uma fintech pequena pode gastar com uma solução cara de prevenção de vazamento de dados e, na avaliação de riscos, descobrir que o problema mais grave era a falta de revisão de acessos de ex-colaboradores.</p>
+<p><strong>Escopo gigante.</strong> Querer certificar todas as áreas de uma vez multiplica o trabalho e os dias de auditoria. Para a maioria das PMEs, faz mais sentido começar pelo que o cliente exige e ampliar depois.</p>
+<p>Esses e outros tropeços estão detalhados em <a href="/como-implementar-a-iso-27001-para-garantir-principal-beneficio/">os erros mais comuns na implementação da ISO 27001</a>.</p>
+
+<h2 id="comecar-pme">Como começar a ISO 27001 na sua pequena empresa?</h2>
+<p>O começo certo é entender por que a empresa vai se certificar, nomear um responsável e fazer um diagnóstico do que já existe. Com isso, você define o escopo e só então avalia riscos e escolhe controles.</p>
+<ol>
+<li><strong>Defina o motivo e o prazo comercial.</strong> Qual cliente, licitação ou mercado está pedindo? Até quando? Essa resposta orienta o escopo e o cronograma.</li>
+<li><strong>Nomeie o responsável e reserve horas.</strong> Uma pessoa com autonomia para cobrar as áreas e um bloco fixo de horas na agenda.</li>
+<li><strong>Faça o diagnóstico.</strong> Compare o que a empresa já faz (backup, controle de acesso, contratos, treinamentos) com o que a norma pede. Muitas PMEs descobrem que já têm parte dos controles e só não registram.</li>
+<li><strong>Delimite o escopo.</strong> Produto, serviço ou unidade que o cliente exige, com as pessoas e fornecedores que o sustentam.</li>
+<li><strong>Avalie os riscos antes de escolher controles.</strong> Os controles saem do risco, e a Declaração de Aplicabilidade registra essa escolha.</li>
+</ol>
+<p>O passo a passo completo está em <a href="/como-implementar-a-iso-27001/">como implementar a ISO 27001</a>. Para a conscientização da equipe, veja os <a href="/treinamento-iso-27001/">recursos de treinamento ISO 27001</a>.</p>
+
+<h2 id="sozinho-ou-consultoria">Uma PME consegue implementar a ISO 27001 sozinha?</h2>
+<p>Consegue, quando tem alguém com conhecimento de segurança da informação e de sistemas de gestão e tempo reservado para o projeto. Quando falta uma dessas duas coisas, a consultoria encurta o caminho, principalmente na avaliação de riscos, na Declaração de Aplicabilidade e na preparação para a auditoria.</p>
+<p>Seja qual for o caminho, quem prepara a empresa não emite o certificado. A certificação é emitida por um organismo certificador acreditado (no Brasil, pela Cgcre/Inmetro, ou por acreditador membro do IAF), independente da consultoria. Desconfie de quem promete certificado garantido ou oferece consultoria e certificação no mesmo pacote. Para entender um acompanhamento remoto pensado para empresas menores, veja a <a href="/consultoria-iso-27001/">consultoria ISO 27001 da Templum</a>.</p>

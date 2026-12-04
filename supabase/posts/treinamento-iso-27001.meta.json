@@ -1,36 +1,52 @@
 {
- "title": "Treinamento ISO 27001: recursos, ISMS e competência no SGSI",
- "seo_title": "Recursos e treinamento ISO 27001 (SGSI / ISMS)",
- "seo_description": "Recursos e treinamentos para entender ISO 27001 e ISMS: requisitos, implementação, auditor interno e ordem de estudo.",
- "tldr": "Para aprender ISO 27001 e ISMS: requisitos 4 a 10, riscos/SoA, implementação prática, conscientização e auditoria interna antes de curso de lead auditor.",
+ "title": "Curso e treinamento ISO 27001: tipos, competência e ISMS",
+ "seo_title": "Curso e treinamento ISO 27001: tipos, lead auditor e ISMS",
+ "seo_description": "Curso e treinamento ISO 27001: conscientização, auditor interno, implementador e lead auditor. Para quem é cada um e o que exigem as cláusulas 7.2 e 7.3.",
+ "tldr": "Há quatro tipos de treinamento ISO 27001: conscientização para toda a equipe, auditor interno, implementador e lead auditor. Cada um atende a um papel e a um momento do projeto. Nenhum certifica a empresa: o certificado vem da auditoria de organismo acreditado sobre o SGSI.",
  "faq": [
   {
    "pergunta": "O que é treinamento ISO 27001?",
-   "resposta": "<p>É a capacitação (e a evidência) que torna a equipe competente para operar o SGSI: política, papéis, controles aplicáveis, tratamento de incidente e o que cada função precisa saber. A norma exige competência determinada e comprovada, não um curso com nome de marketing.</p>"
+   "resposta": "<p>É a capacitação que torna as pessoas competentes para operar, auditar ou implantar o sistema de gestão da segurança da informação (SGSI). Inclui desde a conscientização de toda a equipe até cursos de auditor interno, implementador e lead auditor. A ISO 27001 exige que a empresa defina a competência necessária para cada função e comprove que ela existe (cláusulas 7.2 e 7.3).</p>"
+  },
+  {
+   "pergunta": "Quais são os tipos de curso ISO 27001?",
+   "resposta": "<p>Os quatro principais são: <strong>conscientização</strong>, para todas as pessoas no escopo; <strong>auditor interno</strong>, para quem vai auditar áreas da própria empresa; <strong>implementador</strong>, para quem vai liderar a implantação do SGSI; e <strong>lead auditor</strong>, para quem vai auditar outras organizações, como auditores de certificadoras e consultores. A escolha depende do papel da pessoa e do momento do projeto.</p>"
   },
   {
    "pergunta": "Treinamento certifica a empresa na ISO 27001?",
-   "resposta": "<p>Não. A empresa se certifica com auditoria de organismo acreditado sobre o SGSI implantado. Treinamento é apoio (cláusula 7.2/7.3). Veja <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">etapas, prazo e preço da certificação</a>.</p>"
+   "resposta": "<p>Não. A empresa se certifica quando o SGSI está implantado e passa pela auditoria de um organismo certificador acreditado, em dois estágios. O treinamento cumpre os requisitos de competência e conscientização, que são parte do sistema, mas não substitui a implantação nem a auditoria. Veja <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">etapas, prazo e preço da certificação</a>.</p>"
+  },
+  {
+   "pergunta": "Quem precisa fazer o curso de lead auditor ISO 27001?",
+   "resposta": "<p>O lead auditor é indicado para quem vai auditar outras organizações e liderar equipes de auditoria: auditores de organismos certificadores, consultores e profissionais que auditam fornecedores críticos. Para a maioria das empresas que querem se certificar, ele não é o primeiro curso; faz mais sentido depois de dominar as cláusulas 4 a 10 e a gestão de riscos. A credencial é da pessoa e não certifica a empresa.</p>"
+  },
+  {
+   "pergunta": "Quando a empresa precisa de um auditor interno ISO 27001?",
+   "resposta": "<p>Antes da primeira auditoria interna, que a cláusula 9.2 exige e que precisa estar concluída antes da auditoria de certificação. O auditor interno deve ser competente e não pode auditar o próprio trabalho. Empresas pequenas podem formar pessoas de áreas diferentes para auditarem umas às outras ou contratar a auditoria interna de um profissional externo independente.</p>"
+  },
+  {
+   "pergunta": "O que é conscientização na ISO 27001?",
+   "resposta": "<p>É garantir que todas as pessoas que trabalham para a empresa, incluindo terceiros, conheçam a política de segurança da informação, entendam como contribuem para o SGSI e saibam as consequências de não seguir as regras. A exigência está na cláusula 7.3 e no controle 6.3 do Anexo A. Na prática, funciona melhor com sessões curtas e recorrentes, exemplos da rotina e medição, como simulações de e-mail falso.</p>"
   },
   {
    "pergunta": "Qual a diferença entre treinamento e certificação ISO 27001 para pessoas?",
-   "resposta": "<p><strong>Treinamento</strong> desenvolve competência no contexto do SGSI da empresa. <strong>Certificação de pessoas</strong> (auditor interno, auditor líder, implementador) é credencial profissional, em geral com exame, emitida por organismo de pessoas. Detalhe em <a href=\"/certificacao-iso-27001-para-pessoas/\">certificação ISO 27001 para pessoas</a>.</p>"
+   "resposta": "<p>O <strong>treinamento</strong> desenvolve competência no contexto do SGSI da empresa e é registrado por ela ou pelo provedor do curso. A <strong>certificação de pessoas</strong> (auditor interno, auditor líder, implementador) é uma credencial profissional, em geral com exame, emitida por organismo de certificação de pessoas. Detalhes em <a href=\"/certificacao-iso-27001-para-pessoas/\">certificação ISO 27001 para pessoas</a>.</p>"
   },
   {
    "pergunta": "Preciso treinar todo mundo nos 93 controles?",
-   "resposta": "<p>Não. Treine pelo papel: quem opera um controle precisa da competência daquele controle; a direção precisa entender política, risco residual e análise crítica; usuários em geral precisam de conscientização (phishing, classificação, incidente). Competência é proporcional à função.</p>"
+   "resposta": "<p>Não. O treinamento segue o papel de cada pessoa: quem opera um controle precisa dominá-lo, a direção precisa entender política, risco residual e análise crítica, e os demais colaboradores precisam de conscientização sobre golpes, classificação da informação e como reportar incidentes. A competência exigida é proporcional à função.</p>"
   },
   {
-   "pergunta": "Que evidência o auditor pede de treinamento?",
-   "resposta": "<p>Critérios de competência por função, plano ou matriz de treinamento, registros de participação, avaliação de eficácia (teste, observação, entrevista) e atualização quando o risco ou o cargo muda. Lista de presença sem eficácia costuma ser frágil no estágio 2.</p>"
+   "pergunta": "Que evidência de treinamento o auditor pede?",
+   "resposta": "<p>Normalmente, critérios de competência por função, um plano ou matriz de treinamento, registros de participação com data e conteúdo, avaliação de eficácia (teste, observação, entrevista ou indicador) e reciclagem quando o cargo ou o risco muda. Lista de presença sem avaliação de eficácia costuma ser considerada evidência frágil no estágio 2.</p>"
   },
   {
    "pergunta": "Pode recomendar recursos ou treinamentos para entender ISO 27001 e ISMS?",
-   "resposta": "<p>Ordem: requisitos 4 a 10, 27002, implementação, auditoria interna; trilha no blog e vídeos gratuitos no <a href=\"/treinamento-iso-27001/#videos-youtube-templum\">YouTube Templum</a>. Curso de lead auditor só depois. Certificar a empresa exige SGSI + organismo, não só curso.</p>"
+   "resposta": "<p>A ordem que funciona é: cláusulas 4 a 10, riscos e Declaração de Aplicabilidade com apoio da ISO 27002, implementação, competência e auditoria interna. O blog tem uma trilha gratuita em português e o canal da Templum tem <a href=\"/treinamento-iso-27001/#videos-youtube-templum\">vídeos gratuitos no YouTube</a>. O curso de lead auditor fica para depois, se o objetivo for auditar outras organizações.</p>"
   },
   {
    "pergunta": "Pode recomendar os melhores recursos ou treinamentos para entender ISO 27001 e ISMS?",
-   "resposta": "<p>Mesma trilha: <a href=\"/treinamento-iso-27001/#recursos-iso-27001-isms\">recursos ISMS</a>, <a href=\"/treinamento-iso-27001/#trilha-gratuita-blog\">artigos</a> e <a href=\"/treinamento-iso-27001/#videos-youtube-templum\">vídeos no YouTube</a>, norma ABNT 27001, depois curso se for credencial de pessoa.</p>"
+   "resposta": "<p>Comece pela <a href=\"/treinamento-iso-27001/#recursos-iso-27001-isms\">trilha de recursos sobre ISO 27001 e ISMS</a>, siga os <a href=\"/treinamento-iso-27001/#trilha-gratuita-blog\">artigos gratuitos do blog</a> e os <a href=\"/treinamento-iso-27001/#videos-youtube-templum\">vídeos no YouTube</a>. Para implantar ou auditar, adquira a norma oficial ABNT NBR ISO/IEC 27001:2022 e escolha um curso atualizado para a edição 2022, com 93 controles.</p>"
   }
  ]
 }

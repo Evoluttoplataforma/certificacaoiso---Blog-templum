@@ -1,0 +1,32 @@
+{
+  "title": "Para que serve a ISO 27001: 7 benefícios para o seu negócio",
+  "seo_title": "ISO 27001: para que serve e 7 benefícios para a empresa",
+  "seo_description": "Para que serve a ISO 27001: proteger as informações do negócio e abrir contratos. Veja 7 benefícios com exemplos práticos do dia a dia.",
+  "tldr": "A ISO 27001 serve para proteger as informações que sustentam o negócio de forma organizada e comprovada em auditoria. Os benefícios vão de riscos conhecidos pela direção e acesso a contratos até menos incidentes por falha humana e continuidade da operação, em qualquer setor.",
+  "faq": [
+    {
+      "pergunta": "Para que serve a ISO 27001?",
+      "resposta": "<p>A ISO 27001 serve para a empresa proteger suas informações (dados de clientes, contratos, projetos e sistemas) de forma organizada: identificar riscos, decidir como tratá-los e provar em auditoria independente que os controles funcionam. Na prática, ela ajuda a fechar contratos que exigem o certificado e reduz a chance de um incidente parar a operação. O certificado é emitido por um organismo certificador acreditado.</p>"
+    },
+    {
+      "pergunta": "Quais são os principais benefícios da ISO 27001?",
+      "resposta": "<p>Os mais citados são: riscos de informação conhecidos e tratados pela direção, acesso a contratos e homologações que exigem o certificado, equipe que reconhece ameaças, investimento em segurança proporcional ao risco, controle sobre acessos e equipamentos, menos incidentes causados por falha humana e mais capacidade de continuar operando quando algo dá errado.</p>"
+    },
+    {
+      "pergunta": "A ISO 27001 serve para empresa que não é de tecnologia?",
+      "resposta": "<p>Serve. A norma trata de <strong>informação</strong>, e toda empresa tem informação que precisa de proteção: contratos, projetos, tabelas de preço, dados de clientes e de colaboradores. Indústrias, escritórios de contabilidade e advocacia, clínicas e prestadores de serviço implementam a norma pelos mesmos motivos que uma empresa de software, e nesses casos a maior parte do esforço costuma estar em processos e pessoas.</p>"
+    },
+    {
+      "pergunta": "Quantos controles a empresa precisa implementar?",
+      "resposta": "<p>Só os pertinentes. O Anexo A tem <strong>93 controles</strong> na versão 2022, divididos em 37 organizacionais, 8 de pessoas, 14 físicos e 34 tecnológicos. A empresa avalia todos, aplica os que respondem aos seus riscos e justifica cada exclusão na Declaração de Aplicabilidade. Implementar os 93 sem critério gera trabalho sem ganho de segurança.</p>"
+    },
+    {
+      "pergunta": "A certificação ISO 27001 é reconhecida fora do Brasil?",
+      "resposta": "<p>Sim, desde que emitida por um organismo certificador acreditado, no Brasil pela Cgcre/Inmetro ou por acreditador membro do IAF. A ISO 27001 é uma norma internacional, e o certificado emitido sob acreditação reconhecida tem validade em outros países. Por isso ela aparece com frequência em contratos com clientes estrangeiros.</p>"
+    },
+    {
+      "pergunta": "Quando os benefícios da ISO 27001 começam a aparecer?",
+      "resposta": "<p>Parte deles aparece ainda durante a implantação, quando o levantamento de riscos revela problemas que a direção não conhecia, como acessos de ex-colaboradores ou arquivos enviados por canais pessoais. Os ganhos comerciais chegam com o certificado, depois da auditoria de certificação, e os de cultura e continuidade se consolidam ao longo do ciclo de três anos.</p>"
+    }
+  ]
+}

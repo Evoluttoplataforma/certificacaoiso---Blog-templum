@@ -1,0 +1,116 @@
+<p>Quem busca <strong>ISO 27001 e ISO 27002</strong> quase sempre quer saber qual das duas gera certificado e qual serve para orientar o trabalho. A resposta curta: a <a href="/iso-27001/">ISO 27001</a> é a norma <strong>certificável</strong> do Sistema de Gestão da Segurança da Informação (SGSI), e a <strong>ISO 27002</strong> é o <strong>guia de implementação dos controles</strong> listados no Anexo A da 27001. Nenhuma empresa recebe certificado ISO 27002.</p>
+
+<p><strong>Neste artigo:</strong></p>
+<ul>
+<li><a href="#27002">O que é a ISO 27002</a></li>
+<li><a href="#resumo">Tabela comparativa: ISO 27001 x ISO 27002</a></li>
+<li><a href="#anexo-a">Como a 27002 se relaciona com o Anexo A da 27001</a></li>
+<li><a href="#estrutura-2022">A estrutura da ISO 27002:2022: 4 temas e 93 controles</a></li>
+<li><a href="#atributos">Os 5 atributos da edição 2022</a></li>
+<li><a href="#27001">O que a ISO 27001 exige (e a 27002 não)</a></li>
+<li><a href="#juntos">Como usar a ISO 27002 na prática</a></li>
+<li><a href="#exemplo-controle-acesso">Exemplo: implantando o controle de acesso</a></li>
+<li><a href="#certificavel">A ISO 27002 é certificável?</a></li>
+<li><a href="#erros">Erros comuns ao misturar as duas normas</a></li>
+<li><a href="#proximos">Próximos passos</a></li>
+</ul>
+
+<h2 id="27002">O que é a ISO 27002?</h2>
+<p>A ISO/IEC 27002 é a norma internacional que reúne <strong>orientações práticas para implementar controles de segurança da informação</strong>. Ela explica, controle por controle, para que cada um serve e como colocá-lo em funcionamento. A versão vigente é a ISO/IEC 27002:2022, e a ABNT publica a versão brasileira como ABNT NBR ISO/IEC 27002.</p>
+<p>Pense na 27002 como um manual de boas práticas. Quando a ISO 27001 diz que sua empresa precisa considerar um controle de backup, a 27002 detalha o que um bom backup deve cobrir. A 27001 diz <em>o que</em> precisa existir; a 27002 ajuda a decidir <em>como</em> fazer.</p>
+<p>Quem mais usa a ISO 27002 é quem está com a mão na massa: o analista de TI que escreve o procedimento de acessos ou a pessoa de compliance que revisa contratos com fornecedores de nuvem. Para quem implementa, ela economiza muitas horas de tentativa e erro.</p>
+
+<h2 id="resumo">Tabela comparativa: ISO 27001 x ISO 27002</h2>
+<p>A diferença entre ISO 27001 e ISO 27002 está no papel de cada uma: a 27001 define requisitos que o auditor verifica e traz a lista resumida de controles no Anexo A; a 27002 aprofunda cada um desses controles com orientação de implementação. </p>
+<table>
+<thead><tr><th>Ponto</th><th>ISO/IEC 27001</th><th>ISO/IEC 27002</th></tr></thead>
+<tbody>
+<tr><td>Natureza</td><td>Norma de requisitos ("a empresa deve...")</td><td>Norma de orientação ("convém que...")</td></tr>
+<tr><td>Conteúdo principal</td><td>Cláusulas 4 a 10 do SGSI + Anexo A com 93 controles em formato resumido</td><td>Os mesmos 93 controles, cada um com propósito, orientação e informações adicionais</td></tr>
+<tr><td>Certificável?</td><td>Sim, por organismo certificador acreditado</td><td>Não</td></tr>
+<tr><td>O que o auditor usa</td><td>Cláusulas 4 a 10, Declaração de Aplicabilidade e evidências</td><td>Não é critério de auditoria; pode ser consultada como referência</td></tr>
+<tr><td>Papel no projeto</td><td>Definir escopo, riscos, controles aplicáveis e melhoria contínua</td><td>Desenhar e operar cada controle escolhido</td></tr>
+<tr><td>Atributos de classificação</td><td>Não traz</td><td>Traz 5 atributos para filtrar e agrupar controles</td></tr>
+<tr><td>Quem mais consulta</td><td>Direção, gestor do SGSI, auditores</td><td>Equipes de TI, segurança, jurídico, RH e compras</td></tr>
+<tr><td>Edição vigente</td><td>ISO/IEC 27001:2022 com a Emenda 1 de 2024</td><td>ISO/IEC 27002:2022</td></tr>
+</tbody>
+</table>
+
+<h2 id="anexo-a">Como a ISO 27002 se relaciona com o Anexo A da ISO 27001?</h2>
+<p>O Anexo A da ISO 27001 e a ISO 27002 tratam exatamente dos mesmos 93 controles, com a mesma numeração. A diferença é a profundidade: no Anexo A cada controle aparece em uma ou duas linhas, só com o título e o enunciado; na 27002 o mesmo controle ganha uma ou mais páginas de explicação.</p>
+<p>Um exemplo: o controle <strong>8.13</strong> se chama "backup das informações" nas duas normas. No Anexo A da 27001 aparece só a ideia central, manter cópias de segurança e testá-las conforme uma política acordada. Na 27002, o mesmo 8.13 explica o que considerar ao montar essa política: registros do que foi copiado, frequência compatível com o negócio, armazenamento em local separado, proteção das cópias e testes de restauração. Quem abre só o Anexo A sabe que precisa de backup; quem abre a 27002 sabe montar um que resista a um ataque de <a href="/ransomware-e-iso-27001/">ransomware</a>.</p>
+<p>Quando a Declaração de Aplicabilidade (SoA, o documento em que a empresa lista quais controles do Anexo A aplica e justifica os que exclui) diz que o controle 5.15 está implementado, basta abrir o 5.15 da 27002 para entender o que um auditor experiente espera encontrar por trás daquela marcação.</p>
+<p>A lista do Anexo A não é exaustiva: se a sua avaliação de riscos apontar a necessidade de um controle que não está lá, a empresa pode incluí-lo.</p>
+
+<h2 id="estrutura-2022">A estrutura da ISO 27002:2022: 4 temas e 93 controles</h2>
+<p>A edição 2022 da ISO 27002 organiza os 93 controles em <strong>quatro temas</strong>, que correspondem às seções 5 a 8 da norma: 37 controles organizacionais, 8 de pessoas, 14 físicos e 34 tecnológicos. A edição de 2013 tinha 114 controles em 14 seções, e muitos foram fundidos ou reescritos.</p>
+<p>Cada controle foi colocado onde ele "mora" dentro da empresa:</p>
+<table>
+<thead><tr><th>Tema (seção)</th><th>Controles</th><th>O que cobre</th><th>Exemplo do dia a dia</th></tr></thead>
+<tbody>
+<tr><td>Organizacionais (5)</td><td>37</td><td>Políticas, papéis, gestão de ativos, controle de acesso, fornecedores, nuvem, incidentes, continuidade, requisitos legais</td><td>Definir quem aprova um novo acesso ao sistema financeiro e como avaliar a segurança de um fornecedor de nuvem antes de contratá-lo</td></tr>
+<tr><td>Pessoas (6)</td><td>8</td><td>Seleção, contrato de trabalho, conscientização e treinamento, processo disciplinar, desligamento, confidencialidade, trabalho remoto, reporte de eventos</td><td>Garantir que quem trabalha de casa saiba o que fazer ao receber um e-mail suspeito e como reportá-lo</td></tr>
+<tr><td>Físicos (7)</td><td>14</td><td>Perímetros, entrada física, proteção de escritórios, monitoramento, mesa limpa e tela limpa, equipamentos, mídias</td><td>Controlar quem entra na sala onde ficam os arquivos físicos de clientes e o que acontece com notebooks descartados</td></tr>
+<tr><td>Tecnológicos (8)</td><td>34</td><td>Dispositivos, acesso privilegiado, autenticação, malware, vulnerabilidades, configuração, backup, registros (logs), redes, criptografia, desenvolvimento seguro</td><td>Exigir autenticação em dois fatores no e-mail corporativo e testar a restauração do backup a cada trimestre</td></tr>
+</tbody>
+</table>
+<p>A edição 2022 também trouxe <strong>11 controles novos</strong>, que refletem riscos que cresceram na última década: inteligência de ameaças (5.7), segurança no uso de serviços em nuvem (5.23), prontidão de TIC para continuidade de negócios (5.30), monitoramento de segurança física (7.4), gestão de configuração (8.9), exclusão de informações (8.10), mascaramento de dados (8.11), prevenção de vazamento de dados (8.12), atividades de monitoramento (8.16), filtragem da web (8.23) e codificação segura (8.28). Se sua empresa desenvolve software ou depende de nuvem, vários deles devem entrar na sua SoA.</p>
+<p>Cada controle da 27002 segue a mesma estrutura: um quadro com os atributos, o enunciado do <strong>controle</strong> (o que fazer), o <strong>propósito</strong> (por que fazer), a <strong>orientação</strong> (como fazer, geralmente a parte mais longa) e, quando necessário, <strong>outras informações</strong> com observações e referências a normas complementares.</p>
+
+<h2 id="atributos">Os 5 atributos da ISO 27002:2022</h2>
+<p>Os atributos são etiquetas que a ISO 27002:2022 atribui a cada controle para que você possa filtrá-los por diferentes pontos de vista. Eles não criam obrigação nova e não aparecem no Anexo A da 27001; servem para organizar a informação e conversar com públicos diferentes na empresa.</p>
+<table>
+<thead><tr><th>Atributo</th><th>Valores possíveis</th><th>Para que ajuda</th></tr></thead>
+<tbody>
+<tr><td>Tipo de controle</td><td>Preventivo, detectivo, corretivo</td><td>Verificar se você só previne problemas ou se também consegue detectar e corrigir</td></tr>
+<tr><td>Propriedades de segurança da informação</td><td>Confidencialidade, integridade, disponibilidade</td><td>Ligar o controle ao risco que ele trata (vazamento, adulteração ou indisponibilidade)</td></tr>
+<tr><td>Conceitos de segurança cibernética</td><td>Identificar, proteger, detectar, responder, recuperar</td><td>Conversar com equipes que usam frameworks de cibersegurança baseados nessas funções</td></tr>
+<tr><td>Capacidades operacionais</td><td>Governança, gestão de ativos, proteção da informação, segurança de recursos humanos, segurança física, gestão de identidade e acesso, gestão de ameaças e vulnerabilidades, continuidade, entre outras</td><td>Distribuir responsabilidades entre áreas e montar planos de trabalho por equipe</td></tr>
+<tr><td>Domínios de segurança</td><td>Governança e ecossistema, proteção, defesa, resiliência</td><td>Dar à direção uma visão de alto nível de onde estão os investimentos</td></tr>
+</tbody>
+</table>
+<p>Imagine uma fintech que acabou de terminar a avaliação de riscos. Filtrando os controles escolhidos por "detectivo" e "corretivo", a equipe percebe que quase tudo é preventivo: ela tem pouca capacidade de notar um incidente em andamento e de se recuperar dele. Com os atributos, essa leitura leva minutos, sem reler os 93 controles um a um.</p>
+
+<h2 id="27001">O que a ISO 27001 exige (e a ISO 27002 não)</h2>
+<p>A ISO 27001 exige que a empresa estabeleça, opere, monitore e melhore um sistema de gestão: contexto e escopo, liderança, riscos, apoio (pessoas, competência, documentos), operação, avaliação de desempenho e melhoria. Essas são as <a href="/requisitos-da-iso-27001/">cláusulas 4 a 10</a>, e é sobre elas que o auditor emite as não conformidades.</p>
+<p>A 27002 não trata de nada disso: não diz como fazer a análise crítica pela direção, montar a auditoria interna ou definir o escopo do SGSI. Por isso uma empresa pode ter controles técnicos impecáveis e ainda assim não ter condições de certificar, porque falta o sistema que decide quais controles importam, mede se funcionam e corrige o que falha.</p>
+<p>Um caso típico: uma software house de 50 pessoas já tem autenticação em dois fatores, backup na nuvem e antivírus gerenciado. Mas não tem avaliação de riscos documentada, nunca fez auditoria interna e a direção nunca analisou indicadores de segurança. Para a ISO 27001, ainda falta o principal, e a 27002 sozinha não mostra esse caminho. O panorama completo da certificação está em <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001: etapas, prazo e custo</a>.</p>
+
+<h2 id="juntos">Como usar a ISO 27002 na prática</h2>
+<p>A forma correta de usar a ISO 27002 é consultá-la <strong>depois</strong> que a avaliação de riscos e a Declaração de Aplicabilidade definiram quais controles a empresa vai aplicar. Ela entra como guia de desenho de cada controle, e não como checklist de partida.</p>
+<p>A sequência que costuma funcionar em projetos de implantação:</p>
+<ol>
+<li><strong>Defina escopo e contexto pela 27001.</strong> Decida quais processos, unidades e sistemas entram no SGSI.</li>
+<li><strong>Faça a avaliação de riscos.</strong> Identifique o que pode comprometer a confidencialidade, a integridade e a disponibilidade das informações dentro do escopo. A <a href="/iso-iec-27005-gestao-riscos-seguranca-informacao/">ISO 27005</a> ajuda a estruturar essa etapa.</li>
+<li><strong>Escolha os controles e monte a SoA.</strong> Para cada risco, determine os controles, confira o Anexo A para não esquecer nada e justifique as exclusões.</li>
+<li><strong>Abra a 27002 em cada controle aplicável.</strong> Compare a orientação com o que a empresa já faz e anote as lacunas.</li>
+<li><strong>Transforme a orientação em rotina.</strong> Escreva o procedimento na medida certa, configure as ferramentas, defina responsáveis e o registro que prova que o controle funciona.</li>
+<li><strong>Opere e meça.</strong> Deixe o controle rodar até gerar histórico: o auditor quer evidências de semanas ou meses, e não um procedimento aprovado na véspera.</li>
+</ol>
+<p>Não é preciso seguir cada recomendação ao pé da letra: uma clínica com 15 pessoas e um banco com 10 mil funcionários não implementam o mesmo controle do mesmo jeito. O que importa é que a solução trate o risco e que você consiga demonstrar isso. O roteiro completo do projeto está em <a href="/como-implementar-a-iso-27001/">como implementar a ISO 27001</a>.</p>
+
+<h2 id="exemplo-controle-acesso">Exemplo: implantando o controle de acesso com a ISO 27002</h2>
+<p>Imagine um escritório de contabilidade com 35 colaboradores que guarda dados fiscais, folhas de pagamento e certificados digitais de cerca de 400 empresas clientes (situação ilustrativa, mas comum). Na avaliação de riscos, um cenário chamou a atenção: ex-colaboradores continuavam com acesso ao sistema contábil e à pasta compartilhada semanas depois de sair, porque ninguém tinha a tarefa de remover os acessos.</p>
+<p>O risco é vazamento de dados de clientes (confidencialidade) e alteração indevida de lançamentos (integridade). Na SoA, o escritório marcou como aplicáveis, entre outros, <strong>5.15 (controle de acesso)</strong>, <strong>5.16 (gestão de identidade)</strong>, <strong>5.17 (informações de autenticação)</strong>, <strong>5.18 (direitos de acesso)</strong> e <strong>8.5 (autenticação segura)</strong>. Depois, abriu a 27002 em cada um deles.</p>
+<p>Lendo a orientação, o escritório percebeu que precisava de quatro coisas que não tinha. Primeiro, uma <strong>regra de acesso por função</strong>: o estagiário do departamento pessoal não precisa ver a pasta do fiscal. Segundo, um <strong>fluxo formal de concessão</strong>, em que o gestor da área solicita, alguém autorizado aprova e a TI executa, com registro. Terceiro, um <strong>gatilho de desligamento</strong>: o RH avisa a TI no dia da saída, e os acessos (e-mail, sistema contábil, VPN, certificados digitais) são removidos naquele dia. Quarto, uma <strong>revisão periódica</strong>: a cada trimestre, cada gestor confere a lista de quem acessa o quê na sua área e pede a remoção do que sobra.</p>
+<p>Na auditoria, ninguém vai perguntar se o escritório leu a 27002. O auditor pega uma amostra, por exemplo três pessoas desligadas nos últimos meses, confere se os acessos foram removidos no prazo e pede o registro da última revisão trimestral. A 27002 ajudou o escritório a desenhar um controle que gera essas evidências naturalmente.</p>
+<p>O mesmo raciocínio vale para os demais controles. O passo a passo do backup, por exemplo, está no guia de <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">backup e cópia de segurança (controle 8.13)</a>.</p>
+
+<h2 id="certificavel">A ISO 27002 é certificável?</h2>
+<p>Não. A ISO 27002 é uma norma de orientação e não existe certificação de empresa nela. O certificado de segurança da informação para organizações é emitido contra a ISO/IEC 27001, por um organismo certificador acreditado (no Brasil, pela Cgcre/Inmetro ou por acreditador membro do IAF).</p>
+<p>A confusão aparece em licitações e questionários de clientes que pedem "ISO 27001/27002". O que comprova a conformidade é o certificado ISO 27001, com o escopo certificado e, se o cliente pedir, a Declaração de Aplicabilidade. Se pedirem "certificado ISO 27002", explique que a 27002 é o guia dos controles da 27001 e apresente o certificado ISO 27001.</p>
+<p>Cursos para profissionais baseados na 27002 comprovam o conhecimento de uma pessoa e não substituem a certificação da empresa. Para formação individual, veja <a href="/certificacao-iso-27001-para-pessoas/">certificação ISO 27001 para pessoas</a>.</p>
+
+<h2 id="erros">Erros comuns ao misturar ISO 27001 e ISO 27002</h2>
+<p>A maioria dos problemas acontece quando a 27002 é tratada como se fosse a norma de certificação:</p>
+<ul>
+<li><strong>Marcar os 93 controles como aplicáveis só porque a 27002 descreve todos.</strong> A SoA precisa refletir os riscos da empresa, e controle marcado sem operação real vira não conformidade.</li>
+<li><strong>Começar o projeto pela 27002.</strong> Sem escopo e avaliação de riscos, a equipe implementa o que não é prioridade e esquece o que realmente expõe a empresa.</li>
+<li><strong>Copiar o texto da orientação como procedimento.</strong> O auditor percebe quando o documento descreve uma empresa genérica; ele precisa citar sistemas, áreas e responsáveis reais.</li>
+<li><strong>Usar material da edição 2013.</strong> Checklists com 114 controles e 14 seções estão desatualizados. A transição para a edição 2022 da ISO 27001 foi encerrada em 31/10/2025.</li>
+<li><strong>Procurar a norma em PDF gratuito.</strong> As edições oficiais são vendidas pela ABNT (em português) e pela ISO; cópias da internet costumam estar desatualizadas e não têm uso autorizado. Veja mais no <a href="/iso-27001/#duvidas">guia da ISO 27001</a>.</li>
+</ul>
+
+<h2 id="proximos">Próximos passos</h2>
+<p>A ISO 27001 define o sistema e a ISO 27002 ajuda a construir cada controle. Para o panorama geral da norma, comece pelo <a href="/iso-27001/">guia completo da ISO 27001</a>. Sobre o sistema de gestão que sustenta o certificado, leia o artigo sobre <a href="/sgsi/">SGSI</a>. Para o que o auditor pede em cada etapa, veja <a href="/auditoria-iso-27001/">auditoria ISO 27001</a>. Para relacionar o Anexo A às políticas que sua empresa já tem, use o <a href="/iso-27001-anexo-a-mapeamento-politicas/">mapeamento do Anexo A</a>. Se a equipe precisa de repertório, o <a href="/treinamento-iso-27001/">treinamento ISO 27001</a> ajuda a atender a exigência de competência da cláusula 7.2.</p>
+<p><a href="https://certificacaoiso.com.br/form/?utm_source=blog&utm_medium=banner-artigo&utm_campaign=iso-27001-e-iso-27002&amp;norma=ISO%2027001"><img src="/wp-content/uploads/2020/03/27001.webp" alt="Fale com a Templum sobre ISO 27001" loading="lazy" decoding="async"></a></p>

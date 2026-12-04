@@ -1,16 +1,32 @@
 {
  "title": "ISO 27001 para pequenas empresas: requisitos-chave e escopo enxuto",
  "seo_title": "ISO 27001 em pequenas empresas: requisitos e certificação",
- "seo_description": "Requisitos-chave da ISO 27001 em PME: escopo, SoA, cláusulas 4 a 10 na prática e erros que atrasam a certificação.",
- "tldr": "Pequenas empresas atendem as mesmas cláusulas 4 a 10 da ISO 27001 com escopo e SoA proporcionais. Foque ativos críticos, evidência simples e auditoria interna real.",
+ "seo_description": "ISO 27001 para pequenas empresas: se vale a pena, prazo de 6 a 12 meses, esforço da equipe, escopo enxuto, custo e como começar.",
+ "tldr": "Pequenas empresas atendem as mesmas cláusulas 4 a 10 da ISO 27001, com escopo enxuto e controles escolhidos pelo risco. Vale a pena quando há exigência de cliente ou licitação. O prazo típico é de 6 a 12 meses, com um responsável interno de horas reservadas.",
  "faq": [
   {
-   "pergunta": "Quais são os requisitos-chave da ISO 27001 e como eles se aplicam a pequenas empresas?",
-   "resposta": "<p>Cláusulas 4 a 10 com escopo focado, riscos reais, SoA enxuta e operação documentada. Este artigo detalha a prática para PME.</p>"
+   "pergunta": "Vale a pena a ISO 27001 para uma pequena empresa?",
+   "resposta": "<p>Vale a pena quando existe um motivo comercial concreto, como um cliente que exige o certificado, uma licitação que pede a norma ou uma homologação de fornecedor travada no questionário de segurança. Nesses casos, a certificação passa a ser condição para fechar ou manter contratos. Sem esse gatilho, costuma fazer mais sentido organizar primeiro os controles básicos (acessos, backup testado, contratos com fornecedores e conscientização) e certificar quando o mercado pedir.</p>"
   },
   {
-   "pergunta": "Pequena empresa precisa dos 93 controles do Anexo A?",
-   "resposta": "<p>Precisa avaliar todos; aplica só os pertinentes, com justificativa na SoA. O número aplicado costuma ser menor em PME.</p>"
+   "pergunta": "Existe ISO 27001 simplificada para pequenas empresas?",
+   "resposta": "<p>Não. A norma é uma só e o organismo certificador audita os mesmos requisitos em empresas de qualquer porte. O que muda numa PME é o tamanho do escopo, a quantidade de controles aplicáveis e o volume de evidências, que acompanham a operação real da empresa.</p>"
+  },
+  {
+   "pergunta": "Quais são os requisitos-chave da ISO 27001 e como eles se aplicam a pequenas empresas?",
+   "resposta": "<p>Os requisitos obrigatórios estão nas cláusulas 4 a 10: contexto e escopo, liderança, avaliação e tratamento de riscos, apoio (pessoas e documentos), operação, avaliação de desempenho e melhoria. Numa pequena empresa, eles são atendidos de forma enxuta: escopo focado no produto ou serviço que o cliente exige, riscos dos ativos que realmente importam, documentos curtos, uma auditoria interna real e uma análise crítica com decisões registradas.</p>"
+  },
+  {
+   "pergunta": "Pequena empresa precisa implementar os 93 controles do Anexo A?",
+   "resposta": "<p>Precisa avaliar todos os 93 controles, mas aplica só os pertinentes aos seus riscos, justificando as exclusões na Declaração de Aplicabilidade. Uma empresa sem desenvolvimento de software, por exemplo, pode excluir os controles de desenvolvimento seguro. O cuidado é não excluir controles que a operação usa no dia a dia, porque o auditor confere as justificativas contra a prática.</p>"
+  },
+  {
+   "pergunta": "Quanto tempo leva para uma pequena empresa conseguir a ISO 27001?",
+   "resposta": "<p>O prazo típico em PME fica entre 6 e 12 meses, do diagnóstico à auditoria de certificação. Escrever documentos é a parte rápida. O que define o calendário é o tempo de operar os controles com registro, a disponibilidade do responsável interno e a agenda do organismo certificador.</p>"
+  },
+  {
+   "pergunta": "Quanto custa a ISO 27001 para uma pequena empresa?",
+   "resposta": "<p>Como referência, a consultoria de implantação costuma ser a partir de R$ 40 mil. O investimento varia bastante conforme porte, escopo e maturidade, e só o diagnóstico define o valor de cada caso. A auditoria do organismo certificador é paga à parte, com dias calculados pela ISO/IEC 27006-1 conforme o número de pessoas no escopo e a complexidade da operação.</p>"
   }
  ]
 }

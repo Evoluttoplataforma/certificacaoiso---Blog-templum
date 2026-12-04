@@ -1,199 +1,171 @@
-<p><strong>Etapas, prazo e custo da certificação ISO 27001:</strong> montar o SGSI (escopo, riscos, SoA, controles com registro), operar com evidência, fazer auditoria interna e análise crítica, contratar organismo acreditado (estágios 1 e 2) e tratar pendências. Prazo usual em PME: <strong>6 a 12 meses</strong>. Custo: implantação (horas internas e/ou consultoria) + dias de auditoria (ISO/IEC 27006-1) no ciclo de 3 anos. Só o organismo emite o certificado.</p>
-<p>Guia <strong>Certificação ISO</strong> (Templum). <a href="/iso-27001/">Hub ISO 27001</a> · <a href="/requisitos-da-iso-27001/">requisitos</a> · <a href="/como-implementar-a-iso-27001/">implementar</a> · <a href="/consultoria-iso-27001/">consultoria</a> · <a href="/quanto-custa-iso-27001/">quanto custa</a> · <a href="/auditoria-iso-27001/">auditoria</a>.</p>
+<p><strong>Resposta direta:</strong> para conquistar a certificação ISO 27001, a empresa monta o SGSI (escopo, avaliação de riscos, Declaração de Aplicabilidade e controles com registro), opera esse sistema por alguns meses, faz auditoria interna e análise crítica pela direção e então contrata um organismo certificador acreditado, que audita em dois estágios. Em pequenas e médias empresas, o caminho costuma levar de <strong>6 a 12 meses</strong>. O custo soma a implantação e os dias de auditoria do ciclo de três anos.</p>
+<p>Quase sempre essa busca começa com uma pressão concreta: um banco que pediu o certificado para renovar o contrato com a sua software house, um edital que colocou a ISO 27001 como critério de habilitação ou uma fintech parceira que mandou um questionário de segurança impossível de responder sem um sistema por trás. Neste guia você vai entender cada etapa, o que o auditor faz no estágio 1 e no estágio 2, por que o prazo varia tanto e como o custo é calculado. Se ainda está entendendo a norma em si, comece pelo guia <a href="/iso-27001/">o que é a ISO 27001</a>.</p>
 
 <div class="geo-fro" style="display:grid;gap:12px;margin:20px 0 28px;">
-<div style="border-left:4px solid var(--orange,#e85d04);padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Fato.</strong> A certificação ISO 27001 prova, com auditoria independente, que o SGSI opera: riscos mapeados, controles com registro e estágios 1 e 2 por organismo acreditado (no Brasil, Inmetro/Cgcre).</div>
-<div style="border-left:4px solid #b45309;padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Risco.</strong> Chamar o auditor sem histórico de operação, misturar consultoria e certificadora ou orçar só o ano 1 esconde atraso, NC e metade do custo do ciclo.</div>
-<div style="border-left:4px solid #0f766e;padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Oportunidade.</strong> Escopo disciplinado, evidência rodando e proposta de OCP no ciclo de 3 anos deixam prazo e preço previsíveis para direção, edital e cliente.</div>
+<div style="border-left:4px solid var(--orange,#e85d04);padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Fato.</strong> A certificação ISO 27001 é uma auditoria independente, feita em dois estágios por organismo acreditado (no Brasil, pela Cgcre/Inmetro), que confirma que o SGSI funciona: riscos avaliados, controles escolhidos com justificativa e registros que provam a operação.</div>
+<div style="border-left:4px solid #b45309;padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Risco.</strong> Chamar o auditor antes de ter histórico de operação, contratar a mesma empresa para consultar e certificar ou orçar só o primeiro ano são as causas mais comuns de atraso, não conformidade e orçamento estourado.</div>
+<div style="border-left:4px solid #0f766e;padding:12px 16px;background:var(--bg,#f7f7f7);border-radius:8px;"><strong>Oportunidade.</strong> Escopo bem recortado, controles rodando desde cedo e propostas que cobrem o ciclo de três anos deixam prazo e investimento previsíveis para a diretoria, para o edital e para o cliente que fez a exigência.</div>
 </div>
 
 <div class="post-portas">
-  <a href="#respostas-diretas"><strong>Respostas diretas</strong><span>Passos, prazo, custo</span></a>
+  <a href="#respostas-diretas"><strong>Respostas rápidas</strong><span>Etapas, prazo, custo</span></a>
+  <a href="#passos-e-prazo-certificacao"><strong>Etapas</strong><span>Do diagnóstico ao certificado</span></a>
   <a href="#fases"><strong>Estágios 1 e 2</strong><span>O que o auditor faz</span></a>
-  <a href="#custo"><strong>Custo</strong><span>27006-1 e escopo</span></a>
-  <a href="#acreditacao"><strong>Acreditação</strong><span>Inmetro/IAF</span></a>
+  <a href="#custo"><strong>Custo</strong><span>Implantação e auditoria</span></a>
+  <a href="#acreditacao"><strong>Acreditação</strong><span>Inmetro e IAF</span></a>
 </div>
 
-<h2 id="respostas-diretas">Respostas diretas: certificação ISO 27001</h2>
-<p>Resumo para quem precisa decidir rápido etapas, prazo e custo no Brasil. Cada item abaixo é resposta completa; detalhe nas seções do guia.</p>
+<h2 id="respostas-diretas">Respostas rápidas sobre a certificação ISO 27001</h2>
+<p>As perguntas que mais aparecem quando a diretoria decide se e quando certificar, aprofundadas mais adiante.</p>
 <ul>
-<li><strong>Quais são as etapas, o prazo e o custo?</strong> Etapas: escopo, riscos, SoA, controles com registro, auditoria interna, análise crítica, estágios 1 e 2, tratamento de NC. Prazo típico: 6 a 12 meses em PME. Custo: implantação + dias de auditoria (27006-1) no ciclo de 3 anos. <a href="#passos-e-prazo-certificacao">Passos</a> · <a href="#custo">custo</a>.</li>
-<li><strong>Quais são os passos:</strong> definir escopo, avaliar riscos (<a href="/iso-iec-27005-gestao-riscos-seguranca-informacao/">ISO/IEC 27005</a>), montar a Declaração de Aplicabilidade (SoA), operar com registros, fazer auditoria interna e análise pela direção, contratar certificadora (estágios 1 e 2), tratar pendências e receber o certificado.</li>
-<li><strong>Antes do auditor:</strong> escopo documentado, riscos, SoA, controles com registro, auditoria interna e análise crítica feitas.</li>
-<li><strong>Prazo:</strong> meses a cerca de 12 meses; gargalo é <strong>operar</strong> tempo suficiente para evidência, não só escrever políticas.</li>
-<li><strong>Custo da certificação:</strong> dias de auditoria (ISO/IEC 27006-1), escopo, sites, complexidade, ciclo de 3 anos. Página dedicada: <a href="/quanto-custa-iso-27001/">quanto custa ISO 27001</a>.</li>
-<li><strong>Ataque hacker e SGSI:</strong> a norma organiza backup, incidente e continuidade; não é antivírus. Bridge: <a href="/ransomware-e-iso-27001/">ISO 27001 e ataques hackers</a>.</li>
-<li><strong>27701 (privacidade):</strong> SGPI pode ser certificado <strong>sem</strong> 27001 desde 2025; integrar reduz retrabalho. <a href="/iso-27701-2025-o-que-muda-independencia-da-iso-27001/">Hub ISO 27701</a>.</li>
-<li><strong>Orçamento e apoio:</strong> <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a> · <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=certificacao-iso-27001-etapas-prazo-custo&amp;norma=ISO%2027001">Diagnóstico gratuito</a>.</li>
+<li><strong>Quais são as etapas?</strong> Montar e operar o SGSI (escopo, riscos, Declaração de Aplicabilidade, controles com registro), fazer auditoria interna e análise crítica e passar pela auditoria do organismo em dois estágios.</li>
+<li><strong>Quanto tempo leva?</strong> De 6 a 12 meses na primeira certificação de uma PME. Escopos grandes ou empresas sem nenhuma estrutura de segurança podem passar disso.</li>
+<li><strong>Quanto custa?</strong> Há duas contas separadas, a implantação e a auditoria do organismo, calculada por dias de auditoria. Os valores de referência e os fatores estão na seção <a href="#custo">quanto custa a certificação</a>.</li>
+<li><strong>Quem emite o certificado?</strong> Somente o organismo certificador acreditado. A consultoria prepara a empresa e, por regra de imparcialidade, não pode ser a mesma organização que certifica.</li>
+<li><strong>Quanto tempo vale?</strong> Três anos, com auditorias de manutenção anuais e recertificação no fim do ciclo.</li>
+<li><strong>Quer saber em que ponto a sua empresa está?</strong> Um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=certificacao-iso-27001-etapas-prazo-custo&amp;norma=ISO%2027001">diagnóstico gratuito</a> mostra as lacunas e o que mais pesa no seu prazo.</li>
 </ul>
-
-
-<div id="deo-lote-2026-10-12">
-<h3 id="deo-qa-27001-preco">Quanto custa a certificação ISO 27001?</h3>
-<p>Não há preço fixo: combina implantação do SGSI, dias de auditoria (ISO/IEC 27006-1) e manutenções anuais. Resumo: <a href="/quanto-custa-iso-27001/">quanto custa ISO 27001</a> · <a href="#custo">fatores neste artigo</a>.</p>
-<h3 id="deo-qa-27001-consultoria">Preciso de consultoria para certificar na ISO 27001?</h3>
-<p>A norma não exige consultoria, mas a maioria das empresas contrata apoio para riscos, SoA e evidência antes do estágio 2. Quem consulta não pode ser o mesmo organismo que certifica. <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a>.</p>
-<h3 id="deo-qa-27001-prazo">Quanto tempo leva a certificação ISO 27001?</h3>
-<p>Faixa comum: <strong>6 a 12 meses</strong> na primeira certificação em PME, se o escopo for disciplinado. Escopos grandes ou imaturos passam de 12 meses. <a href="#prazo">Detalhe de prazo</a>.</p>
-</div>
-
-<div id="deo-lote-plano-p0-27001-cert-2026-10-16">
-<h3 id="deo-qa-27001-brasil">Como obter a certificação ISO 27001 no Brasil?</h3>
-<p>Implante o SGSI (escopo, riscos, SoA, controles com registro, auditoria interna e análise crítica), contrate organismo <strong>acreditado pelo Inmetro/Cgcre</strong> para ISO/IEC 27001, passe estágios 1 e 2 e trate não conformidades. Consultoria prepara; certificadora emite. Passos: <a href="#passos-e-prazo-certificacao">neste guia</a>.</p>
-<h3 id="deo-qa-27001-edital">Certificação ISO 27001 é exigida em edital ou contrato B2B?</h3>
-<p>Sim, em TI, SaaS, dados sensíveis, financeiro e apostas reguladas. O certificado precisa cobrir o serviço que o cliente contrata: escopo estreito demais não atende a exigência. <a href="/empresas-que-precisam-da-iso-27001/">Quem precisa da ISO 27001</a>.</p>
-<h3 id="deo-qa-27001-orcamento">Como pedir orçamento de certificação e consultoria?</h3>
-<p>Informe pessoas no escopo, unidades, o que a empresa faz e se já há controles de segurança. Separe proposta de consultoria e de organismo (ciclo de 3 anos). <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=certificacao-iso-27001-etapas-prazo-custo&amp;norma=ISO%2027001">Diagnóstico gratuito</a> · <a href="/consultoria-iso-27001/">Consultoria ISO 27001</a>.</p>
-</div>
 
 <style>.banner-sgsi{position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px}.banner-sgsi>div{min-width:0}.banner-sgsi img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none}.banner-sgsi strong{display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px}.banner-sgsi p{font-size:14.5px;color:var(--text-mid);margin:0 0 14px}.banner-sgsi a.btn{text-decoration:none}.banner-sgsi a.btn::after{content:"";position:absolute;inset:0}@media(max-width:560px){.banner-sgsi{flex-direction:column;align-items:flex-start}}</style>
 <div class="banner-sgsi" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Quer isso avaliado na sua empresa?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Diagnóstico gratuito do SGSI: escopo, lacunas de evidência e o que pesa em prazo e custo antes do estágio 1.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=certificacao-iso-27001-etapas-prazo-custo&amp;utm_term=iso-27001&amp;norma=ISO%2027001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-27001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
 
-<h2 id="como-obter-certificacao-brasil">Como obter a certificação ISO 27001 no Brasil?</h2>
-<p>No Brasil, a certificação ISO 27001 segue a mesma lógica internacional: você opera um SGSI auditável, escolhe um organismo reconhecido pelo <strong>Inmetro/Cgcre</strong> com escopo de acreditação para ISO/IEC 27001, realiza estágio 1 (prontidão) e estágio 2 (evidência) e mantém o certificado com auditorias anuais por três anos. A ABNT NBR ISO/IEC 27001 é a norma aplicável; a consultoria não substitui o organismo e não pode ser a mesma empresa que certifica.</p>
-<p>Resumo operacional: <a href="#passos-e-prazo-certificacao">passos e prazo</a> · <a href="#acreditacao">como validar acreditação</a> · <a href="/quanto-custa-iso-27001/">quanto custa</a>.</p>
+<h2 id="como-obter-certificacao-brasil">Como tirar a certificação ISO 27001 no Brasil?</h2>
+<p>No Brasil, a certificação ISO 27001 segue a mesma lógica do resto do mundo: a empresa opera um SGSI conforme a ABNT NBR ISO/IEC 27001:2022, escolhe um organismo certificador acreditado pela Cgcre/Inmetro (ou por acreditador membro do IAF) para essa norma, passa pelos estágios 1 e 2 da auditoria e mantém o certificado com auditorias anuais durante três anos.</p>
+<p>Duas particularidades confundem muita gente. A ISO, a organização internacional que escreve a norma, não certifica ninguém: quem certifica são os organismos acreditados. E a consultoria que ajudou a implantar o sistema não pode emitir o certificado, nem indicar um organismo do mesmo grupo para isso.</p>
 
-
-<h2 id="consultoria-organismo">Consultoria e organismo certificador: qual a diferença?</h2>
-<p>A consultoria prepara o sistema de gestão; o organismo acreditado audita e emite o certificado. São contratos separados e, por regra de acreditação, quem consulta não certifica a mesma empresa no mesmo ciclo.</p>
+<h2 id="consultoria-organismo">Quem faz o quê: consultoria, organismo certificador e sua equipe</h2>
+<p>A consultoria prepara o sistema de gestão, o organismo acreditado audita e emite o certificado, e a sua equipe opera o sistema no dia a dia. São papéis separados por regra de acreditação: quem consulta não certifica a mesma empresa.</p>
 <table>
-<thead><tr><th>Papel</th><th>Função</th><th>Emite certificado?</th></tr></thead>
+<thead><tr><th>Quem</th><th>O que faz</th><th>Emite certificado?</th></tr></thead>
 <tbody>
-<tr><td>Consultoria</td><td>Diagnóstico, mapa de processos, documentação, treinamento, simulação de auditoria interna</td><td>Não</td></tr>
-<tr><td>Organismo certificador (OCP)</td><td>Auditoria de certificação (estágios 1 e 2), manutenção anual, recertificação</td><td>Sim</td></tr>
-<tr><td>Equipe interna</td><td>Operação diária, registros, indicadores, tratamento de NCs</td><td>Não</td></tr>
+<tr><td>Consultoria</td><td>Diagnóstico, escopo, método de avaliação de riscos, Declaração de Aplicabilidade, documentação, treinamento e preparação para a auditoria</td><td>Não</td></tr>
+<tr><td>Organismo certificador acreditado</td><td>Auditoria de certificação (estágios 1 e 2), auditorias de manutenção anuais e recertificação</td><td>Sim</td></tr>
+<tr><td>Equipe interna</td><td>Decisões de escopo e de risco, operação dos controles, registros, tratamento de incidentes e de não conformidades</td><td>Não</td></tr>
+</tbody>
+</table>
+<p>A divisão fica clara no estágio 2: o auditor conversa com o analista que revisa acessos e com a pessoa que testa o backup, e não com o consultor. Por isso, mesmo com apoio externo, o projeto precisa de alguém de dentro que conheça a operação e tenha tempo reservado. O que esperar de uma consultoria está em <a href="/consultoria-iso-27001/">consultoria ISO 27001: o que ela faz e como escolher</a>.</p>
+
+<h2 id="passos-e-prazo-certificacao">Quais são as etapas da certificação ISO 27001?</h2>
+<p>As etapas da certificação ISO 27001 seguem uma ordem lógica: primeiro se monta e se opera o sistema de gestão, e só depois entra o organismo certificador. Essa é a sequência que os organismos esperam encontrar quando marcam o estágio 1:</p>
+<ol>
+<li>Diagnóstico da situação atual.</li>
+<li>Definição do escopo do SGSI, com patrocínio da direção.</li>
+<li>Avaliação de riscos, plano de tratamento e Declaração de Aplicabilidade.</li>
+<li>Implantação dos controles e operação com registro.</li>
+<li>Conscientização das pessoas.</li>
+<li>Auditoria interna e análise crítica pela direção.</li>
+<li>Auditoria do organismo certificador: estágio 1 e estágio 2.</li>
+<li>Tratamento das não conformidades e decisão de certificação.</li>
+</ol>
+
+<h3 id="etapas">1. Diagnóstico: onde sua empresa está hoje</h3>
+<p>O diagnóstico compara o que já existe com o que a norma exige e devolve uma lista de lacunas com o esforço estimado de cada uma, que vira o cronograma. Quem já tem <a href="/iso-9001/">ISO 9001</a> costuma ter controle de documentos, auditoria interna e ação corretiva funcionando; uma startup nascida na nuvem pode ter autenticação forte e logs centralizados, mas nenhuma política escrita nem avaliação de riscos formal. Veja o que se aproveita em <a href="/iso-27001-e-iso-9001/">ISO 27001 e ISO 9001</a>.</p>
+
+<h3>2. Escopo: o que entra no SGSI</h3>
+<p>O escopo define quais serviços, unidades, pessoas e sistemas o certificado vai cobrir. É uma decisão de negócio antes de ser técnica: se o cliente exige a ISO 27001 para o serviço que contrata, esse serviço precisa estar dentro. Imagine uma empresa com uma plataforma SaaS de gestão de clínicas e uma pequena revenda de hardware, em que a exigência veio de uma rede hospitalar que usa a plataforma. Um escopo como "desenvolvimento, operação e suporte da plataforma X" atende o cliente e deixa a revenda de fora, o que reduz trabalho e dias de auditoria. O erro oposto é recortar só o administrativo para "facilitar" e entregar um certificado que não fala nada sobre o serviço que o cliente compra. Veja <a href="/iso-27001-e-o-escopo-do-sistema-de-gestao-da-seguranca-da-informacao/">como definir o escopo do SGSI</a>.</p>
+
+<h3>3. Avaliação de riscos e Declaração de Aplicabilidade</h3>
+<p>A avaliação de riscos identifica o que pode dar errado com as informações do escopo, com que impacto e probabilidade, e diz quais controles você precisa e com que profundidade. O resultado alimenta o plano de tratamento e a Declaração de Aplicabilidade (SoA), o documento que lista os 93 controles do Anexo A e justifica quais se aplicam e quais não. Em uma equipe em home office, um notebook com dados de clientes esquecido em um carro de aplicativo é um risco realista: o impacto (exposição de dados, comunicação à ANPD, desgaste com o cliente) leva a criptografia de disco, bloqueio remoto e política de uso de equipamentos. Os critérios de classificação precisam ser definidos antes dos resultados, ou o auditor percebe que a escala foi ajustada ao que já existia. A metodologia está em <a href="/iso-iec-27005-gestao-riscos-seguranca-informacao/">ISO/IEC 27005: gestão de riscos de segurança da informação</a>.</p>
+
+<h3>4. Implantação dos controles e operação com registro</h3>
+<p>Com os riscos tratados, os controles entram nos processos reais: gestão de acessos, fornecedores, desenvolvimento seguro, operação de TI, segurança física e pessoas. O ponto central é gerar registro. Cada controle declarado na SoA precisa deixar um rastro que o auditor consiga conferir: uma revisão de acessos salva, um teste de restauração documentado, um incidente registrado e tratado. Os controles que mais geram dúvida têm guias próprios: <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">backup e cópia de segurança (8.13)</a>, <a href="/controle-criptografico-iso-27001-politica-tamanho-de-chave-gestao/">controle criptográfico (8.24)</a> e <a href="/mascaramento-de-dados-iso-27001-controle-8-11/">mascaramento de dados (8.11)</a>.</p>
+
+<h3>5. Conscientização das pessoas</h3>
+<p>A norma exige que as pessoas conheçam a política de segurança, entendam sua contribuição e saibam o que acontece quando algo sai do combinado, com treinamento proporcional ao risco de cada função. No estágio 2, o auditor costuma perguntar a um colaborador qualquer o que ele faria se recebesse um e-mail suspeito pedindo a senha. Se a resposta for "não sei, acho que apagaria", a conscientização ainda não chegou à operação, mesmo com a lista de presença assinada.</p>
+
+<h3>6. Auditoria interna e análise crítica pela direção</h3>
+<p>A auditoria interna é a verificação feita pela própria empresa, ou por auditor contratado, para conferir se o SGSI atende a norma e funciona como descrito. A análise crítica é a reunião em que a direção avalia os resultados e decide. As duas são obrigatórias (cláusula 9) e precisam ter acontecido antes do estágio 1. Ela funciona como ensaio geral: encontra a revisão de acessos esquecida ou o fornecedor crítico nunca avaliado antes do auditor externo. Um roteiro está no <a href="/checklist-preparacao-auditoria-interna-iso/">checklist de preparação para auditoria interna</a>, e o que o auditor confere em cada fase, em <a href="/auditoria-iso-27001/">auditoria ISO 27001</a>.</p>
+
+<h3>7 e 8. Auditoria de certificação, não conformidades e decisão</h3>
+<p>Com o sistema rodando e a auditoria interna feita, a empresa contrata o organismo acreditado para os estágios 1 e 2, explicados adiante. Se surgirem não conformidades, a empresa apresenta um plano de ação com <a href="/analise-de-causa-raiz-o-que-e-e-como-fazer/">análise de causa</a> e evidências de correção, no prazo definido pelo organismo. A decisão de certificar é tomada por uma instância do organismo que não participou da auditoria, e só então o certificado é emitido.</p>
+
+<h2 id="antes">O que precisa estar pronto antes de chamar o auditor</h2>
+<p>A auditoria de certificação verifica um sistema em funcionamento, e não um projeto em andamento. Antes de agendar o estágio 1, confira se estes itens existem e têm registro:</p>
+<ul>
+<li><strong>Escopo do SGSI documentado</strong>, com interfaces explícitas, como o que é responsabilidade sua e o que é do provedor de nuvem.</li>
+<li><strong>Política de segurança da informação</strong> aprovada pela direção e comunicada às pessoas.</li>
+<li><strong>Avaliação de riscos</strong> com critérios definidos antes dos resultados e donos atribuídos.</li>
+<li><strong>Plano de tratamento e Declaração de Aplicabilidade</strong>, com justificativas e aceitação formal dos riscos residuais.</li>
+<li><strong>Controles operando</strong> há tempo suficiente para gerar registro, e pessoas conscientizadas com registro de participação.</li>
+<li><strong>Pelo menos um ciclo de auditoria interna e de análise crítica pela direção</strong>, com ata que registre decisões.</li>
+</ul>
+<p>Faltando a auditoria interna ou a análise crítica, a certificação para no estágio 1. É o motivo mais banal de adiamento e o mais fácil de evitar. Cada exigência está detalhada em <a href="/requisitos-da-iso-27001/">requisitos da ISO 27001: as cláusulas 4 a 10</a>.</p>
+
+<h2 id="fases">Estágio 1 e estágio 2: o que o auditor faz em cada um</h2>
+<p>A auditoria inicial da ISO 27001 acontece obrigatoriamente em dois estágios. No estágio 1, o organismo verifica se a empresa está pronta para ser auditada; no estágio 2, verifica se o sistema funciona na prática. A diferença entre os dois explica por que um sistema montado só no papel não passa.</p>
+<p>No <strong>estágio 1</strong>, o auditor analisa o escopo, a documentação, a avaliação de riscos, a Declaração de Aplicabilidade e o contexto, confirma que a auditoria interna e a análise crítica aconteceram e planeja o estágio 2. É comum sair dele com pontos a resolver e, às vezes, com a recomendação de adiar o estágio 2.</p>
+<p>No <strong>estágio 2</strong>, o auditor entrevista quem executa, escolhe registros por amostragem e verifica se cada controle declarado na SoA deixa rastro na operação. A pergunta deixa de ser "existe o procedimento?" e passa a ser "mostre a última vez que isso aconteceu". Se a política diz que os acessos de quem sai são removidos no mesmo dia, ele pode pedir os desligamentos do último trimestre e comparar com os registros do sistema. Controle marcado como implementado sem histórico para amostrar é a não conformidade mais comum desta etapa.</p>
+<p>O intervalo entre os estágios, para tratar o que apareceu no 1, precisa estar no cronograma. A duração de cada um depende dos dias de auditoria calculados pela ISO/IEC 27006-1.</p>
+<p><strong>Caso real:</strong> na BB Tecnologia e Serviços (Conglomerado Banco do Brasil), o projeto conduzido pela Templum, com a consultora Jennifer à frente, concluiu a auditoria de certificação ISO 27001:2022 com <strong>zero não conformidades</strong> e recomendação para certificação pela QMS.</p>
+
+<h2 id="prazo">Quanto tempo leva a certificação ISO 27001?</h2>
+<p>A primeira certificação ISO 27001 de uma pequena ou média empresa costuma levar de 6 a 12 meses. O prazo depende de três fatores: a maturidade de partida, o tamanho e a dispersão do escopo e, principalmente, o tempo que a equipe interna consegue dedicar ao projeto.</p>
+<p>Uma unidade com 40 pessoas é bem diferente de doze filiais com processos distintos, mas o fator decisivo costuma ser a agenda: se a única pessoa que conhece a infraestrutura também apaga incêndios do suporte o dia inteiro, o projeto anda no ritmo das folgas dela.</p>
+<p>O que mais consome tempo é operar o sistema até gerar evidência. Alguns registros só existem com o calendário: uma revisão trimestral de acessos precisa de pelo menos um trimestre, e um teste de restauração de backup precisa ter sido feito. Veja um cronograma ilustrativo de uma empresa de serviços com cerca de 50 pessoas no escopo e alguma estrutura de TI organizada; cada caso muda conforme os fatores acima.</p>
+<table>
+<thead><tr><th>Período</th><th>O que acontece</th></tr></thead>
+<tbody>
+<tr><td>Meses 1 e 2</td><td>Diagnóstico, escopo, inventário de ativos e avaliação de riscos</td></tr>
+<tr><td>Meses 3 e 4</td><td>Declaração de Aplicabilidade, políticas e implantação dos controles prioritários</td></tr>
+<tr><td>Meses 5 a 7</td><td>Operação com registro, conscientização e ajustes</td></tr>
+<tr><td>Mês 8</td><td>Auditoria interna, tratamento dos achados e análise crítica pela direção</td></tr>
+<tr><td>Meses 9 e 10</td><td>Estágio 1, ajustes, estágio 2 e tratamento de eventuais não conformidades</td></tr>
 </tbody>
 </table>
 
+<h2 id="ciclo">Por quanto tempo vale o certificado? O ciclo de três anos</h2>
+<p>O certificado ISO 27001 vale três anos. Durante esse período há auditorias de manutenção, normalmente anuais e com escopo reduzido, e no fim do ciclo acontece a recertificação, que reavalia o sistema inteiro. Não conformidade grave sem tratamento, ou um sistema que parou de funcionar, pode levar à suspensão e depois ao cancelamento do certificado.</p>
+<p>Esse ritmo externo evita que o SGSI vire uma pasta esquecida seis meses depois do projeto. O que fazer entre uma auditoria e outra está em <a href="/iso-27001-o-que-fazer-para-manter-o-sistema-de-gestao/">como manter o SGSI depois da certificação</a>.</p>
 
-<h2 id="passos-e-prazo-certificacao">Quais são os passos para obter a certificação ISO 27001 e quanto tempo leva?</h2>
-<p>Em linguagem de projeto: primeiro monta-se o SGSI e se opera com provas; só depois entra a certificadora. A lista abaixo é a sequência que a maioria dos organismos espera ver antes de marcar o estágio 1.</p>
-<ol>
-<li>Definir escopo do SGSI e patrocínio da direção.</li>
-<li>Avaliação de riscos e Declaração de Aplicabilidade (SoA).</li>
-<li>Implementar controles e operar com registros (incidentes, acessos, backup).</li>
-<li>Auditoria interna e análise crítica pela direção.</li>
-<li>Contratar organismo acreditado: estágio 1 (documentação) e estágio 2 (evidência).</li>
-<li>Tratar não conformidades e receber certificado (ciclo de 3 anos).</li>
-</ol>
-<p>Prazo realista: cerca de <strong>6 a 12 meses</strong> para a primeira certificação na maioria das PME, podendo passar de 12 meses em escopos complexos. Hub: <a href="/iso-27001/">ISO 27001</a>.</p>
-
-<h2 id="antes">O que precisa existir antes de chamar o auditor</h2>
-<p>A auditoria de certificação verifica um sistema em funcionamento, não um projeto em andamento. Antes dela, a empresa precisa ter:</p>
-<ul>
-<li><strong><a href="/iso-27001-e-o-escopo-do-sistema-de-gestao-da-seguranca-da-informacao/">escopo do SGSI</a> definido e documentado</strong>, com as interfaces e dependências externas explícitas: o que é responsabilidade sua e o que é do provedor de nuvem;</li>
-<li><strong>política de segurança da informação</strong> aprovada pela direção, com controle de versão e prova de que chegou às pessoas;</li>
-<li><strong>avaliação de riscos</strong> executada com critérios escritos <em>antes</em> dos resultados, com riscos nomeados e donos atribuídos;</li>
-<li>o <strong>plano de tratamento de riscos</strong> e a <strong>Declaração de Aplicabilidade (SoA)</strong>, com justificativa de inclusão e de exclusão de cada controle do Anexo A, mais a aceitação formal dos riscos residuais;</li>
-<li><strong>controles implantados</strong> onde o risco apontou: e operando há tempo suficiente para gerar registro. Os que mais geram achado têm guia próprio aqui: <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">backup e cópia de segurança (8.13)</a>, <a href="/controle-criptografico-iso-27001-politica-tamanho-de-chave-gestao/">controle criptográfico (8.24)</a> e <a href="/mascaramento-de-dados-iso-27001-controle-8-11/">mascaramento de dados (8.11)</a>;</li>
-<li><strong>pessoal conscientizado</strong>, com registro de participação e avaliação de eficácia;</li>
-<li>ao menos uma rodada completa de <strong><a href="/checklist-preparacao-auditoria-interna-iso/">auditoria interna</a></strong> e de <strong>análise crítica pela direção</strong>, com ata que registre decisões e não só números.</li>
-</ul>
-<p>Como conduzir a auditoria interna que a norma exige, e o que o auditor externo confere depois, está em <a href="/auditoria-iso-27001/">auditoria ISO 27001</a>.</p>
-<p>Faltando a auditoria interna ou a análise crítica, a certificação trava no estágio 1. É o motivo mais banal de adiamento e o mais fácil de evitar. O detalhamento de cada exigência está em <a href="/requisitos-da-iso-27001/">requisitos da ISO 27001: as cláusulas 4 a 10</a>.</p>
-
-<h2 id="etapas">As etapas, na ordem que funciona</h2>
-<ol>
-<li><strong>Diagnóstico.</strong> Comparar o que já existe com o que a norma exige. Empresa que já tem <a href="/iso-9001/">ISO 9001</a> costuma descobrir que boa parte da estrutura está pronta: contexto, informação documentada, competência, auditoria interna, ação corretiva. Veja o que se aproveita em <a href="/iso-27001-e-iso-9001/">ISO 27001 e ISO 9001</a>.</li>
-<li><strong>Definição de escopo.</strong> Quais processos, unidades, pessoas e ativos entram. Decisão de negócio antes de ser técnica: se o cliente exige a 27001 para o serviço que ele contrata, aquele serviço tem de estar dentro.</li>
-<li><strong>Avaliação de riscos.</strong> A etapa que determina todo o resto: é ela que diz quais controles você precisa e em que profundidade.</li>
-<li><strong>Tratamento de riscos e SoA.</strong> Escolher os controles a partir do risco e só então conferir contra o Anexo A, para não deixar lacuna.</li>
-<li><strong>Implantação dos controles</strong> nos processos reais: acessos, fornecedores, desenvolvimento, operação de TI, pessoas, ambiente físico.</li>
-<li><strong>Conscientização e comunicação</strong>, proporcionais ao risco de cada função.</li>
-<li><strong>Operação com registro.</strong> O sistema precisa rodar tempo suficiente para gerar evidência: acessos revisados, incidentes tratados, testes de restauração feitos, indicadores medidos.</li>
-<li><strong>Auditoria interna e análise crítica pela direção.</strong></li>
-<li><strong>Auditoria de certificação, estágio 1 e estágio 2.</strong></li>
-<li><strong>Tratamento de não conformidades</strong>, com <a href="/analise-de-causa-raiz-o-que-e-e-como-fazer/">análise de causa</a> e evidência de implementação, no prazo dado pelo organismo.</li>
-<li><strong>Decisão e emissão do certificado</strong>, tomada por uma instância do organismo que não participou da auditoria.</li>
-</ol>
-
-<h2 id="fases">Estágio 1 e estágio 2: o que o auditor faz em cada um</h2>
-<p>A auditoria inicial da ISO 27001 acontece obrigatoriamente em <strong>dois estágios</strong>, e a diferença entre eles explica por que sistema de fachada não passa.</p>
-<p>No <strong>estágio 1</strong>, o organismo avalia se você está pronto para ser auditado: analisa o escopo, a documentação, a avaliação de riscos, a SoA, o entendimento do contexto, e confirma que a auditoria interna e a análise crítica aconteceram. Ele também usa esse estágio para planejar o estágio 2: quais locais visitar, quais áreas amostrar. Sai com pontos a resolver, e é comum sair com a recomendação de adiar.</p>
-<p>No <strong>estágio 2</strong>, o auditor verifica a implementação: entrevista quem executa, amostra registros, confere se o controle declarado na SoA deixa rastro na operação. É aqui que a pergunta muda de "existe o documento?" para "mostre a última vez que isso aconteceu". Controle marcado como implementado sem histórico amostrável é a não conformidade mais comum desta etapa.</p>
-<p>Há um intervalo entre os dois estágios: a norma prevê tempo para você tratar o que apareceu no estágio 1,  e esse intervalo entra no cronograma.</p>
-
-<h2 id="ciclo">Depois do certificado: o ciclo de três anos</h2>
-<p>O certificado vale <strong>três anos</strong>. Dentro do ciclo há <strong>auditorias de manutenção</strong> (normalmente anuais, com escopo reduzido) e, ao fim, uma <strong>recertificação</strong>, que reavalia o sistema inteiro. Não conformidade grave não tratada, ou sistema que parou de operar, leva a suspensão e depois a cancelamento.</p>
-<p>Esse ritmo externo costuma ser o maior benefício prático para quem já tinha alguma estrutura de segurança: o calendário do organismo impede que o SGSI vire pasta parada depois do primeiro semestre. O que fazer entre auditorias está em <a href="/iso-27001-o-que-fazer-para-manter-o-sistema-de-gestao/">como manter o SGSI depois da certificação</a>.</p>
-
-<h2 id="prazo">Quanto tempo leva</h2>
-<p>Não há resposta única, e desconfie de quem der uma. O prazo depende de três variáveis: <strong>maturidade de partida</strong> (já ter sistema de gestão certificado encurta muito), <strong>tamanho e dispersão do escopo</strong> (uma unidade ou doze) e, principalmente, <strong>disponibilidade real da equipe</strong>: cronograma trava mais por agenda de gente do que por complexidade técnica.</p>
-<p>O que dá para afirmar com segurança sobre a composição do prazo: a etapa mais longa raramente é escrever os documentos. É <strong>operar tempo suficiente para gerar evidência</strong>. Um controle implantado ontem não tem histórico para o auditor amostrar hoje, e alguns registros só existem com o calendário: revisão trimestral de acessos precisa de trimestres, teste de restauração de backup precisa de testes feitos.</p>
-<p>Somam-se ao cronograma a agenda do organismo de certificação, o intervalo entre estágio 1 e estágio 2, o prazo para tratar não conformidades e os dias até a decisão de certificação.</p>
-
-<h2 id="custo">O que define o custo</h2>
-<p id="preco-em-uma-frase"><strong>Preço da certificação ISO 27001, em uma frase:</strong> o valor cobrado pelo organismo é, em grande parte, função dos <strong>dias mínimos de auditoria</strong> definidos pela ISO/IEC 27006-1 (tamanho do escopo, complexidade e ciclo de três anos), mais o investimento de implementação (hora interna e, se houver, apoio externo). Não existe tabela única em reais válida para toda empresa.</p>
-
-<p>São <strong>duas contratações distintas</strong>, e a separação não é comercial, é regra de imparcialidade: <strong>o organismo que certifica não pode prestar consultoria a quem ele audita</strong>. Quem oferece "consultoria e certificação no mesmo pacote" está oferecendo um certificado que o mercado não vai aceitar.</p>
-
-<h3>Custo da certificação, cobrado pelo organismo</h3>
-<p>Aqui está a parte que quase ninguém explica: para a ISO 27001 o tempo mínimo de auditoria <strong>não é arbitrado pelo certificador</strong>. Ele segue a <strong>ISO/IEC 27006-1</strong>, a norma que os organismos precisam cumprir para serem acreditados a certificar SGSI. Ela parte do <strong>número de pessoas que executam trabalho dentro do escopo</strong> e ajusta esse tempo por fatores de complexidade. Ou seja: o preço é, em boa medida, uma função de dias de auditoria: e os dias têm piso normativo.</p>
-<p>O que empurra os dias para cima ou para baixo:</p>
-<ul>
-<li><strong>número de pessoas no escopo</strong>: a variável de base, e é do escopo, não da empresa inteira;</li>
-<li><strong>número de sites</strong> e se há amostragem entre eles (multiunidade com processos idênticos pode ser amostrado; operações distintas, não);</li>
-<li><strong>criticidade da informação</strong> tratada: dado pessoal sensível, dado financeiro e informação sujeita a exigência regulatória pesam mais;</li>
-<li><strong>complexidade da infraestrutura</strong>: número de plataformas, sistemas legados, ambientes;</li>
-<li><strong>desenvolvimento de software dentro do escopo</strong>, que traz controles próprios e aumenta o tempo;</li>
-<li><strong>grau de terceirização e uso de nuvem</strong>: pode reduzir o que você opera, mas aumenta o que você precisa evidenciar sobre o controle de fornecedores;</li>
-<li><strong>quantidade de controles do Anexo A declarados aplicáveis</strong> na SoA;</li>
-<li><strong>deslocamento dos auditores</strong>, quando a auditoria não é remota;</li>
-<li><strong>o ciclo completo</strong>, não só a certificação inicial: some as manutenções anuais e a recertificação do terceiro ano.</li>
-</ul>
-<p>Duas consequências práticas disso. A primeira: <strong>recortar o escopo é a alavanca de custo mais forte que você tem</strong>: e a mais perigosa, porque escopo estreito demais entrega um certificado que não resolve a exigência do cliente. A segunda: peça o orçamento do <em>ciclo de três anos</em>, não da auditoria inicial. Proposta que só mostra o ano 1 esconde metade da conta.</p>
+<h2 id="custo">Quanto custa a certificação ISO 27001?</h2>
+<p id="preco-em-uma-frase">O custo da certificação ISO 27001 tem duas partes contratadas separadamente: a implantação do SGSI, feita pela equipe interna com ou sem consultoria, e as auditorias do organismo certificador, cobradas por dias de auditoria ao longo do ciclo de três anos. Não existe tabela única em reais que sirva para toda empresa, porque os dois valores dependem do escopo.</p>
+<p>A separação é regra de imparcialidade: <strong>o organismo que certifica não pode prestar consultoria a quem ele audita</strong>. Uma oferta de "consultoria e certificação no mesmo pacote", pela mesma organização, resulta em um certificado que o mercado não aceita.</p>
 
 <h3>Custo da implantação</h3>
-<p>Consultoria, quando houver, mais o custo interno que quase ninguém orça: horas do pessoal em levantamento de ativos, avaliação de riscos, escrita de documentos, conscientização, auditoria interna e reuniões de análise crítica. Em projetos que atrasam, é esse custo invisível que estoura o orçamento: tempo de gente é a maior linha, e ela não aparece em nenhuma proposta.</p>
-<p>Entram ainda itens menores e frequentemente esquecidos: a compra da norma (a ABNT NBR ISO/IEC 27001 é paga), eventuais ferramentas, e os controles que a avaliação de riscos apontar e que dependem de investimento: o que não é custo da certificação, é custo de segurança que a empresa provavelmente já devia ter.</p>
-<p>Se o que você precisa é o número da sua operação, o caminho curto é descrever o cenário: quantas pessoas no escopo, quantas unidades, o que a empresa faz: e receber uma estimativa em cima disso. É o que fazemos em <a href="/consultoria-iso-27001/">consultoria ISO 27001</a>.</p>
+<p>Como referência, a consultoria de implantação costuma ser <strong>a partir de R$ 40 mil</strong>. O valor varia bastante conforme o porte, o escopo e a maturidade da empresa, e só o diagnóstico define o investimento. A auditoria do organismo certificador é paga à parte, como explicado abaixo.</p>
+<p>A essa conta soma-se um custo que quase ninguém orça: as horas da equipe interna em levantamento de ativos, avaliação de riscos, documentos, conscientização, auditoria interna e análise crítica. Em projetos que atrasam, é essa linha invisível que estoura o orçamento. Entram ainda a norma comprada na ABNT, eventuais ferramentas e controles que a avaliação de riscos indicar, como uma solução de backup que ainda não existe.</p>
+
+<h3>Custo da certificação, cobrado pelo organismo</h3>
+<p>Para a ISO 27001, o tempo mínimo de auditoria segue a <strong>ISO/IEC 27006-1</strong>, a norma que os organismos precisam cumprir para serem acreditados a certificar SGSI. O cálculo parte do número de pessoas no escopo e é ajustado por fatores de complexidade, então o preço do organismo é, em boa medida, função de dias de auditoria com piso normativo. Os fatores que mais pesam são estes:</p>
+<ul>
+<li><strong>Número de pessoas no escopo:</strong> a variável de base, contando quem está no escopo, não a empresa inteira.</li>
+<li><strong>Número de unidades:</strong> unidades com processos idênticos podem ser amostradas; operações diferentes são auditadas uma a uma.</li>
+<li><strong>Criticidade da informação e complexidade da infraestrutura:</strong> dados pessoais sensíveis, financeiros ou regulados, sistemas legados e muitos ambientes aumentam o tempo.</li>
+<li><strong>Desenvolvimento de software, terceirização e nuvem:</strong> desenvolvimento traz controles próprios; terceirizar reduz o que você opera, mas aumenta o que precisa evidenciar sobre fornecedores.</li>
+<li><strong>Deslocamento e ciclo completo:</strong> viagens dos auditores, quando a auditoria não é remota, e as manutenções anuais e a recertificação no terceiro ano.</li>
+</ul>
+<p>Duas consequências práticas decorrem disso. Recortar o escopo é a alavanca de custo mais forte que você tem, e também a mais perigosa, porque um escopo estreito demais entrega um certificado que não resolve a exigência do cliente. E o orçamento do organismo deve ser pedido para o ciclo de três anos, e não só para a auditoria inicial.</p>
+
+<h3>Como comparar orçamentos</h3>
+<p>Imagine duas propostas de organismos: uma bem mais barata, que cobre só a auditoria inicial e foi calculada com menos pessoas do que o seu escopo real, e outra que cobre o ciclo completo com o número correto. A primeira vai ser revista assim que o auditor confirmar o tamanho do escopo, e as manutenções vão aparecer como custo novo no ano seguinte. Compare mesmo escopo, mesmo número de pessoas, mesmo horizonte de três anos e confirme a acreditação para a ISO/IEC 27001. Com a consultoria, compare o que está incluso e quantas horas da sua equipe o projeto vai exigir. A conta detalhada está em <a href="/quanto-custa-iso-27001/">quanto custa a ISO 27001</a>. Para uma estimativa do seu cenário, informe quantas pessoas estão no escopo, quantas unidades e o que a empresa faz em um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=certificacao-iso-27001-etapas-prazo-custo&amp;norma=ISO%2027001">diagnóstico gratuito</a>.</p>
 
 <h2 id="acreditacao">Acreditação: o detalhe que decide se o certificado vale</h2>
-<p>Certificado emitido por organismo <strong>acreditado</strong> tem reconhecimento internacional pelo acordo multilateral do IAF. Certificado de organismo não acreditado é um papel com logotipo: e o cliente que exigiu a certificação verifica isso.</p>
-<p>Antes de assinar, confirme três coisas: qual organismo de acreditação reconhece aquele certificador (no Brasil, o <strong>Inmetro/Cgcre</strong>), se o <strong>escopo de acreditação cobre a ISO/IEC 27001</strong> (acreditação para ISO 9001 não substitui SGSI), e se o certificado aparece no diretório público do acreditador. Checklist de escolha: <a href="/como-escolher-consultoria-iso/#certificadora">certificadora ISO confiável</a> · <a href="/acreditacao-para-certificacao-de-sistemas-de-gestao/">acreditação de certificadoras</a>.</p>
-<p>Vale saber também que a acreditação para certificar SGSI tem requisito próprio de competência: além da ISO/IEC 17021-1, o organismo precisa atender à <strong>ISO/IEC 27006-1</strong>, que define desde o tempo de auditoria até a qualificação de quem audita segurança da informação.</p>
+<p>Um certificado ISO 27001 só tem reconhecimento quando é emitido por organismo acreditado. A acreditação é a avaliação que um órgão independente, no Brasil a Cgcre/Inmetro, faz da competência do certificador. Pelos acordos do IAF, o fórum internacional de acreditação, um certificado acreditado no Brasil é reconhecido em outros países.</p>
+<p>Certificado de organismo não acreditado é um papel com logotipo, e o cliente que exigiu a certificação costuma verificar isso. Antes de assinar, confirme qual acreditador reconhece aquele organismo, se o escopo da acreditação cobre a ISO/IEC 27001 (acreditação para ISO 9001 não serve para SGSI) e se os certificados emitidos aparecem no diretório público do acreditador. Para SGSI, além da ISO/IEC 17021-1, o organismo precisa atender à ISO/IEC 27006-1, que define do tempo de auditoria à qualificação de quem audita. Veja <a href="/como-escolher-consultoria-iso/#certificadora">como identificar uma certificadora ISO confiável</a> e o guia sobre <a href="/acreditacao-para-certificacao-de-sistemas-de-gestao/">acreditação de certificadoras</a>.</p>
 
-<h2 id="atrasa">O que mais atrasa uma certificação</h2>
-<p>Os atrasos mais comuns não vêm da norma em si. Vêm de começar pelo documento, chamar o auditor cedo demais ou contratar organismo sem checar acreditação. A lista abaixo é o que mais aparece na prática.</p>
+<h2 id="atrasa">O que mais atrasa uma certificação ISO 27001</h2>
+<p>Os atrasos mais comuns vêm de decisões de projeto. Estes são os que mais aparecem:</p>
 <ul>
-<li><strong>Começar pelos documentos.</strong> Escrever política e procedimentos antes da avaliação de riscos gera um sistema que descreve uma empresa que não existe;</li>
-<li><strong>Escopo mal definido.</strong> Redefinir escopo depois do estágio 1 joga cronograma e custo para frente, e muda os dias de auditoria já contratados;</li>
-<li><strong>SoA sem lastro.</strong> Controle declarado aplicável e implementado, sem registro que o auditor possa amostrar;</li>
-<li><strong>Chamar a auditoria sem histórico de operação.</strong> Alguns registros só existem com o passar do calendário: não há atalho;</li>
-<li><strong>Pular a auditoria interna ou a análise crítica.</strong> São requisito, não boa prática, e a ausência para o processo no estágio 1;</li>
-<li><strong>Tratar não conformidade com paliativo.</strong> Ação corretiva sem análise de causa volta na auditoria seguinte, agravada;</li>
-<li><strong>Contratar certificador sem checar a acreditação.</strong> Descobrir isso depois significa certificar de novo, do zero.</li>
+<li><strong>Começar pelos documentos.</strong> Políticas escritas antes da avaliação de riscos descrevem uma empresa que não existe e precisam ser refeitas.</li>
+<li><strong>Mudar o escopo depois do estágio 1.</strong> Empurra o cronograma, altera os dias de auditoria contratados e às vezes obriga a refazer a avaliação de riscos.</li>
+<li><strong>Chamar a auditoria sem histórico.</strong> Controle sem registro vira não conformidade no estágio 2, e alguns registros só existem com o passar do tempo.</li>
+<li><strong>Tratar não conformidade com paliativo.</strong> Correção sem análise de causa volta na auditoria seguinte, mais grave.</li>
+<li><strong>Contratar certificador sem acreditação.</strong> Descobrir depois significa certificar de novo, do zero.</li>
 </ul>
 
-<h2 id="cluster-27701">Privacidade: cluster ISO 27701</h2>
-<p>Se a demanda também envolve dados pessoais e LGPD, estes guias complementam o pillar de certificação 27001 sem misturar escopo.</p>
-<ul>
-<li><a href="/iso-27701-2025-o-que-muda-independencia-da-iso-27001/">ISO 27701:2025 (hub privacidade)</a></li>
-<li><a href="/como-implementar-a-iso-27701/">Como implementar a ISO 27701</a></li>
-<li><a href="/certificacao-iso-27701-etapas-e-requisitos/">Certificação ISO 27701</a></li>
-<li><a href="/iso-27701-lgpd-gdpr-conformidade/">ISO 27701 e LGPD/GDPR</a></li>
-<li><a href="/consultoria-iso-27701/">Consultoria ISO 27701</a></li>
-<li><a href="/qual-a-relacao-da-iso-27001-com-a-iso-27701/">ISO 27001 e ISO 27701</a></li>
-</ul>
+<h2 id="cluster-27701">Se a demanda também envolve privacidade e LGPD</h2>
+<p>Quando o cliente pergunta também sobre o tratamento de dados pessoais, a norma complementar é a ISO/IEC 27701. Desde 2025 ela pode ser certificada de forma independente, mas implantar junto com a 27001 permite compartilhar inventário de ativos, gestão de riscos e auditoria interna. Leia <a href="/iso-27701-2025-o-que-muda-independencia-da-iso-27001/">ISO 27701:2025 e a independência da 27001</a>, <a href="/certificacao-iso-27701-etapas-e-requisitos/">certificação ISO 27701: etapas e requisitos</a> e a <a href="/qual-a-relacao-da-iso-27001-com-a-iso-27701/">relação entre a ISO 27001 e a ISO 27701</a>.</p>
 
-
-<p class="post-cta"><strong>Quer certificar?</strong> <a href="https://templum.com.br/consultoria/iso-27001/">Consultoria Templum ISO 27001</a> · <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=certificacao-iso-27001-etapas-prazo-custo&amp;norma=ISO%2027001">Diagnóstico gratuito</a> · <a href="/quanto-custa-iso-27001/">Quanto custa ISO 27001</a></p>
+<p class="post-cta"><strong>Quer certificar com apoio?</strong> Conheça a <a href="https://templum.com.br/consultoria/iso-27001/">consultoria Templum para ISO 27001</a>, peça um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=certificacao-iso-27001-etapas-prazo-custo&amp;norma=ISO%2027001">diagnóstico gratuito</a> ou veja <a href="/quanto-custa-iso-27001/">quanto custa a ISO 27001</a>.</p>
 
 <div class="banner-sgsi" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Quer isso avaliado na sua empresa?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Receba um diagnóstico gratuito do seu SGSI e veja etapas, prazo e o que pesa no custo do ciclo.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=certificacao-iso-27001-etapas-prazo-custo&amp;utm_term=fechamento&amp;norma=ISO%2027001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-27001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
 
 <h2>Leia mais</h2>
-<p>Para aprofundar norma, custo, ataque hacker e manutenção do SGSI depois do certificado:</p>
+<p>Para aprofundar cada parte do caminho até o certificado:</p>
 <ul>
-<li><a href="/iso-27001/">ISO 27001: o que é, requisitos e como certificar</a></li>
-<li><a href="/requisitos-da-iso-27001/">Requisitos da ISO 27001: as cláusulas 4 a 10 explicadas</a></li>
-<li><a href="/iso-27001-e-o-escopo-do-sistema-de-gestao-da-seguranca-da-informacao/">Como definir o escopo do SGSI</a></li>
-<li><a href="/como-implementar-a-iso-27001/">Como implementar a ISO 27001: o passo a passo</a></li>
-<li><a href="/auditoria-iso-27001/">Auditoria ISO 27001: o que o auditor pede</a></li>
-<li><a href="/sgsi/">SGSI: o que é o Sistema de Gestão da Segurança da Informação</a></li>
-<li><a href="/certificacao-iso-27001-qual-e-a-infraestrutura-necessaria/">Que infraestrutura a ISO 27001 exige de verdade</a></li>
-<li><a href="/empresas-que-precisam-da-iso-27001/">Quais empresas precisam da ISO 27001</a></li>
-<li><a href="/iso-27001-o-que-fazer-para-manter-o-sistema-de-gestao/">Como manter o SGSI depois da certificação</a></li>
-<li><a href="/iso-27701-2025-o-que-muda-independencia-da-iso-27001/">ISO 27701:2025: a norma de privacidade ficou independente da 27001</a></li>
-<li><a href="/consultoria-iso-27001/">Consultoria ISO 27001: como funciona</a></li>
-<li><a href="/ransomware-e-iso-27001/">ISO 27001 e ataques hackers</a></li>
+<li>Para entender a norma: <a href="/iso-27001/">ISO 27001: o que é, requisitos e como certificar</a> e <a href="/sgsi/">o que é o SGSI</a>.</li>
+<li>Para executar o projeto: <a href="/como-implementar-a-iso-27001/">como implementar a ISO 27001 passo a passo</a> e <a href="/certificacao-iso-27001-qual-e-a-infraestrutura-necessaria/">que infraestrutura a ISO 27001 exige de verdade</a>.</li>
+<li>Para se preparar para o auditor: <a href="/auditoria-iso-27001/">o que o auditor pede na auditoria ISO 27001</a>.</li>
+<li>Para saber se a exigência se aplica a você: <a href="/empresas-que-precisam-da-iso-27001/">quais empresas precisam da ISO 27001</a>.</li>
+<li>Para o tema que mais preocupa a diretoria: <a href="/ransomware-e-iso-27001/">como a ISO 27001 ajuda contra ataques hackers e ransomware</a>.</li>
 </ul>
