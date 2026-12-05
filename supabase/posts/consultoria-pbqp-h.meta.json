@@ -1,25 +1,43 @@
 {
-  "title": "Consultoria PBQP-H: o que faz, o que fica com a construtora e como escolher",
-  "seo_title": "Consultoria PBQP-H: o que faz e diferença do OAC",
-  "seo_description": "Consultoria PBQP-H explicada: entregáveis SiAC, PQO, obra, auditoria interna e por que não emite certificado. Como escolher e separar proposta do OAC.",
-  "tldr": "Consultoria PBQP-H ajuda a construtora a implantar o SiAC (PQO, serviços controlados, fornecedores, indicadores, auditoria interna) e a chegar preparada ao OAC. Ela não emite certificado: quem registra no portal do programa é o organismo certificador, em contrato apartado. Obra amostrável no dia da auditoria é obrigatória. Na escolha, evite quem consulta e certifica a mesma empresa, exija SiAC 2021 no escopo e proposta com duas linhas (consultoria + OAC).",
-  "faq": [
-    {
-      "pergunta": "Consultoria PBQP-H emite certificado?",
-      "resposta": "<p>Não. O certificado PBQP-H é emitido e registrado no SiAC por um <strong>OAC</strong> (organismo de avaliação da conformidade) após auditoria de certificação. A consultoria prepara gestão e obra; o OAC audita com independência.</p>"
-    },
-    {
-      "pergunta": "Qual a diferença entre consultoria PBQP-H e OAC?",
-      "resposta": "<p>A consultoria implanta e acompanha o SiAC na construtora. O OAC realiza a auditoria de certificação (e manutenções no ciclo de 3 anos) e registra o certificado se houver conformidade. São contratos e orçamentos separados.</p>"
-    },
-    {
-      "pergunta": "Consultoria PBQP-H ajuda na certificação?",
-      "resposta": "<p>Sim: diagnóstico, PQO, evidência em canteiro, auditoria interna assistida e preparação para entrevista com o OAC. Passo a passo: <a href=\"/como-conseguiur-a-certificacao-do-pbqp-h/\">como conseguir a certificação PBQP-H</a>.</p>"
-    },
-    {
-      "pergunta": "Preciso de obra em andamento para certificar?",
-      "resposta": "<p>Sim. O OAC precisa amostrar serviços controlados em execução e executados, com registros. Detalhe: <a href=\"/pbqp-h/#requisitos-preparacao\">pré-requisitos PBQP-H</a>.</p>"
-    }
-  ],
-  "tags": ["PBQP-H", "Construção Civil", "SiAC", "Consultoria"]
+ "title": "Consultoria PBQP-H: o que faz, o que fica com a construtora e como escolher",
+ "tldr": "Consultoria PBQP-H ajuda a construtora a implantar o SiAC (PQO, serviços controlados, fornecedores, indicadores, auditoria interna) e a chegar preparada ao OAC. Ela não emite certificado: quem registra no portal do programa é o organismo certificador, em contrato apartado. Obra amostrável no dia da auditoria é obrigatória. Na escolha, evite quem consulta e certifica a mesma empresa, exija SiAC 2021 no escopo e proposta com duas linhas (consultoria + OAC).",
+ "seo_title": "Consultoria PBQP-H: o que faz e diferença do OAC",
+ "seo_description": "Consultoria PBQP-H explicada: entregáveis SiAC, PQO, obra, auditoria interna e por que não emite certificado. Como escolher e separar proposta do OAC.",
+ "faq": [
+  {
+   "pergunta": "Consultoria PBQP-H emite certificado?",
+   "resposta": "<p>Não. O certificado PBQP-H é emitido e registrado no SiAC por um <strong>OAC</strong> (organismo de avaliação da conformidade) após auditoria de certificação. A consultoria prepara gestão e obra; o OAC audita com independência.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre consultoria PBQP-H e OAC?",
+   "resposta": "<p>A consultoria implanta e acompanha o SiAC na construtora. O OAC realiza a auditoria de certificação (e manutenções no ciclo de 3 anos) e registra o certificado se houver conformidade. São contratos e orçamentos separados.</p>"
+  },
+  {
+   "pergunta": "Consultoria PBQP-H ajuda na certificação?",
+   "resposta": "<p>Sim: diagnóstico, PQO, evidência em canteiro, auditoria interna assistida e preparação para entrevista com o OAC. Passo a passo: <a href=\"/como-conseguiur-a-certificacao-do-pbqp-h/\">como conseguir a certificação PBQP-H</a>.</p>"
+  },
+  {
+   "pergunta": "Preciso de obra em andamento para certificar?",
+   "resposta": "<p>Sim. O OAC precisa amostrar serviços controlados em execução e executados, com registros. Detalhe: <a href=\"/pbqp-h/#requisitos-preparacao\">pré-requisitos PBQP-H</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são as etapas de uma consultoria PBQP-H?",
+   "resposta": "<p>Em geral: diagnóstico frente ao SiAC, documentos, PQO, serviços e materiais controlados, auditoria interna e preparação para a auditoria do OAC. Cada etapa depende da anterior, e o prazo varia com porte, número de obras e nível alvo. <a href=\"/consultoria-pbqp-h/#etapas\">Etapas da consultoria</a>.</p>"
+  },
+  {
+   "pergunta": "Quem contrata e paga o OAC no PBQP-H?",
+   "resposta": "<p>A própria construtora, em contrato separado do da consultoria. A consultoria pode orientar o orçamento e preparar a equipe, mas a auditoria e a decisão de certificação são do OAC. <a href=\"/certificadoras-pbqp-h/\">Certificadoras PBQP-H</a>.</p>"
+  },
+  {
+   "pergunta": "A consultoria PBQP-H decide se a construtora vai para o Nível A ou B?",
+   "resposta": "<p>Não. A consultoria mostra o gap e o esforço de cada nível no diagnóstico, e a diretoria decide conforme o objetivo, como crédito na Caixa ou exigência de edital. Nível A exige 100% dos serviços e materiais controlados; Nível B, no mínimo 40% e 50%. <a href=\"/pbqp-h-nivel-a/\">PBQP-H Nível A</a>.</p>"
+  }
+ ],
+ "published_at": "2026-10-19T22:41:49.303+00:00",
+ "tags": [
+  "PBQP-H",
+  "Construção Civil",
+  "SiAC",
+  "Consultoria"
+ ]
 }

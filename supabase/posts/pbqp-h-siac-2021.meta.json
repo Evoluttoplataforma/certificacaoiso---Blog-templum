@@ -1,8 +1,8 @@
 {
  "title": "PBQP-H e SiAC 2021: como os dois se relacionam",
+ "tldr": "O SiAC 2021 é o regimento do PBQP-H que certifica construtoras nos níveis A e B, aprovado pela Portaria 75/2021 e alterado pela Portaria 577/2021. Vale para todas as auditorias desde 15/01/2022 e continua em vigor em 2026; a ISO 9001:2026 não mudou o SiAC até agora. Guia geral do programa: /pbqp-h/.",
  "seo_title": "SiAC 2021 e PBQP-H: requisitos, níveis e certificação",
- "seo_description": "PBQP-H e SiAC 2021: o que é o SiAC, requisitos de qualidade, níveis A e B, OAC e como verificar certificação no portal oficial.",
- "tldr": "O SiAC 2021 é o regimento que certifica construtoras no PBQP-H (níveis B e A). Vale desde a transição concluída em 2022. Inclui exigências de obra (como PQO) além da base ISO 9001. Hub geral: /pbqp-h/.",
+ "seo_description": "SiAC 2021 do PBQP-H: Portarias 75 e 577/2021, o que mudou desde 2018, níveis A e B, transição até 2022 e se o regimento continua valendo em 2026.",
  "faq": [
   {
    "pergunta": "O que é o SiAC no PBQP-H?",
@@ -10,7 +10,7 @@
   },
   {
    "pergunta": "Qual versão do SiAC vale hoje?",
-   "resposta": "<p>A de 2021. Desde 2022 os certificados novos seguem essa versão. Detalhes neste artigo e no <a href=\"/pbqp-h/\">hub PBQP-H</a>.</p>"
+   "resposta": "<p>A de 2021. Desde 15 de janeiro de 2022 todas as auditorias seguem essa versão. Detalhes neste artigo e no <a href=\"/pbqp-h/\">guia PBQP-H</a>.</p>"
   },
   {
    "pergunta": "SiAC e ISO 9001 são a mesma coisa?",
@@ -22,11 +22,37 @@
   },
   {
    "pergunta": "Quais são os requisitos de qualidade exigidos pelo PBQP-H?",
-   "resposta": "<p>Estão no <strong>regimento SiAC</strong>: requisitos de SGQ (base ISO 9001) mais exigências de construção (PQO, serviços e materiais controlados, fornecedores, indicadores). Nível B e A diferem na cobertura. <a href=\"/pbqp-h/#requisitos-preparacao\">Preparação no hub</a>.</p>"
+   "resposta": "<p>Estão no <strong>regimento SiAC</strong>: requisitos de SGQ (base ISO 9001) mais exigências de construção (PQO, serviços e materiais controlados, fornecedores, indicadores). Nível B e A diferem na cobertura. <a href=\"/pbqp-h/#requisitos-preparacao\">Preparação no guia PBQP-H</a>.</p>"
   },
   {
    "pergunta": "Como verificar se a certificação PBQP-H está atualizada?",
-   "resposta": "<p>Pela consulta pública do SiAC no <a href=\"https://www.gov.br/cidades/pt-br/assuntos/construcao-civil/programa-brasileiro-da-qualidade-e-produtividade-do-habitat-pbqp-h/sistema-de-avaliacao-da-conformidade-siac\" rel=\"nofollow\">gov.br</a>. <a href=\"/como-verificar-certificacao-pbqp-h/\">Passo a passo de verificação</a>.</p>"
+   "resposta": "<p>Pela consulta pública do SiAC na <a href=\"https://pbqp-h.cidades.gov.br/sistemas/siac/empresas-certificadas/\" rel=\"nofollow\">lista oficial de empresas certificadas (gov.br)</a>. <a href=\"/como-verificar-certificacao-pbqp-h/\">Passo a passo de verificação</a>.</p>"
+  },
+  {
+   "pergunta": "O que a Portaria 577/2021 alterou no SiAC?",
+   "resposta": "<p>A Portaria nº 577, de 30 de março de 2021, aprovou correções de redação nos anexos da Portaria nº 75/2021 e criou um novo regime de transição no art. 33 do Regimento Geral do SiAC. O texto em vigor é o regimento atualizado por ela, disponível no <a href=\"https://www.gov.br/cidades/pt-br/assuntos/habitacao/pbqp-h/arquivos/RegimentoGeraldoSIACAtualizadoPortaria577demarode2021CapaOK.pdf\">PDF oficial</a>.</p>"
+  },
+  {
+   "pergunta": "Até quando foi a transição do SiAC 2018 para o SiAC 2021?",
+   "resposta": "<p>Até 14 de janeiro de 2022, pelo art. 33 do Regimento Geral. A partir de 15 de janeiro de 2022, toda certificação inicial, supervisão e recertificação passou a seguir só a Portaria nº 75/2021.</p>"
+  },
+  {
+   "pergunta": "O SiAC 2021 continua valendo em 2026?",
+   "resposta": "<p>Sim. A página oficial do SiAC, atualizada em 26/05/2026, continua citando só o regimento aprovado pela Portaria 75/2021 e alterado pela 577/2021. O setor discute uma atualização do programa, mas nenhuma nova portaria foi publicada.</p>"
+  },
+  {
+   "pergunta": "A ISO 9001:2026 mudou o SiAC do PBQP-H?",
+   "resposta": "<p>Até agora, não. A ISO 9001:2026 foi publicada em 16/09/2026, mas o SiAC só muda por portaria do Ministério das Cidades, e nenhuma foi publicada desde 2021. As auditorias do PBQP-H seguem o regimento de 2021.</p>"
+  },
+  {
+   "pergunta": "O que é a certificação SiAC?",
+   "resposta": "<p>É a certificação do sistema de gestão da qualidade da construtora dentro do PBQP-H, feita pelo SiAC (Sistema de Avaliação da Conformidade de Empresas de Serviços e Obras). O certificado é emitido por um OAC, nos níveis A ou B, e segue um ciclo de 36 meses com supervisões anuais, conforme o regimento aprovado pela Portaria nº 75/2021 e alterado pela Portaria nº 577/2021. <a href=\"/pbqp-h/\">O que é PBQP-H</a>.</p>"
+  },
+  {
+   "pergunta": "Onde baixar o regimento do SiAC 2021 em PDF?",
+   "resposta": "<p>O regimento geral do SiAC, com os anexos atualizados pela Portaria nº 577/2021, está em PDF gratuito no portal do Ministério das Cidades: <a href=\"https://www.gov.br/cidades/pt-br/assuntos/habitacao/pbqp-h/arquivos/RegimentoGeraldoSIACAtualizadoPortaria577demarode2021CapaOK.pdf\" target=\"_blank\" rel=\"noopener\">Regimento Geral do SiAC (PDF)</a>. A <a href=\"https://www.gov.br/cidades/pt-br/assuntos/habitacao/pbqp-h/siac-sistema-de-avaliacao-da-conformidade-de-servicos-e-obras\" target=\"_blank\" rel=\"noopener\">página oficial do SiAC</a> reúne o regimento e as informações do sistema.</p>"
   }
- ]
+ ],
+ "published_at": "2021-02-05T16:52:08+00:00",
+ "tags": []
 }

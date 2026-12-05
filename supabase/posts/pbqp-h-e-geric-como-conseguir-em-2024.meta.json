@@ -1,8 +1,8 @@
 {
   "title": "PBQP-H e GERIC: como conseguir (Caixa e crédito à produção)",
+  "tldr": "PBQP-H (SiAC, certificado por OAC) comprova qualidade na construtora; GERIC é análise de crédito da Caixa que define capacidade de contratação. Para financiamento à produção, costuma exigir Nível A vigente e GERIC aprovado. Implante SiAC e organize contabilidade em paralelo.",
   "seo_title": "PBQP-H e GERIC: ordem, Nível A e passos na Caixa",
   "seo_description": "PBQP-H Nível A e GERIC Caixa: diferença, ordem prática, prazos, consultoria x OAC e passos para crédito à produção na construção civil.",
-  "tldr": "PBQP-H (SiAC, certificado por OAC) comprova qualidade na construtora; GERIC é análise de crédito da Caixa que define capacidade de contratação. Para financiamento à produção, costuma exigir Nível A vigente e GERIC aprovado. Implante SiAC e organize contabilidade em paralelo.",
   "faq": [
     {
       "pergunta": "Preciso de PBQP-H para conseguir o GERIC?",
@@ -19,6 +19,20 @@
     {
       "pergunta": "Consultoria PBQP-H garante aprovação no GERIC?",
       "resposta": "<p>Não. Consultoria prepara SiAC; OAC certifica PBQP-H; Caixa decide GERIC com critérios próprios. <a href=\"/consultoria-pbqp-h/\">Consultoria PBQP-H</a>.</p>"
+    },
+    {
+      "pergunta": "O que a Caixa analisa no GERIC de uma construtora com PBQP-H?",
+      "resposta": "<p>No GERIC, a Caixa Econômica Federal analisa o risco de crédito da construtora antes de financiar a produção: situação cadastral, saúde econômico-financeira e capacidade técnica e de gestão. O resultado define a capacidade de contratação do CNPJ e não é certificado público, ao contrário do PBQP-H. <a href=\"/principais-duvidas-sobre-o-geric/\">GERIC da Caixa: principais dúvidas</a>.</p>"
+    },
+    {
+      "pergunta": "Quais documentos a construtora reúne para o GERIC?",
+      "resposta": "<p>Costumam ser pedidos documentos cadastrais (contrato social, CNPJ, sócios), contábeis e fiscais (balanços, faturamento, certidões), técnicos (acervo, ARTs, equipe) e o certificado PBQP-H vigente. A lista exata varia por agência e operação, então confirme com o gerente. <a href=\"/pbqp-h-e-geric-como-conseguir-em-2024/#checklist-documentos\">Checklist de documentos</a>.</p>"
+    },
+    {
+      "pergunta": "O que fazer se o GERIC for negado?",
+      "resposta": "<p>Peça à agência os pontos que pesaram na análise, corrija a base (balanços, regularidade fiscal, CNAE, certificado PBQP-H) e reapresente quando os números sustentarem a operação. Ajustar o tamanho do empreendimento ao limite aprovado também ajuda. <a href=\"/pbqp-h-e-geric-como-conseguir-em-2024/#geric-negado\">GERIC negado</a>.</p>"
     }
-  ]
+  ],
+  "published_at": "2024-06-20T13:37:50+00:00",
+  "tags": []
 }
