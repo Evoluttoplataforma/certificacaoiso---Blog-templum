@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 /**
- * ISO 27001 (07/12/2026): encurta a seção de certificação da /iso-27001/ para o guia
- * /certificacao-iso-27001-etapas-prazo-custo/ ser a página de "certificação iso 27001". Aprovado pela Raquel.
- * Uso: node _publish-27001-certificacao-2026-12-07.mjs <pasta-da-foto> [--publicar]
+ * ISO 45001 leva 1 (07/12/2026): pilar /iso-45001/ reescrito e revisão 2027 em 5 páginas do cluster. Aprovado pela Raquel.
+ * Uso: node _publish-45001-leva1-2026-12-07.mjs <pasta-da-foto> [--publicar]
  */
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
