@@ -1,14 +1,8 @@
 {
   "title": "Passo a passo da certificação ISO 45001: 7 etapas até o certificado",
+  "tldr": "Certificar na ISO 45001 exige comprometimento, escopo, perigos e riscos, legal e controles, competência, auditoria interna e auditoria de certificação. Prazo médio 10 a 14 meses. Maiores desafios: cultura, PGR real e riscos psicossociais integrados.",
   "seo_title": "Certificação ISO 45001: passo a passo e consultoria",
   "seo_description": "Certificação ISO 45001 no Brasil: passo a passo em 7 etapas, organismo acreditado, consultoria, PGR, prazo e custo do SGSSO.",
-  "tldr": "Certificar na ISO 45001 exige comprometimento, escopo, perigos e riscos, legal e controles, competência, auditoria interna e auditoria de certificação. Prazo médio 10 a 14 meses. Maiores desafios: cultura, PGR real e riscos psicossociais integrados.",
-  "tags": [
-    "ISO 45001",
-    "certificação",
-    "passo a passo",
-    "SGSSO"
-  ],
   "faq": [
     {
       "pergunta": "Como implantar a ISO 45001 passo a passo?",
@@ -29,6 +23,17 @@
     {
       "pergunta": "Quanto custa certificar na ISO 45001?",
       "resposta": "<p>Depende de porte, risco, PGR e organismo. Implantação e auditoria são contas separadas. <a href=\"/quanto-custa-iso-45001/\">Quanto custa a ISO 45001</a>.</p>"
+    },
+    {
+      "pergunta": "Vale esperar a ISO 45001:2027 para certificar?",
+      "resposta": "<p>Não para quem precisa do certificado. A certificação segue na edição de 2018 até a nova sair, e haverá prazo de transição. Um sistema bem feito migra com poucos ajustes. <a href=\"/passo-a-passo-certificacao-iso-45001/#certificar-agora-ou-esperar\">Certificar agora ou esperar</a>.</p>"
     }
+  ],
+  "published_at": "2026-10-06T19:22:57.905+00:00",
+  "tags": [
+    "ISO 45001",
+    "certificação",
+    "passo a passo",
+    "SGSSO"
   ]
 }

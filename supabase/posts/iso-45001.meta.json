@@ -1,20 +1,32 @@
 {
   "title": "ISO 45001 e a Segurança do Trabalho",
-  "seo_title": "ISO 45001: o que é, requisitos e NBR 2024 (SGSSO)",
-  "seo_description": "ISO 45001 explicada: SGSSO, requisitos 4 a 10, NR-1 e PGR, ISO 45003 e NBR 2024. Para certificar: passo a passo e quanto custa (links no artigo).",
-  "tldr": "ISO 45001:2018 define requisitos do SGSSO: perigos, riscos, legal, controles e melhoria. Este hub foca o que é a norma e encaixe com PGR/NR-1. Certificação é etapa aparte (organismo acreditado). ISO 45003 orienta psicossocial, sem certificado. ABNT NBR ISO 45001:2024 republica a norma com Emenda 1 (clima).",
+  "tldr": "ISO 45001:2018 (com a Emenda 1:2024) define os requisitos do sistema de gestão de saúde e segurança do trabalho: perigos, riscos, legislação, controles e melhoria. Não é obrigatória por lei e não substitui a NR-1 e o PGR. A revisão está em rascunho e deve sair em 2027. O certificado é emitido por organismo acreditado.",
+  "seo_title": "ISO 45001: o que é, requisitos e o que muda em 2027",
+  "seo_description": "ISO 45001 (SGSSO): requisitos 4 a 10, relação com NR-1 e PGR, revisão prevista para 2027 e como funciona a certificação, com prazo e custo típicos.",
   "faq": [
     {
       "pergunta": "O que é a ISO 45001?",
-      "resposta": "<p>Norma internacional de <strong>Sistema de Gestão de Saúde e Segurança Ocupacional (SGSSO)</strong>. Define requisitos para prevenir lesões e doenças do trabalho. Hub: <a href=\"/iso-45001/#o-que-e-iso-45001\">o que é ISO 45001</a>.</p>"
+      "resposta": "<p>Norma internacional de <strong>Sistema de Gestão de Saúde e Segurança Ocupacional (SGSSO)</strong>. Define requisitos para prevenir lesões e doenças do trabalho. Guia: <a href=\"/iso-45001/#o-que-e-iso-45001\">o que é ISO 45001</a>.</p>"
     },
     {
       "pergunta": "Quais são os requisitos principais da ISO 45001?",
       "resposta": "<p>Cláusulas 4 a 10 (Anexo SL): contexto, liderança, planejamento com perigos/riscos, apoio, operação, avaliação e melhoria. <a href=\"/iso-45001-requisitos-tudo-que-voce-precisa-saber/\">Requisitos ISO 45001 (4 a 10)</a> · <a href=\"/iso-45001-perigos/\">perigos e riscos</a>.</p>"
     },
     {
-      "pergunta": "Qual é a versão atual da ISO 45001 e a NBR 2024?",
-      "resposta": "<p>A referência internacional certificável é <strong>ISO 45001:2018</strong>, com <strong>Emenda 1:2024</strong> (clima no contexto). A ABNT publicou <strong>NBR ISO 45001:2024</strong> alinhada a essa edição. Não é uma revisão 2024 de requisitos novos além da emenda.</p>"
+      "pergunta": "Qual é a versão atual da ISO 45001?",
+      "resposta": "<p>A versão certificável é a <strong>ISO 45001:2018</strong>, com a <strong>Emenda 1:2024</strong>, que incluiu mudanças climáticas na análise de contexto. No Brasil ela é publicada pela ABNT como ABNT NBR ISO 45001. A próxima edição está prevista para 2027. <a href=\"/iso-45001/#versao\">Versão vigente</a>.</p>"
+    },
+    {
+      "pergunta": "O que muda na ISO 45001:2027?",
+      "resposta": "<p>O rascunho propõe mais peso para bem-estar, diversidade da força de trabalho, perigos de novas formas de trabalho, saúde ocupacional, retorno ao trabalho e controle de terceiros. A publicação está prevista para 2027 e a regra de transição ainda não foi definida. <a href=\"/iso-45001/#revisao-2027\">Revisão 2027</a>.</p>"
+    },
+    {
+      "pergunta": "A ISO 45001 é obrigatória?",
+      "resposta": "<p>Não por lei. A empresa certifica por decisão própria ou porque clientes, contratos e editais exigem. As NRs e o PGR, esses sim, são obrigatórios. <a href=\"/iso-45001-cliente-edital-exige-certificado/\">Quando o cliente ou o edital exige</a>.</p>"
+    },
+    {
+      "pergunta": "Vale certificar agora ou esperar a ISO 45001:2027?",
+      "resposta": "<p>Quem precisa do certificado não ganha nada esperando. A certificação segue na edição de 2018 até a nova sair, e depois haverá prazo para migrar. Nas revisões da ISO 9001 e da ISO 14001 esse prazo foi de 3 anos. <a href=\"/iso-45001/#certificar-agora-ou-esperar\">Certificar agora ou esperar</a>.</p>"
     },
     {
       "pergunta": "Como implantar a ISO 45001 passo a passo?",
@@ -40,5 +52,14 @@
       "pergunta": "Quanto custa a ISO 45001?",
       "resposta": "<p>Soma implantação do SGSSO, auditoria do organismo e manutenção em 3 anos. Consultoria e certificadora são contratos separados. <a href=\"/quanto-custa-iso-45001/\">Quanto custa a ISO 45001</a>.</p>"
     }
+  ],
+  "published_at": "2019-01-02T13:07:33+00:00",
+  "tags": [
+    "ISO 45001",
+    "saúde e segurança do trabalho",
+    "SST",
+    "NR-1",
+    "PGR",
+    "certificação"
   ]
 }

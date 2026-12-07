@@ -1,15 +1,8 @@
 {
   "title": "Consultoria ISO 45001: PGR, SST e como escolher no Brasil",
+  "tldr": "Consultoria ISO 45001 implanta SGSSO: perigos, riscos, legal, controles, participação dos trabalhadores e evidências. Vale para PGR, certificação voluntária, integração com NR-1 e SGI. Certificado só organismo acreditado emite.",
   "seo_title": "Consultoria ISO 45001: certificação, custo e como escolher",
   "seo_description": "Consultoria ISO 45001 para certificação: PGR, NR-1, diagnóstico, custos típicos, prazos e preparação para o organismo. Não emite certificado.",
-  "tldr": "Consultoria ISO 45001 implanta SGSSO: perigos, riscos, legal, controles, participação dos trabalhadores e evidências. Vale para PGR, certificação voluntária, integração com NR-1 e SGI. Certificado só organismo acreditado emite.",
-  "tags": [
-    "ISO 45001",
-    "consultoria",
-    "SST",
-    "PGR",
-    "NR-1"
-  ],
   "faq": [
     {
       "pergunta": "Consultoria ISO 45001 ajuda na certificação?",
@@ -42,6 +35,18 @@
     {
       "pergunta": "Posso integrar ISO 45001 com ISO 9001 e 14001?",
       "resposta": "<p>Sim, pelo Anexo SL. Veja <a href=\"/consultoria-iso-sistema-integrado-9001-14001-45001/\">consultoria SGI 9001 + 14001 + 45001</a>.</p>"
+    },
+    {
+      "pergunta": "A consultoria já prepara para a ISO 45001:2027?",
+      "resposta": "<p>A implantação é feita na edição de 2018, que é a certificável hoje, e pode já tratar os temas que o rascunho de 2027 reforça, como terceiros e retorno ao trabalho. A migração fica mais simples. <a href=\"/consultoria-iso-45001/#revisao-2027\">Revisão 2027</a>.</p>"
     }
+  ],
+  "published_at": "2026-10-06T19:22:57.765+00:00",
+  "tags": [
+    "ISO 45001",
+    "consultoria",
+    "SST",
+    "PGR",
+    "NR-1"
   ]
 }

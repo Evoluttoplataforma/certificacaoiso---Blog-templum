@@ -1,8 +1,8 @@
 {
   "title": "OHSAS 18001 acabou: o que mudou para a ISO 45001",
+  "tldr": "A OHSAS 18001 foi cancelada em março de 2021. Não há mais certificação válida nela. O sucessor é a ISO 45001:2018 (Anexo SL, liderança, participação dos trabalhadores, riscos e oportunidades). Quem busca ISO 18001 em geral queria a OHSAS. Migração: gap analysis, ajuste do sistema e auditoria na ISO 45001.",
   "seo_title": "OHSAS 18001 acabou: o que mudou para a ISO 45001",
   "seo_description": "OHSAS 18001 cancelada em 2021. Diferenças para ISO 45001, mito da ISO 18001, migração, passo a passo, custo e NR-1/PGR.",
-  "tldr": "A OHSAS 18001 foi cancelada em março de 2021. Não há mais certificação válida nela. O sucessor é a ISO 45001:2018 (Anexo SL, liderança, participação dos trabalhadores, riscos e oportunidades). Quem busca ISO 18001 em geral queria a OHSAS. Migração: gap analysis, ajuste do sistema e auditoria na ISO 45001.",
   "faq": [
     {
       "pergunta": "A OHSAS 18001 ainda é válida?",
@@ -35,6 +35,18 @@
     {
       "pergunta": "Quanto custa migrar de OHSAS para ISO 45001?",
       "resposta": "<p>Depende do que já existe do sistema antigo. Contas: consultoria + organismo. <a href=\"/quanto-custa-iso-45001/\">Quanto custa a ISO 45001</a>.</p>"
+    },
+    {
+      "pergunta": "A ISO 45001 também vai mudar?",
+      "resposta": "<p>Sim. A revisão está em rascunho e a nova edição deve sair em 2027, com mais peso para bem-estar, saúde ocupacional e terceiros. A certificação continua na edição de 2018 até lá. <a href=\"/iso-45001/#revisao-2027\">Revisão 2027</a>.</p>"
     }
+  ],
+  "published_at": "2021-10-20T18:03:24+00:00",
+  "tags": [
+    "ISO 45001",
+    "OHSAS 18001",
+    "SST",
+    "segurança do trabalho",
+    "migração"
   ]
 }

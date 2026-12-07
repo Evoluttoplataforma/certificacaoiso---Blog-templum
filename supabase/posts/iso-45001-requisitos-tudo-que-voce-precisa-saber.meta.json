@@ -1,10 +1,8 @@
 {
   "title": "Requisitos da ISO 45001: cláusulas 4 a 10 explicadas",
+  "tldr": "Requisitos certificáveis da ISO 45001:2018 estão nas cláusulas 4 a 10 (Anexo SL). Destaque para 6.1 perigos/riscos e legal, 5.4 participação, 8.1 controles e 9.2 auditoria interna. NBR ISO 45001:2024 alinha à edição 2018 + Emenda 1. Não confundir com ISO 45003 (diretriz psicossocial).",
   "seo_title": "Requisitos da ISO 45001: cláusulas 4 a 10 e o que auditar",
   "seo_description": "Requisitos ISO 45001 (cláusulas 4 a 10): perigos e riscos, legal, controles, participação dos trabalhadores, auditoria interna. NBR 2024, PGR e diferença da ISO 45003.",
-  "tldr": "Requisitos certificáveis da ISO 45001:2018 estão nas cláusulas 4 a 10 (Anexo SL). Destaque para 6.1 perigos/riscos e legal, 5.4 participação, 8.1 controles e 9.2 auditoria interna. NBR ISO 45001:2024 alinha à edição 2018 + Emenda 1. Não confundir com ISO 45003 (diretriz psicossocial).",
-  "tags": ["ISO 45001", "requisitos", "SGSSO", "cláusulas", "certificação"],
-  "published_at": "2026-10-06T21:30:00.000Z",
   "faq": [
     {
       "pergunta": "Quais são os requisitos da ISO 45001?",
@@ -29,6 +27,18 @@
     {
       "pergunta": "Preciso implementar na ordem 4, 5, 6…?",
       "resposta": "<p>A numeração organiza a norma, não o cronograma. Na prática: contexto e liderança, depois 6.1 e legal, operação 8, então 9 e 10 rodando. <a href=\"/passo-a-passo-certificacao-iso-45001/\">Passo a passo</a>.</p>"
+    },
+    {
+      "pergunta": "Os requisitos da ISO 45001 vão mudar em 2027?",
+      "resposta": "<p>A estrutura de cláusulas 4 a 10 continua. O rascunho acrescenta temas como bem-estar, retorno ao trabalho, novas formas de trabalho e controle de terceiros. Até a publicação, vale a edição de 2018. <a href=\"/iso-45001-requisitos-tudo-que-voce-precisa-saber/#requisitos-2027\">O que muda</a>.</p>"
     }
+  ],
+  "published_at": "2026-10-06T21:30:00+00:00",
+  "tags": [
+    "ISO 45001",
+    "requisitos",
+    "SGSSO",
+    "cláusulas",
+    "certificação"
   ]
 }
