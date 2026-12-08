@@ -1,0 +1,45 @@
+{
+  "title": "Ataque hacker à LG Energy Solution: o que aconteceu e o que a ISO 27001 ensina",
+  "seo_title": "Ataque hacker à LG: ransomware, o que fazer e a ISO 27001",
+  "seo_description": "Ataque hacker à LG parou 15 fábricas de baterias em 6/12/2026. Veja o que se sabe, se foi ransomware, o que fazer num ataque e o que pede a ISO 27001.",
+  "tldr": "Em 6 de dezembro de 2026, a LG Energy Solution detectou um ataque cibernético externo e suspendeu, por precaução, a produção nas suas 15 fábricas no mundo. Na segunda-feira (7), parte das unidades voltou a operar depois de inspeções. A empresa não confirmou se foi ransomware, e a polícia sul-coreana investiga. A LG tem ISO 27001 nas unidades coreanas e ISO 22301 de continuidade, o que ajuda a explicar a reação rápida. A ISO 27001 pede resposta a incidentes planejada, backup testado, controle de fornecedores e TI preparada para a continuidade.",
+  "faq": [
+    {
+      "pergunta": "O que aconteceu com a LG neste fim de semana?",
+      "resposta": "<p>A LG Energy Solution, fabricante de baterias do grupo LG, detectou um ataque cibernético externo na madrugada de domingo, 6 de dezembro de 2026, e suspendeu por precaução a produção nas suas 15 fábricas, na Coreia do Sul, nos Estados Unidos, na China, na Polônia, no Canadá e na Indonésia. Na segunda-feira (7), parte das unidades voltou a operar depois da inspeção dos sistemas. <a href=\"#o-que-aconteceu\">Veja a linha do tempo</a>.</p>"
+    },
+    {
+      "pergunta": "O ataque hacker à LG foi ransomware?",
+      "resposta": "<p>Ainda não há confirmação. Fontes do setor ouvidas pela imprensa suspeitam de ransomware, mas a empresa não confirmou o tipo de ataque, quem está por trás nem por onde os invasores entraram. A polícia e o Ministério da Ciência e TIC da Coreia do Sul investigam. <a href=\"#foi-ransomware\">Veja o que se sabe</a>.</p>"
+    },
+    {
+      "pergunta": "A LG Energy Solution tem certificação ISO 27001?",
+      "resposta": "<p>Sim. Segundo a empresa, a gestão de segurança da informação segue a ISO/IEC 27001, com certificação nas unidades da Coreia do Sul, e ela também tem a ISO 22301, de continuidade de negócios, desde dezembro de 2021. As normas não impediram o ataque, mas a empresa conseguiu parar as fábricas de forma controlada e começar a religá-las no dia seguinte. <a href=\"#lg-iso-27001\">Veja o que a preparação mudou</a>.</p>"
+    },
+    {
+      "pergunta": "Quantas fábricas da LG pararam por causa do ataque?",
+      "resposta": "<p>As 15 fábricas da LG Energy Solution no mundo suspenderam a produção de forma preventiva. A retomada foi gradual, fábrica por fábrica, depois da inspeção dos sistemas. As primeiras a voltar ficavam nos Estados Unidos.</p>"
+    },
+    {
+      "pergunta": "O que fazer em caso de ataque hacker na empresa?",
+      "resposta": "<p>Isole os sistemas atingidos, acione o responsável pelo incidente, preserve as evidências, avalie o impacto, comunique quem precisa saber (incluindo a ANPD se houver risco a dados pessoais), recupere a partir de um backup testado e registre o que aprender com o caso. <a href=\"#o-que-fazer\">Veja o roteiro das primeiras horas</a>.</p>"
+    },
+    {
+      "pergunta": "A ISO 27001 evita ataque hacker?",
+      "resposta": "<p>Nenhuma norma deixa a empresa imune. A ISO 27001 reduz a chance de o ataque dar certo e o tamanho do estrago, porque exige resposta a incidentes planejada, backup testado, controle de fornecedores, monitoramento e TI preparada para a continuidade. Um organismo certificador acreditado confere esses controles na auditoria. <a href=\"#iso-27001\">Veja os controles</a>.</p>"
+    },
+    {
+      "pergunta": "Qual a diferença entre plano de resposta a incidentes e plano de continuidade de negócios?",
+      "resposta": "<p>O plano de resposta a incidentes diz o que fazer quando o ataque acontece: quem coordena, como conter e quem comunicar. O plano de continuidade de negócios diz como manter ou retomar as operações mais importantes durante a interrupção e em quanto tempo. <a href=\"#continuidade\">Veja a diferença</a>.</p>"
+    }
+  ],
+  "published_at": null,
+  "tags": [
+    "ataque hacker",
+    "ransomware",
+    "ISO 27001",
+    "segurança da informação",
+    "resposta a incidentes",
+    "continuidade de negócios"
+  ]
+}

@@ -1,0 +1,103 @@
+<style>.banner-sgsi{position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px}.banner-sgsi>div{min-width:0}.banner-sgsi img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none}.banner-sgsi strong{display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px}.banner-sgsi p{font-size:14.5px;color:var(--text-mid);margin:0 0 14px}.banner-sgsi a.btn{text-decoration:none}.banner-sgsi a.btn::after{content:"";position:absolute;inset:0}@media(max-width:560px){.banner-sgsi{flex-direction:column;align-items:flex-start}}</style>
+<p><strong>O ataque hacker à LG Energy Solution foi detectado na madrugada de domingo, 6 de dezembro de 2026, e levou a fabricante de baterias a suspender, por precaução, a produção nas suas 15 fábricas no mundo.</strong> Na segunda-feira (7), parte das unidades já tinha voltado a operar depois de inspeções nos sistemas. A empresa não confirmou se foi ransomware, e as autoridades da Coreia do Sul investigam o caso. Abaixo, a linha do tempo do ataque hacker deste fim de semana, o que fazer se a sua empresa for atacada e o que a ISO 27001 pede para reagir a um caso assim.</p>
+<div class="post-portas">
+  <a href="#respostas-rapidas"><strong>Respostas rápidas</strong><span>O caso em 6 pontos</span></a>
+  <a href="#o-que-fazer"><strong>O que fazer</strong><span>As primeiras horas</span></a>
+  <a href="/ransomware-e-iso-27001/"><strong>Ransomware</strong><span>Controles da ISO 27001</span></a>
+  <a href="/iso-27001/"><strong>ISO 27001</strong><span>O que é e como certificar</span></a>
+</div>
+<h2 id="respostas-rapidas">Respostas rápidas sobre o ataque hacker à LG</h2>
+<ul>
+<li><strong>O que aconteceu?</strong> A LG Energy Solution identificou um ataque cibernético externo no domingo (6) e parou a produção nas 15 fábricas, na Coreia do Sul, nos Estados Unidos, na China, na Polônia, no Canadá e na Indonésia. <a href="#o-que-aconteceu">Veja a linha do tempo</a>.</li>
+<li><strong>Foi ransomware?</strong> Fontes do setor ouvidas pela imprensa suspeitam que sim, mas a empresa não confirmou o tipo de ataque nem quem está por trás. <a href="#foi-ransomware">Entenda o que se sabe</a>.</li>
+<li><strong>Por que parar as fábricas?</strong> Para conter o ataque. Desligar sistemas e isolar redes impede que o problema se espalhe enquanto a equipe verifica o que foi atingido. <a href="#por-que-parou">Veja por quê</a>.</li>
+<li><strong>Houve vazamento de dados?</strong> Segundo a LG CNS, empresa de TI do grupo, até segunda-feira não havia confirmação de vazamento de dados pessoais ou de clientes. <a href="#fornecedor">Veja o papel do fornecedor de TI</a>.</li>
+<li><strong>A LG tem ISO 27001?</strong> Sim, nas unidades da Coreia do Sul, além da ISO 22301 de continuidade. A empresa parou as fábricas de forma controlada e começou a religá-las no dia seguinte. <a href="#lg-iso-27001">Veja o que isso mudou</a>.</li>
+<li><strong>O que a ISO 27001 tem a ver com isso?</strong> A norma exige que a empresa planeje a resposta a incidentes, mantenha backup testado e prepare a TI para continuar operando durante uma interrupção. <a href="#iso-27001">Veja os controles</a>.</li>
+</ul>
+<h2 id="o-que-aconteceu">O que aconteceu no ataque hacker à LG Energy Solution</h2>
+<p>A LG Energy Solution é uma das maiores fabricantes de baterias do mundo e fornece para montadoras de carros elétricos. Pelo que a empresa e a imprensa divulgaram até a tarde de segunda-feira, 7 de dezembro, a sequência foi esta:</p>
+<ul>
+<li><strong>Domingo (6), madrugada:</strong> a empresa detecta um ataque cibernético externo, tira sistemas do ar e suspende a produção nas 15 fábricas como medida preventiva.</li>
+<li><strong>Domingo e segunda-feira:</strong> a LG CNS, que cuida da TI do grupo, aciona a resposta de emergência depois de identificar atividade suspeita em sistemas de desktop virtual (VDI) usados por algumas empresas do grupo.</li>
+<li><strong>Segunda-feira (7):</strong> unidades que concluem a inspeção dos sistemas voltam a produzir. O número divulgado mudou ao longo do dia, e as primeiras a retomar ficavam nos Estados Unidos. As demais seguiam em verificação, sem prazo para a normalização total.</li>
+<li><strong>Investigação:</strong> a unidade de crimes cibernéticos da polícia sul-coreana abriu investigação, e o Ministério da Ciência e TIC da Coreia do Sul anunciou uma apuração no local.</li>
+<li><strong>Mercado:</strong> as ações da empresa caíram cerca de 2,7% no pregão de segunda-feira.</li>
+</ul>
+<p>A empresa ainda não estimou o prejuízo. Com as 15 fábricas paradas no domingo, cada dia sem produção atrasa entregas para as montadoras.</p>
+<h2 id="foi-ransomware">Foi ransomware? O que se sabe até agora</h2>
+<p>Ainda não há confirmação. Fontes do setor ouvidas por agências de notícias e pela imprensa coreana suspeitam de ransomware. Nesse tipo de ataque, os criminosos bloqueiam ou criptografam os sistemas e cobram um resgate para devolver o acesso. A LG Energy Solution informou apenas que aplicou uma solução técnica e que apura a extensão do incidente com as autoridades.</p>
+<p>Também não se sabe por onde os invasores entraram. A imprensa especializada lembrou que a empresa já tinha confirmado, em novembro de 2025, um ataque de ransomware em uma fábrica fora da Coreia, que interrompeu a operação por um período. Se os dois casos têm relação, só a investigação vai dizer.</p>
+<p>Para entender como esse tipo de ataque funciona e como ele trava uma empresa, veja <a href="/ransomware-e-iso-27001/">ransomware e ISO 27001: o que a norma faz contra ataques hackers</a>.</p>
+<h2 id="por-que-parou">Por que uma empresa desliga as fábricas depois de um ataque</h2>
+<p>Parar a produção parece exagero para quem olha de fora. Em geral, é a decisão que limita o estrago. Numa fábrica, os sistemas de escritório (e-mail, ERP, planejamento) conversam com os sistemas que comandam máquinas e linhas de produção. Se o invasor está dentro da rede, ele pode tentar passar de um lado para o outro.</p>
+<p>Quando a empresa desliga tudo de forma controlada, ela ganha tempo para três coisas:</p>
+<ul>
+<li><strong>Conter:</strong> impedir que o ataque chegue a mais sistemas e a mais fábricas.</li>
+<li><strong>Verificar:</strong> checar unidade por unidade o que foi atingido antes de religar.</li>
+<li><strong>Retomar com segurança:</strong> voltar primeiro onde a inspeção terminou, como a LG fez com parte das fábricas.</li>
+</ul>
+<p>Essa decisão só sai rápido quando já foi pensada antes: quem pode mandar parar, em que situação e como se religa. Sem isso, a empresa perde horas discutindo enquanto o ataque avança.</p>
+<h2 id="lg-iso-27001">A LG tem ISO 27001? O que a preparação mudou neste caso</h2>
+<p>Tem. Segundo a <a href="https://www.lgensol.com/en/esg/society-information-security" rel="noopener" target="_blank">própria LG Energy Solution</a>, a gestão de segurança da informação da empresa segue a ISO/IEC 27001, com certificação nas unidades da Coreia do Sul, como a fábrica de Ochang e os centros de pesquisa, e auditorias anuais ligadas à manutenção do certificado. A empresa também tem, desde dezembro de 2021, a <a href="https://www.lgensol.com/en/esg/structure-risk-management" rel="noopener" target="_blank">certificação ISO 22301</a>, de continuidade de negócios, para a sede e a fábrica coreana. E informa que faz simulados de ataques cibernéticos internos e externos.</p>
+<p>Nenhuma norma impede todo ataque. A preparação aparece na reação. A LG detectou o ataque de madrugada, parou as fábricas de forma controlada no mesmo dia e começou a religar unidades no dia seguinte, depois de inspecionar os sistemas. Detectar, conter, verificar e retomar por prioridade é o roteiro que as duas normas pedem. Sem um plano testado, a decisão de parar 15 fábricas em seis países costuma levar horas de discussão, e o ataque avança nesse tempo.</p>
+<p>Há dois cuidados na leitura. A investigação ainda não terminou, e o tamanho real do estrago só será conhecido depois. E a certificação informada pela empresa cobre as unidades coreanas. O ataque de 2025 atingiu uma fábrica fora da Coreia, Por isso o escopo do certificado importa, já que as unidades fora dele não passam pela mesma auditoria.</p>
+<h2 id="fornecedor">O papel do fornecedor de TI e da nuvem</h2>
+<p>A LG CNS, que presta serviços de TI e nuvem para empresas do grupo, encontrou atividade suspeita em sistemas de desktop virtual. Ainda não se sabe se esse episódio está ligado ao ataque à LG Energy Solution.</p>
+<p>A lição vale para qualquer porte de empresa. Boa parte da operação hoje depende de fornecedores: o provedor de nuvem, a empresa que dá suporte ao ERP, o serviço de acesso remoto. Se um deles for atacado, o problema chega até você. Por isso a segurança da informação inclui saber quais fornecedores têm acesso aos seus sistemas, o que o contrato exige deles e como você é avisado de um incidente.</p>
+<h2 id="o-que-fazer">Ataque hacker na empresa: o que fazer nas primeiras horas</h2>
+<p>Se a sua empresa sofrer um ataque hacker ou de ransomware, a ordem das ações faz diferença. Este é o roteiro básico que um plano de resposta a incidentes costuma prever:</p>
+<ol>
+<li><strong>Isole o que foi atingido.</strong> Desconecte da rede as máquinas e servidores afetados. Não desligue tudo sem critério, porque parte das evidências fica na memória dos equipamentos.</li>
+<li><strong>Acione o responsável pelo incidente.</strong> Uma pessoa coordena, decide e fala pela empresa. A equipe técnica, interna ou terceirizada, entra em seguida.</li>
+<li><strong>Preserve as evidências.</strong> Registros de acesso, mensagens de resgate e horários ajudam a entender por onde o invasor entrou e servem para a polícia e para o seguro.</li>
+<li><strong>Avalie o impacto.</strong> Quais sistemas pararam, quais dados podem ter sido acessados e quais clientes ou operações dependem deles.</li>
+<li><strong>Comunique quem precisa saber.</strong> Diretoria, clientes afetados e, se houver risco a dados pessoais, a ANPD e os titulares, como exige a LGPD.</li>
+<li><strong>Recupere a partir de backup confiável.</strong> Restaure de uma cópia que estava fora do alcance do ataque e que já foi testada.</li>
+<li><strong>Aprenda com o caso.</strong> Depois de voltar a operar, registre o que falhou e o que precisa mudar.</li>
+</ol>
+<p>Pagar o resgate não garante a devolução dos dados nem impede um novo ataque. A decisão envolve questões jurídicas e deve ser tomada com orientação especializada.</p>
+<div class="banner-sgsi" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Sua empresa saberia reagir a um ataque assim?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Receba um diagnóstico gratuito: onde estão as lacunas de backup, resposta a incidentes e continuidade no seu caso.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=ataque-hacker-lg-energy-solution&amp;utm_term=meio&amp;norma=ISO%2027001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-27001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+<h2 id="iso-27001">O que a ISO 27001 exige para um caso como o da LG</h2>
+<p>A <a href="/iso-27001/">ISO 27001</a> é a norma do sistema de gestão da segurança da informação (SGSI). Nenhuma norma deixa a empresa imune a ataques. A ISO 27001 obriga a empresa a se preparar, com controles que o auditor confere na certificação. Estes são os controles da versão 2022 que mais se relacionam com o caso:</p>
+<table>
+<thead><tr><th>Controle (ISO 27001:2022)</th><th>O que pede</th><th>Ligação com o caso</th></tr></thead>
+<tbody>
+<tr><td>5.24 e 5.26: planejamento e resposta a incidentes</td><td>Papéis, procedimentos e decisões definidos antes do incidente</td><td>Decidir rápido parar as fábricas e conter o ataque</td></tr>
+<tr><td>5.28: coleta de evidências</td><td>Preservar registros de forma que possam ser usados depois</td><td>Investigação policial e apuração da causa</td></tr>
+<tr><td>5.27: aprendizado com incidentes</td><td>Usar o que aconteceu para reduzir a chance de repetição</td><td>A empresa já tinha um ataque registrado em 2025</td></tr>
+<tr><td>5.19 a 5.23: fornecedores e serviços em nuvem</td><td>Requisitos de segurança em contratos e monitoramento dos fornecedores</td><td>Atividade suspeita nos sistemas do fornecedor de TI do grupo</td></tr>
+<tr><td>5.29 e 5.30: segurança na interrupção e TI pronta para a continuidade</td><td>Manter a segurança e recuperar a TI dentro do prazo definido</td><td>Retomada fábrica por fábrica depois da inspeção</td></tr>
+<tr><td>8.13: backup</td><td>Cópias de segurança feitas e testadas conforme a política</td><td>Restaurar sistemas sem depender dos criminosos</td></tr>
+<tr><td>8.16 e 8.22: monitoramento e segregação de redes</td><td>Detectar comportamento anormal e separar as redes</td><td>Detecção na madrugada e risco de o ataque passar do escritório para a fábrica</td></tr>
+</tbody>
+</table>
+<p>Na certificação, o organismo certificador acreditado verifica se esses controles existem e funcionam, por exemplo pedindo o registro do último teste de restauração do backup. Para ver o controle de backup em detalhe, leia <a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">backup e cópia de segurança na ISO 27001 (controle 8.13)</a>.</p>
+<h2 id="continuidade">Plano de continuidade de negócios e plano de resposta a incidentes: qual a diferença</h2>
+<p>Os dois planos aparecem juntos em casos como o da LG, mas respondem a perguntas diferentes:</p>
+<ul>
+<li><strong>Plano de resposta a incidentes:</strong> o que fazer quando o ataque acontece. Quem coordena, como conter, como preservar evidências e quem comunicar.</li>
+<li><strong>Plano de continuidade de negócios:</strong> como manter ou retomar as operações mais importantes durante a interrupção. Em quanto tempo cada processo precisa voltar e com quais recursos.</li>
+</ul>
+<p>A ISO 27001 pede a preparação da TI para a continuidade (controle 5.30) e a gestão de incidentes. Para um programa completo de continuidade, a norma de referência é a ISO 22301. Muitas empresas começam pela ISO 27001 e tratam a continuidade dentro do mesmo sistema de gestão.</p>
+<h2 id="checklist">7 perguntas para a sua empresa responder esta semana</h2>
+<ol>
+<li>Se os sistemas parassem amanhã cedo, quem decide o que desligar?</li>
+<li>Quando foi o último teste de restauração do backup, e quanto tempo levou?</li>
+<li>O backup fica fora do alcance de quem invadir a rede?</li>
+<li>Quais fornecedores têm acesso remoto aos seus sistemas, e o que o contrato exige deles?</li>
+<li>A rede do escritório é separada da rede que comanda a operação?</li>
+<li>Em quanto tempo os processos mais importantes precisam voltar?</li>
+<li>Quem avisa clientes e a ANPD se houver risco a dados pessoais?</li>
+</ol>
+<p>Se a resposta a mais de duas perguntas for "não sei", a empresa depende da sorte. A <a href="/certificacao-iso-27001-etapas-prazo-custo/">certificação ISO 27001</a> organiza essas respostas e coloca prazos e responsáveis em cada uma.</p>
+<p class="post-cta"><strong>Próximo passo:</strong> conheça a <a href="/consultoria-iso-27001/">consultoria ISO 27001</a>, peça um <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=ataque-hacker-lg-energy-solution&amp;norma=ISO%2027001">diagnóstico gratuito</a> ou veja as <a href="/certificacao-iso-27001-etapas-prazo-custo/">etapas, prazos e custos da certificação</a>.</p>
+<div class="banner-sgsi" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Quer preparar sua empresa antes do próximo ataque?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Conte o seu cenário e receba o caminho até a ISO 27001, sem custo e sem compromisso.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=ataque-hacker-lg-energy-solution&amp;utm_term=fechamento&amp;norma=ISO%2027001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-27001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+<h2 id="para-continuar">Para continuar: outros guias sobre ataques e ISO 27001</h2>
+<ul>
+<li><a href="/ransomware-e-iso-27001/">ISO 27001 protege contra ataques hackers? Controles e certificação</a></li>
+<li><a href="/backup-e-copia-de-seguranca-iso-27001-controle-8-13/">Backup e cópia de segurança na ISO 27001 (controle 8.13)</a></li>
+<li><a href="/iso-27001-e-lgpd-como-lidar-com-vazamento-de-dados/">Vazamento de dados: o que fazer segundo a ISO 27001</a></li>
+<li><a href="/iso-27001/">ISO 27001: o que é, requisitos e como certificar</a></li>
+</ul>
+<p><em>Fontes: páginas de segurança da informação e de resiliência da LG Energy Solution, Olhar Digital, Suno Notícias, Guia de TI, Korea Herald, Korea Times, Seoul Economic Daily, The Record e BleepingComputer, com informações divulgadas até 7 de dezembro de 2026. O caso está em andamento e os números podem mudar.</em></p>
