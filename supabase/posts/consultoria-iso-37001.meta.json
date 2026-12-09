@@ -1,45 +1,62 @@
 {
-  "title": "Consultoria ISO 37001: integridade, canal de denúncias e certificação",
-  "seo_title": "Consultoria ISO 37001: o que faz e como escolher",
-  "seo_description": "Consultoria ISO 37001: canal de denúncias, políticas de brindes, riscos em contratos públicos, implantação do SGAS e preparação para auditoria. Não emite certificado.",
-  "tldr": "Consultoria ISO 37001 implanta o sistema antissuborno (SGAS): avaliação de risco, políticas, due diligence, canal de denúncias, controles sobre brindes e hospitalidade, treinamento e evidência para auditoria. O certificado só um organismo acreditado emite; consultoria e certificadora são contratos separados. Vale quando há exigência de integridade em licitação, cadeia de fornecedores ou setor exposto a corrupção. Compare método, experiência em contratos públicos e o que fica operando depois do projeto.",
-  "published_at": "2026-10-04T14:00:00-03:00",
-  "faq": [
-    {
-      "pergunta": "A consultoria pode emitir certificado ISO 37001?",
-      "resposta": "<p>Não. O certificado é emitido por organismo de certificação acreditado após auditoria. Quem consultou não pode certificar a mesma empresa no mesmo ciclo.</p>"
-    },
-    {
-      "pergunta": "A consultoria ajuda a estruturar canal de denúncias?",
-      "resposta": "<p>Sim, quando faz parte do escopo: política, canais acessíveis, confidencialidade, fluxo de tratamento, registro e proteção contra retaliação conforme o desenho acordado com a organização e a legislação aplicável.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 37001 para empresas que lidam com agentes públicos?",
-      "resposta": "<p>É um dos cenários mais frequentes: due diligence de terceiros, regras para brindes e hospitalidade, conflito de interesses e evidência de conformidade em contratos e licitações. O escopo depende do risco mapeado na avaliação inicial.</p>"
-    },
-    {
-      "pergunta": "ISO 37001 substitui compliance jurídico?",
-      "resposta": "<p>Não. A norma estrutura gestão antissuborno; interpretação legal e defesa em processo continuam com assessoria jurídica. A consultoria de gestão alinha processos e evidências ao SGAS.</p>"
-    },
-    {
-      "pergunta": "Quanto tempo leva com consultoria?",
-      "resposta": "<p>Varia com porte, maturidade de integridade e complexidade (filiais, terceiros, contratos públicos). Inclua tempo de operação com registros antes da auditoria de certificação, como em outras normas do Anexo SL.</p>"
-    },
-    {
-      "pergunta": "Como escolher consultoria ISO 37001?",
-      "resposta": "<p>Pergunte se certifica (deve ser não), como conduz a avaliação de risco de suborno, experiência no seu setor, entregáveis do canal de denúncias e due diligence, horas da equipe interna e suporte pós-certificação. Compare também com o hub <a href=\"/como-escolher-consultoria-iso/\">como escolher consultoria ISO</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 37001 para políticas de brindes e hospitalidade?",
-      "resposta": "<p>Sim: limites, aprovações, registro e treinamento conforme avaliação de risco. Detalhe em <a href=\"/consultoria-iso-37001/#respostas-diretas\">consultoria ISO 37001</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 37001 para contratos com governo e licitações?",
-      "resposta": "<p>Cenário frequente: due diligence, canal de denúncias operante e evidência para auditoria. Veja <a href=\"/consultoria-iso-37001/#licitacoes\">licitações e contratos públicos</a>.</p>"
-    },
-    {
-      "pergunta": "Preciso implantar direto na ISO 37001:2025?",
-      "resposta": "<p>Sim, para projetos novos. Quem já tem certificado na versão 2016 deve concluir a transição até 28 de fevereiro de 2027. Calendário IAF em <a href=\"/o-que-e-a-iso-37001/#versao-2025\">ISO 37001:2025 e transição</a>.</p>"
-    }
-  ]
+ "title": "Consultoria ISO 37001: integridade, canal de denúncias e certificação",
+ "tldr": "Consultoria ISO 37001 conduz e orienta a implantação do sistema antissuborno (SGAS), que a empresa executa: avaliação de risco, políticas, due diligence, canal de denúncias, controles sobre brindes e hospitalidade, treinamento e evidência para auditoria. O certificado só um organismo acreditado emite; consultoria e certificadora são contratos separados. Vale quando há exigência de integridade em licitação, cadeia de fornecedores ou setor exposto a corrupção. Compare método, experiência em contratos públicos e o que fica operando depois do projeto.",
+ "seo_title": "Consultoria ISO 37001: o que faz e como escolher",
+ "seo_description": "Consultoria ISO 37001: etapas da implantação do SGAS, migração da 2016 para a 2025, canal de denúncias e licitações. A consultoria não emite certificado.",
+ "faq": [
+  {
+   "pergunta": "A consultoria pode emitir certificado ISO 37001?",
+   "resposta": "<p>Não. O certificado é emitido por organismo de certificação acreditado após auditoria. Quem consultou não pode certificar a mesma empresa no mesmo ciclo.</p>"
+  },
+  {
+   "pergunta": "A consultoria ajuda a estruturar canal de denúncias?",
+   "resposta": "<p>Sim, quando faz parte do escopo: política, canais acessíveis, confidencialidade, fluxo de tratamento, registro e proteção contra retaliação conforme o desenho acordado com a organização e a legislação aplicável.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 37001 para empresas que lidam com agentes públicos?",
+   "resposta": "<p>É um dos cenários mais frequentes: due diligence de terceiros, regras para brindes e hospitalidade, conflito de interesses e evidência de conformidade em contratos e licitações. O escopo depende do risco mapeado na avaliação inicial.</p>"
+  },
+  {
+   "pergunta": "ISO 37001 substitui compliance jurídico?",
+   "resposta": "<p>Não. A norma estrutura gestão antissuborno; interpretação legal e defesa em processo continuam com assessoria jurídica. A consultoria de gestão alinha processos e evidências ao SGAS.</p>"
+  },
+  {
+   "pergunta": "Quanto tempo leva com consultoria?",
+   "resposta": "<p>Varia com porte, maturidade de integridade e complexidade (filiais, terceiros, contratos públicos). Inclua tempo de operação com registros antes da auditoria de certificação, como em outras normas do Anexo SL.</p>"
+  },
+  {
+   "pergunta": "Como escolher consultoria ISO 37001?",
+   "resposta": "<p>Pergunte se certifica (deve ser não), como conduz a avaliação de risco de suborno, experiência no seu setor, entregáveis do canal de denúncias e due diligence, horas da equipe interna e suporte pós-certificação. Compare também com o guia <a href=\"/como-escolher-consultoria-iso/\">como escolher consultoria ISO</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 37001 para políticas de brindes e hospitalidade?",
+   "resposta": "<p>Sim: limites, aprovações, registro e treinamento conforme avaliação de risco. Detalhe em <a href=\"/consultoria-iso-37001/#respostas-diretas\">consultoria ISO 37001</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 37001 para contratos com governo e licitações?",
+   "resposta": "<p>Cenário frequente: due diligence, canal de denúncias operante e evidência para auditoria. Veja <a href=\"/consultoria-iso-37001/#licitacoes\">licitações e contratos públicos</a>.</p>"
+  },
+  {
+   "pergunta": "Preciso implantar direto na ISO 37001:2025?",
+   "resposta": "<p>Sim, para projetos novos. Quem já tem certificado na versão 2016 deve concluir a transição até 28 de fevereiro de 2027. Calendário IAF em <a href=\"/o-que-e-a-iso-37001/#versao-2025\">ISO 37001:2025 e transição</a>.</p>"
+  },
+  {
+   "pergunta": "A ISO 37001 tem validade?",
+   "resposta": "<p>Sim. O certificado vale três anos, com auditorias de manutenção anuais do organismo certificador e recertificação ao fim do ciclo.</p>"
+  },
+  {
+   "pergunta": "Empresas com mais de uma unidade podem certificar na ISO 37001?",
+   "resposta": "<p>Sim. A empresa pode certificar uma unidade ou todas juntas. Essa escolha entra na definição do escopo, logo no início, e influencia os dias de auditoria.</p>"
+  },
+  {
+   "pergunta": "Empresa de serviços pode certificar na ISO 37001?",
+   "resposta": "<p>Sim. A norma vale para organizações de qualquer ramo e porte, do setor público ou privado. Os controles são proporcionais ao risco de suborno de cada uma.</p>"
+  },
+  {
+   "pergunta": "Posso implementar a ISO 37001 junto com a ISO 9001?",
+   "resposta": "<p>Sim. As duas seguem a mesma estrutura harmonizada (Anexo SL), então contexto, informação documentada, auditoria interna e análise pela direção podem ser compartilhados. A ISO 37001 acrescenta a avaliação de risco de suborno, os controles da cláusula 8 e a função de compliance antissuborno.</p>"
+  }
+ ],
+ "published_at": "2026-10-04T17:00:00+00:00",
+ "tags": []
 }

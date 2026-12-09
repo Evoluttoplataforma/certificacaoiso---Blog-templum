@@ -1,64 +1,74 @@
 {
-  "title": "Consultoria ISO 27001: o que ela faz, o que é seu e como escolher",
-  "seo_title": "Consultoria ISO 27001: certificação, custo e como escolher",
-  "seo_description": "Consultoria ISO 27001 para certificação: diagnóstico, custos típicos, como escolher, prazos e preparação para o organismo. Não emite certificado.",
-  "tldr": "A consultoria ISO 27001 conduz diagnóstico, escopo, riscos, SoA, documentos e preparação para a auditoria; o certificado só o organismo acreditado emite. Decisões, controles e respostas ao auditor ficam com a sua equipe. Compare propostas pelo escopo e pelas horas internas.",
-  "faq": [
-    {
-      "pergunta": "O que faz uma consultoria ISO 27001?",
-      "resposta": "<p>A consultoria conduz a implantação do SGSI: diagnóstico das lacunas, definição do escopo, método de avaliação de riscos, Declaração de Aplicabilidade, documentação, treinamento da equipe e preparação para os estágios 1 e 2 da auditoria. Ela entrega método e transfere conhecimento para que o sistema continue funcionando depois do projeto. O certificado é emitido pelo organismo certificador acreditado, contratado à parte.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 27001 ajuda na certificação?",
-      "resposta": "<p>Sim. Ela acelera as etapas que mais geram retrabalho, como avaliação de riscos, Declaração de Aplicabilidade e preparação para o estágio 2, e reduz o risco de chegar à auditoria com lacunas. O certificado, porém, só é emitido pelo organismo acreditado depois da auditoria. Veja <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">certificação ISO 27001: etapas, prazo e custo</a>.</p>"
-    },
-    {
-      "pergunta": "A consultoria pode emitir o certificado ISO 27001?",
-      "resposta": "<p>Não. O certificado é emitido por um <strong>organismo certificador acreditado</strong>, depois da auditoria em dois estágios, e esse organismo não pode prestar consultoria a quem audita. A separação é regra de imparcialidade: uma oferta de consultoria e certificação pela mesma organização gera um certificado que o mercado não aceita.</p>"
-    },
-    {
-      "pergunta": "Quando vale a pena contratar uma consultoria ISO 27001?",
-      "resposta": "<p>Vale quando ninguém na empresa já implantou um sistema de gestão de segurança da informação e há um prazo definido, como um contrato, uma homologação ou um edital. A consultoria reduz o tempo perdido com tentativa e erro e ajuda a evitar que a avaliação de riscos precise ser refeita perto da auditoria. Empresas com outra ISO certificada e alguém experiente em segurança, com horas reservadas, às vezes conseguem seguir sozinhas.</p>"
-    },
-    {
-      "pergunta": "Dá para certificar sem consultoria?",
-      "resposta": "<p>Dá, principalmente em empresas que já têm sistema de gestão certificado, alguém com competência em segurança da informação e tempo realmente alocado para o projeto. Quando falta uma dessas condições, o risco de o projeto travar no meio aumenta. A consultoria encurta a curva justamente nas etapas mais sensíveis: riscos, Declaração de Aplicabilidade, documentação e preparação para a auditoria.</p>"
-    },
-    {
-      "pergunta": "O que continua sendo trabalho da minha equipe?",
-      "resposta": "<p>A direção decide o escopo e aceita os riscos residuais, como a norma exige. A equipe fornece o conhecimento da operação no levantamento de ativos, opera os controles com registro no dia a dia e responde ao auditor no estágio 2, já que ele entrevista quem executa. Depois da certificação, cabe à empresa manter o sistema ao longo do ciclo de três anos.</p>"
-    },
-    {
-      "pergunta": "Como escolher uma consultoria de ISO 27001?",
-      "resposta": "<p>Comece perguntando se ela também certifica; se sim, procure outra. Depois, pergunte quem faz a avaliação de riscos e com qual método, que documentos vêm estruturados e o que a sua equipe escreve, quantas horas por semana o projeto exige, se há formação de auditor interno, o que acontece se surgir não conformidade e se já implantaram a norma em empresa parecida com a sua. Respostas vagas nesses pontos costumam custar meses depois.</p>"
-    },
-    {
-      "pergunta": "Qual a diferença entre consultor ISO e consultoria ISO?",
-      "resposta": "<p>O consultor independente conduz o projeto sozinho, e sua experiência pessoal é o principal ativo; a consultoria é uma empresa com equipe e método padronizado. Com um profissional independente, avalie o que acontece se ele ficar indisponível no meio do projeto. Com uma consultoria, pergunte quem será o responsável pelo seu caso e se ele tem experiência específica com a ISO 27001.</p>"
-    },
-    {
-      "pergunta": "Quanto custa uma consultoria de ISO 27001?",
-      "resposta": "<p>Como referência, a consultoria de implantação costuma ser a partir de R$ 40 mil, mas o valor varia bastante conforme porte, escopo e maturidade, e só o diagnóstico define o investimento. A auditoria do organismo certificador é paga à parte, calculada por dias de auditoria com base na <strong>ISO/IEC 27006-1</strong>. Some ainda as horas da equipe interna, que costumam ser a maior linha do projeto.</p>"
-    },
-    {
-      "pergunta": "O que esperar do diagnóstico de uma consultoria ISO 27001?",
-      "resposta": "<p>Um bom diagnóstico compara a operação atual com as cláusulas 4 a 10 e com os controles do Anexo A, lista as lacunas com o esforço estimado e propõe um rascunho de escopo e um cronograma realista, em geral de 6 a 12 meses para PME. Ele também deve deixar claro o que é trabalho da consultoria, o que é da sua equipe e como orçar o organismo certificador separadamente.</p>"
-    },
-    {
-      "pergunta": "Existe consultoria ISO 27001 para pequenas empresas?",
-      "resposta": "<p>Sim. Em pequenas empresas, a consultoria trabalha com escopo enxuto, documentação proporcional e foco nos riscos mais relevantes, muitas vezes de forma remota. As exigências da norma continuam as mesmas: avaliação de riscos, controles com registro, auditoria interna e auditoria do organismo. Veja <a href=\"/consultoria-iso-27001/#pme\">consultoria ISO 27001 para PME</a> e <a href=\"/iso-27001-para-pequenas-empresas/\">ISO 27001 para pequenas empresas</a>.</p>"
-    },
-    {
-      "pergunta": "Como funciona a consultoria ISO 27001 da Templum?",
-      "resposta": "<p>A Templum conduz o projeto pelo Método Templum: diagnosticar, estruturar, implementar, acompanhar, validar com auditoria interna, ajustar e seguir para a auditoria do organismo certificador. O cronograma e as tarefas ficam no Templum OS, com especialistas acompanhando e consultor disponível em horário comercial. Durante a implantação, a empresa pode usar o selo \"Estamos Implementando\". A Templum tem mais de 2.000 empresas certificadas com esse método.</p>"
-    },
-    {
-      "pergunta": "A consultoria da Templum tem garantia?",
-      "resposta": "<p>Tem. A garantia de certificação vem em contrato: cumprido o método, se a certificação não sair, o valor investido volta em dobro. As condições exatas ficam na proposta comercial.</p>"
-    },
-    {
-      "pergunta": "Depois da consultoria, como obter a certificação ISO 27001?",
-      "resposta": "<p>Com o sistema operando, a auditoria interna e a análise crítica feitas, a empresa contrata um organismo acreditado pela Cgcre/Inmetro ou por acreditador membro do IAF. Ele realiza os estágios 1 e 2 e, se os requisitos forem atendidos, emite o certificado, mantido com auditorias anuais. Passos, prazo e custo em <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">certificação ISO 27001</a>.</p>"
-    }
-  ]
+ "title": "Consultoria ISO 27001: o que ela faz, o que é seu e como escolher",
+ "tldr": "A consultoria ISO 27001 conduz diagnóstico, escopo, riscos, SoA, documentos e preparação para a auditoria; o certificado só o organismo acreditado emite. Decisões, controles e respostas ao auditor ficam com a sua equipe. Compare propostas pelo escopo e pelas horas internas.",
+ "seo_title": "Consultoria ISO 27001: certificação, custo e como escolher",
+ "seo_description": "Consultoria ISO 27001 para certificação: diagnóstico, custos típicos, como escolher, prazos e preparação para o organismo. Não emite certificado.",
+ "faq": [
+  {
+   "pergunta": "O que faz uma consultoria ISO 27001?",
+   "resposta": "<p>A consultoria conduz a implantação do SGSI: diagnóstico das lacunas, definição do escopo, método de avaliação de riscos, Declaração de Aplicabilidade, documentação, treinamento da equipe e preparação para os estágios 1 e 2 da auditoria. Ela entrega método e transfere conhecimento para que o sistema continue funcionando depois do projeto. O certificado é emitido pelo organismo certificador acreditado, contratado à parte.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 27001 ajuda na certificação?",
+   "resposta": "<p>Sim. Ela acelera as etapas que mais geram retrabalho, como avaliação de riscos, Declaração de Aplicabilidade e preparação para o estágio 2, e reduz o risco de chegar à auditoria com lacunas. O certificado, porém, só é emitido pelo organismo acreditado depois da auditoria. Veja <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">certificação ISO 27001: etapas, prazo e custo</a>.</p>"
+  },
+  {
+   "pergunta": "A consultoria pode emitir o certificado ISO 27001?",
+   "resposta": "<p>Não. O certificado é emitido por um <strong>organismo certificador acreditado</strong>, depois da auditoria em dois estágios, e esse organismo não pode prestar consultoria a quem audita. A separação é regra de imparcialidade: uma oferta de consultoria e certificação pela mesma organização gera um certificado que o mercado não aceita.</p>"
+  },
+  {
+   "pergunta": "Quando vale a pena contratar uma consultoria ISO 27001?",
+   "resposta": "<p>Vale quando ninguém na empresa já implantou um sistema de gestão de segurança da informação e há um prazo definido, como um contrato, uma homologação ou um edital. A consultoria reduz o tempo perdido com tentativa e erro e ajuda a evitar que a avaliação de riscos precise ser refeita perto da auditoria. Empresas com outra ISO certificada e alguém experiente em segurança, com horas reservadas, às vezes conseguem seguir sozinhas.</p>"
+  },
+  {
+   "pergunta": "Dá para certificar sem consultoria?",
+   "resposta": "<p>Dá, principalmente em empresas que já têm sistema de gestão certificado, alguém com competência em segurança da informação e tempo realmente alocado para o projeto. Quando falta uma dessas condições, o risco de o projeto travar no meio aumenta. A consultoria encurta a curva justamente nas etapas mais sensíveis: riscos, Declaração de Aplicabilidade, documentação e preparação para a auditoria.</p>"
+  },
+  {
+   "pergunta": "O que continua sendo trabalho da minha equipe?",
+   "resposta": "<p>A direção decide o escopo e aceita os riscos residuais, como a norma exige. A equipe fornece o conhecimento da operação no levantamento de ativos, opera os controles com registro no dia a dia e responde ao auditor no estágio 2, já que ele entrevista quem executa. Depois da certificação, cabe à empresa manter o sistema ao longo do ciclo de três anos.</p>"
+  },
+  {
+   "pergunta": "Como escolher uma consultoria de ISO 27001?",
+   "resposta": "<p>Comece perguntando se ela também certifica; se sim, procure outra. Depois, pergunte quem faz a avaliação de riscos e com qual método, que documentos vêm estruturados e o que a sua equipe escreve, quantas horas por semana o projeto exige, se há formação de auditor interno, o que acontece se surgir não conformidade e se já implantaram a norma em empresa parecida com a sua. Respostas vagas nesses pontos costumam custar meses depois.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre consultor ISO e consultoria ISO?",
+   "resposta": "<p>O consultor independente conduz o projeto sozinho, e sua experiência pessoal é o principal ativo; a consultoria é uma empresa com equipe e método padronizado. Com um profissional independente, avalie o que acontece se ele ficar indisponível no meio do projeto. Com uma consultoria, pergunte quem será o responsável pelo seu caso e se ele tem experiência específica com a ISO 27001.</p>"
+  },
+  {
+   "pergunta": "Quanto custa uma consultoria de ISO 27001?",
+   "resposta": "<p>Como referência, a consultoria de implantação costuma ser a partir de R$ 40 mil, mas o valor varia bastante conforme porte, escopo e maturidade, e só o diagnóstico define o investimento. A auditoria do organismo certificador é paga à parte, calculada por dias de auditoria com base na <strong>ISO/IEC 27006-1</strong>. Some ainda as horas da equipe interna, que costumam ser a maior linha do projeto.</p>"
+  },
+  {
+   "pergunta": "O que esperar do diagnóstico de uma consultoria ISO 27001?",
+   "resposta": "<p>Um bom diagnóstico compara a operação atual com as cláusulas 4 a 10 e com os controles do Anexo A, lista as lacunas com o esforço estimado e propõe um rascunho de escopo e um cronograma realista, em geral de 6 a 12 meses para PME. Ele também deve deixar claro o que é trabalho da consultoria, o que é da sua equipe e como orçar o organismo certificador separadamente.</p>"
+  },
+  {
+   "pergunta": "Existe consultoria ISO 27001 para pequenas empresas?",
+   "resposta": "<p>Sim. Em pequenas empresas, a consultoria trabalha com escopo enxuto, documentação proporcional e foco nos riscos mais relevantes, muitas vezes de forma remota. As exigências da norma continuam as mesmas: avaliação de riscos, controles com registro, auditoria interna e auditoria do organismo. Veja <a href=\"/consultoria-iso-27001/#pme\">consultoria ISO 27001 para PME</a> e <a href=\"/iso-27001-para-pequenas-empresas/\">ISO 27001 para pequenas empresas</a>.</p>"
+  },
+  {
+   "pergunta": "Como funciona a consultoria ISO 27001 da Templum?",
+   "resposta": "<p>A Templum conduz o projeto pelo Método Templum: diagnosticar, estruturar, implementar, acompanhar, validar com auditoria interna, ajustar e seguir para a auditoria do organismo certificador. O cronograma e as tarefas ficam no Templum OS, com especialistas acompanhando e consultor disponível em horário comercial. Durante a implantação, a empresa pode usar o selo \"Estamos Implementando\". A Templum tem mais de 2.000 empresas certificadas com esse método.</p>"
+  },
+  {
+   "pergunta": "A consultoria da Templum tem garantia?",
+   "resposta": "<p>Tem. A garantia em dobro vem em contrato: se a empresa seguir o método e não obtiver a certificação, recebe o dobro do valor investido na consultoria. As condições exatas ficam na proposta comercial.</p>"
+  },
+  {
+   "pergunta": "Depois da consultoria, como obter a certificação ISO 27001?",
+   "resposta": "<p>Com o sistema operando, a auditoria interna e a análise crítica feitas, a empresa contrata um organismo acreditado pela Cgcre/Inmetro ou por acreditador membro do IAF. Ele realiza os estágios 1 e 2 e, se os requisitos forem atendidos, emite o certificado, mantido com auditorias anuais. Passos, prazo e custo em <a href=\"/certificacao-iso-27001-etapas-prazo-custo/\">certificação ISO 27001</a>.</p>"
+  }
+ ],
+ "published_at": "2019-12-26T10:57:25+00:00",
+ "tags": [
+  "ISO 27001",
+  "segurança da informação",
+  "SGSI",
+  "consultoria",
+  "certificação ISO 27001",
+  "implementação ISO 27001",
+  "custo da certificação"
+ ]
 }

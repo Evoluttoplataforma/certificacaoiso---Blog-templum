@@ -2,15 +2,27 @@
  "title": "ISO 37001: o que é, requisitos e como certificar o Sistema de Gestão Antissuborno",
  "tldr": "A ISO 37001 é a norma internacional certificável do Sistema de Gestão Antissuborno: exige avaliação de risco de suborno, política antissuborno, uma função de compliance com autonomia, due diligence de terceiros, controles financeiros e não financeiros, canal para levantar preocupações e investigação. A edição em vigor é a ISO 37001:2025 (ABNT NBR ISO 37001:2025); quem tem certificado na versão 2016 precisa migrar até 28 de fevereiro de 2027. Vale para empresa de qualquer porte e setor, público ou privado, e é o caminho mais direto para comprovar o programa de integridade que a Lei Anticorrupção e a Lei de Licitações cobram. Uma ressalva que a própria norma faz: a certificação não atesta que suborno nenhum ocorreu ou vai ocorrer.",
  "seo_title": "ISO 37001: o que é, requisitos e como certificar (versão 2025)",
- "seo_description": "Guia completo da ISO 37001, o Sistema de Gestão Antissuborno: o que a norma exige nas cláusulas 4 a 10, o que mudou na versão 2025, o prazo de transição até fevereiro de 2027, como ela atende à Lei Anticorrupção e como funciona a certificação.",
+ "seo_description": "ABNT NBR ISO 37001:2025: o que é o Sistema de Gestão Antissuborno, os requisitos, o que mudou da versão 2016 e o prazo de transição até 28/02/2027.",
  "faq": [
   {
    "pergunta": "Qual é a versão atual da ISO 37001?",
-   "resposta": "A ISO 37001:2025, publicada em fevereiro de 2025, que cancelou e substituiu a ISO 37001:2016. No Brasil, a norma equivalente é a ABNT NBR ISO 37001:2025, que substituiu a ABNT NBR ISO 37001:2017."
+   "resposta": "A ISO 37001:2025, publicada em fevereiro de 2025, que cancelou e substituiu a ISO 37001:2016. No Brasil, a versão em vigor é a ABNT NBR ISO 37001:2025, publicada em novembro de 2025, que substituiu a ABNT NBR ISO 37001:2017."
   },
   {
    "pergunta": "Até quando é preciso migrar do certificado ISO 37001:2016 para o da versão 2025?",
-   "resposta": "Até 28 de fevereiro de 2027, quando todos os certificados na versão 2016 expiram ou são cancelados, conforme as regras de transição do IAF (IAF MD 30:2025). As auditorias de transição precisam estar concluídas até 30 de janeiro de 2027 e, desde 31 de agosto de 2026, novas decisões de certificação e recertificação saem apenas na versão 2025."
+   "resposta": "Até 28 de fevereiro de 2027. Depois dessa data, os certificados na versão 2016 deixam de valer, conforme as regras de transição do IAF (IAF MD 30:2025, de 10/10/2025) e os ofícios circulares do Inmetro. Desde 31 de agosto de 2026, os processos de certificação inicial ou recertificação iniciados seguem apenas a versão 2025."
+  },
+  {
+   "pergunta": "O que é certificação ISO 37001?",
+   "resposta": "É o reconhecimento, por um organismo de certificação acreditado, de que o Sistema de Gestão Antissuborno da empresa atende aos requisitos da ISO 37001:2025. O organismo faz a auditoria em duas fases e emite o certificado, que vale três anos, com auditorias de manutenção anuais. A consultoria prepara a empresa, mas não emite o certificado."
+  },
+  {
+   "pergunta": "Qual é a ISO de compliance?",
+   "resposta": "É a ISO 37301, que define o sistema de gestão de compliance e cobre todas as obrigações de conformidade da empresa. A ISO 37001 trata só do suborno. As duas são certificáveis e podem ser integradas num mesmo sistema."
+  },
+  {
+   "pergunta": "O que é a norma ABNT ISO 37001?",
+   "resposta": "É a versão brasileira da ISO 37001, publicada pela ABNT. A edição em vigor é a ABNT NBR ISO 37001:2025, de novembro de 2025, que substituiu a ABNT NBR ISO 37001:2017. Ela define os requisitos do Sistema de Gestão Antissuborno e é vendida pela ABNT."
   },
   {
    "pergunta": "A ISO 37001 serve para pequenas empresas?",

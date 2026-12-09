@@ -2,7 +2,7 @@
  "title": "ISO 37001 ou ISO 37301: as diferenças requisito por requisito",
  "tldr": "A ISO 37001 é um sistema de gestão antissuborno: escopo estreito, um risco só, controles tipificados (due diligence, controles financeiros e não financeiros, presentes e hospitalidade, canal e investigação). A ISO 37301 é um sistema de gestão de compliance: escopo amplo, cobre todas as obrigações de conformidade da empresa e por isso não tipifica controle nenhum — em troca, exige identificar sistematicamente as obrigações de compliance (4.5), algo que a 37001 não pede, e exige testar os controles. A numeração não coincide: risco é 4.5 na 37001 e 4.6 na 37301; canal e investigação são 8.9 e 8.10 na 37001 e 8.3 e 8.4 na 37301. As duas são certificáveis, compartilham quase toda a estrutura e a implantação conjunta economiza mais da metade do trabalho documental.",
  "seo_title": "ISO 37001 ou ISO 37301: diferenças, cláusulas e qual escolher",
- "seo_description": "A comparação cláusula por cláusula entre a ISO 37001 (antissuborno) e a ISO 37301 (compliance): o que só existe em cada uma, onde a numeração muda, como implementar as duas juntas e qual faz sentido para a sua empresa.",
+ "seo_description": "ISO 37001 (antissuborno) ou ISO 37301 (compliance): o que muda entre as duas, cláusula por cláusula, qual escolher e como implementar juntas.",
  "faq": [
   {
    "pergunta": "Qual a diferença entre ISO 37001 e ISO 37301?",

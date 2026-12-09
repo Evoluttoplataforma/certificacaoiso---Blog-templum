@@ -1,0 +1,41 @@
+{
+ "title": "Quantas empresas têm ISO 27001 no Brasil? Os números do ISO Survey 2024",
+ "tldr": "Pelo ISO Survey 2024, o Brasil tinha 373 certificados ISO/IEC 27001 no fim de 2024, atrás do México (475) e à frente da Colômbia (282). No mundo eram 96.709 certificados, cobrindo 179.877 sites, com a China na frente (33.359). Os dados de 2024 vêm do IAF CertSearch, então não se comparam direto com anos anteriores. Para conferir se uma empresa tem a certificação, consulte o IAF CertSearch e confirme com o organismo certificador.",
+ "seo_title": "Quantas empresas têm ISO 27001 no Brasil? (dados 2024)",
+ "seo_description": "Pelo ISO Survey 2024, o Brasil tinha 373 certificados ISO 27001, contra 475 no México e 96.709 no mundo. Veja a tabela e como verificar se uma empresa tem.",
+ "faq": [
+  {
+   "pergunta": "Quantas empresas têm ISO 27001 no Brasil?",
+   "resposta": "<p>Pelo ISO Survey 2024, o Brasil tinha <strong>373 certificados ISO/IEC 27001</strong> no fim de 2024 (<a href=\"https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/Journal%202026%20Issue%201.pdf\" target=\"_blank\" rel=\"noopener\">SC 27 Journal 2026, p. 26</a>). Como uma empresa pode ter mais de um certificado, o número de empresas certificadas fica próximo desse total. <a href=\"#america-latina\">Veja a comparação com a América Latina</a>.</p>"
+  },
+  {
+   "pergunta": "Quantos certificados ISO 27001 existem no mundo?",
+   "resposta": "<p>O ISO Survey 2024 registrou 96.709 certificados ISO/IEC 27001 no mundo, cobrindo 179.877 sites. A China lidera com 33.359, seguida de Índia (6.758), Japão (6.644), Reino Unido (4.455) e Estados Unidos (4.260) (<a href=\"https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/Journal%202026%20Issue%201.pdf\" target=\"_blank\" rel=\"noopener\">SC 27 Journal 2026, p. 26</a>). <a href=\"#mundo\">Veja o ranking</a>.</p>"
+  },
+  {
+   "pergunta": "Qual país da América Latina tem mais certificados ISO 27001?",
+   "resposta": "<p>O México, com 475 certificados em 2024. O Brasil vem em segundo, com 373, e a Colômbia em terceiro, com 282, segundo o ISO Survey 2024 citado no SC 27 Journal 2026 (p. 26).</p>"
+  },
+  {
+   "pergunta": "Dá para comparar os números de 2024 com os de anos anteriores?",
+   "resposta": "<p>Com cuidado. O total mundial passou de 47.291 em 2023 para 96.709 em 2024, mas a ISO passou a produzir o levantamento no IAF CertSearch, e parte do salto vem da melhor cobertura da base. Por isso, os números de 2024 não se comparam direto com os anteriores. <a href=\"#metodo\">Entenda a ressalva</a>.</p>"
+  },
+  {
+   "pergunta": "Como saber se uma empresa tem ISO 27001?",
+   "resposta": "<p>Peça a cópia do certificado, consulte o número ou o nome da empresa no IAF CertSearch, que é gratuito para usuários cadastrados com limite diário de consultas, e confirme com o organismo certificador que o emitiu. Confira também se o organismo é acreditado pelo Inmetro ou por um acreditador membro do IAF. <a href=\"#como-verificar\">Veja o passo a passo</a>.</p>"
+  },
+  {
+   "pergunta": "Ter ISO 27001 ajuda em licitações?",
+   "resposta": "<p>Ajuda quando o edital pede a certificação como critério de habilitação ou de pontuação. Como poucas empresas brasileiras têm o certificado, quem já tem disputa com menos concorrentes. O certificado precisa cobrir o serviço contratado. <a href=\"#o-que-significa\">Veja o que o número significa</a>.</p>"
+  }
+ ],
+ "published_at": "2026-12-09T12:00:00.000+00:00",
+ "tags": [
+  "ISO 27001",
+  "ISO Survey",
+  "certificação ISO 27001",
+  "segurança da informação",
+  "IAF CertSearch",
+  "licitações"
+ ]
+}

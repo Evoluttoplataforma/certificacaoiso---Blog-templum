@@ -1,60 +1,77 @@
 {
- "title": "SASSMAQ: o que é, avaliação ABIQUIM e como certificar",
- "seo_title": "SASSMAQ: o que é, certificação e 4ª edição 2026",
- "seo_description": "O que é o SASSMAQ (ABIQUIM): avaliação de transportadoras de químicos, pontuações, certificação, 4ª edição 2026 e prazo até 11/03/2027.",
- "tldr": "SASSMAQ (ABIQUIM) avalia transportadores de produtos químicos. Não é ISO. 4ª edição: 11/09/2026, transição até 11/03/2027. Mandatórias 100%; ciclo trienal com manutenções. Hub do blog Certificação ISO (Templum).",
+ "title": "SASSMAQ: o que é, certificação Abiquim e 4ª edição 2026",
+ "tldr": "SASSMAQ é o programa da Abiquim que avalia prestadores logísticos de químicos, com auditoria de organismo credenciado e validação da Abiquim. Não é lei; a indústria contratante exige. Módulos Rodoviário, Estação de Limpeza e CDI disponíveis. Mandatórias 100%, indústria 70% e depois 85%. 4ª edição lançada em 11/09/2026, transição até 11/03/2027.",
+ "seo_title": "SASSMAQ: o que é, certificação Abiquim e 4ª edição 2026",
+ "seo_description": "SASSMAQ é o programa da Abiquim que avalia transportadoras de químicos. Veja requisitos, pontuação mínima, módulos, como certificar e a 4ª edição.",
  "faq": [
   {
    "pergunta": "O que é o SASSMAQ?",
-   "resposta": "<p><strong>SASSMAQ</strong> é o Sistema de Avaliação de Segurança, Saúde, Meio Ambiente e Qualidade da <strong>ABIQUIM</strong>, para prestadores logísticos de produtos químicos. Não é norma ISO: usa questionário setorial e auditoria de organismo credenciado. <a href=\"#respostas-diretas\">Respostas diretas</a>.</p>"
+   "resposta": "<p><strong>SASSMAQ</strong> (Sistema de Avaliação de Segurança, Saúde, Meio Ambiente e Qualidade) é o programa da <strong>Abiquim</strong> que avalia prestadores de serviços logísticos da indústria química, como transportadoras rodoviárias e estações de limpeza. A auditoria é feita por organismo credenciado pela Abiquim. <a href=\"#o-que-e\">Definição completa</a>.</p>"
   },
   {
-   "pergunta": "Qual a validade do certificado SASSMAQ?",
-   "resposta": "<p>Na <strong>3ª edição</strong>, o certificado costumava valer cerca de <strong>dois anos</strong> com revalidação completa bienal. Na <strong>4ª edição (SASSMAQ 4.0)</strong>, o ciclo passa a ser <strong>trienal</strong>: certificação + duas manutenções anuais (M1/M2). Certificado já emitido vale até a data impressa. Detalhe: <a href=\"/sassmaq-4-edicao-2026-mudancas-prazo-transicao/#ciclo-auditorias\">ciclo 2026</a>.</p>"
+   "pergunta": "O SASSMAQ é obrigatório?",
+   "resposta": "<p>Não por lei. Muitas indústrias químicas exigem o SASSMAQ para contratar a transportadora, e a Abiquim o descreve como requisito em muitos casos. Sem o certificado, a empresa fica fora de boa parte das cotações de frete químico. <a href=\"#obrigatorio\">Resposta completa</a>.</p>"
   },
   {
-   "pergunta": "Quais são as pontuações mínimas exigidas no SASSMAQ?",
-   "resposta": "<p>As questões mandatórias (M) exigem 100% de atendimento. As de indústria (I) exigem no mínimo 70% na primeira avaliação e 85% nas reavaliações. As desejáveis (D) são livres na primeira e exigem no mínimo 40% na reavaliação. Detalhe: <a href=\"#tipos-de-questoes\">tipos de questões</a>.</p>"
-  },
-  {
-   "pergunta": "Quem pode se certificar no SASSMAQ?",
-   "resposta": "<p>O escopo é restrito: módulos de transporte rodoviário e estações de limpeza. Vale para prestadoras que transportam químicos perigosos e não perigosos. <a href=\"#quem-pode\">Quem pode se certificar</a>.</p>"
-  },
-  {
-   "pergunta": "O que acontece se a empresa não atender a um item mandatório?",
-   "resposta": "<p>Há até 90 dias para apresentar evidências e ser aprovada; nesse período a empresa não está certificada. Se o prazo vencer, é preciso nova avaliação. <a href=\"#prazos\">Prazos</a>.</p>"
-  },
-  {
-   "pergunta": "Quanto tempo de indicadores é preciso ter antes da avaliação?",
-   "resposta": "<p>Indicadores trimestrais: no mínimo 6 meses na primeira avaliação e 12 meses nas reavaliações. Esse costuma ser o item que mais atrasa o cronograma. <a href=\"#respostas-diretas\">Respostas diretas</a>.</p>"
-  },
-  {
-   "pergunta": "O que muda no SASSMAQ se a empresa mudar de endereço ou de escopo?",
-   "resposta": "<p>Mudança de endereço exige nova avaliação. Mudança de escopo (ex.: passar a transportar granel) exige reavaliação completa. Extensão de escopo verifica só os quesitos novos. <a href=\"#unidades\">Matriz, filial e ponto de apoio</a>.</p>"
-  },
-  {
-   "pergunta": "Filiais e pontos de apoio precisam de certificado próprio?",
-   "resposta": "<p>Matriz e filial são avaliáveis e recebem certificado. Base ou ponto de apoio (só admin, CT-e, inspeção leve) não exige certificado próprio, mas entra na avaliação da matriz/filial. Área com estoque, transbordo ou carreta carregada não é ponto de apoio. <a href=\"#unidades\">Unidades avaliáveis</a>.</p>"
-  },
-  {
-   "pergunta": "Qual o prazo de transição da SASSMAQ 4ª edição 2026?",
-   "resposta": "<p><strong>Até 11/03/2027:</strong> transição; manual 3ª ou 4ª edição, conforme certificador. <strong>A partir de 12/03/2027:</strong> somente 4ª edição. <a href=\"/sassmaq-4-edicao-2026-mudancas-prazo-transicao/\">Detalhes</a>.</p>"
-  },
-  {
-   "pergunta": "O certificado SASSMAQ da 3ª edição ainda vale?",
-   "resposta": "<p>Sim, até a data de vencimento. A 4ª edição não cancela certificado vigente.</p>"
-  },
-  {
-   "pergunta": "Como mudou o ciclo de auditorias SASSMAQ em 2026?",
-   "resposta": "<p>Ciclo trienal com certificação e duas manutenções anuais (M1/M2), substituindo a revalidação completa bienal. <a href=\"/sassmaq-4-edicao-2026-mudancas-prazo-transicao/#ciclo-auditorias\">Explicação completa</a>.</p>"
+   "pergunta": "Como conseguir o certificado SASSMAQ?",
+   "resposta": "<p>A empresa cadastra o perfil no Sistema SASSMAQ, a Abiquim analisa o perfil, o organismo credenciado envia a proposta e faz a auditoria. Depois, a Abiquim valida a documentação e o organismo emite o certificado em até 15 dias. <a href=\"#processo\">Etapas e prazos</a>.</p>"
   },
   {
    "pergunta": "Quais são os requisitos da certificação SASSMAQ?",
-   "resposta": "<p>Atender o questionário (mandatórias 100%, demais com pontuação mínima), manter indicadores com histórico (6 meses na primeira avaliação) e passar auditoria do organismo credenciado. Resumo: <a href=\"/o-que-e-sassmaq/#respostas-diretas\">respostas diretas SASSMAQ</a>.</p>"
+   "resposta": "<p>Licenças válidas nas três esferas, 100% das questões mandatórias, mínimo de 70% em indústria na primeira avaliação, indicadores trimestrais com 6 meses de histórico, frota dentro do limite de idade e auditoria aprovada. <a href=\"#requisitos\">Lista de requisitos</a>.</p>"
   },
   {
-   "pergunta": "Quais passos práticos para implementar o SASSMAQ?",
-   "resposta": "<p>Diagnóstico, implementação do sistema, evidências operacionais, pré-auditoria e avaliação oficial, depois manutenções no ciclo trienal. <a href=\"/o-que-e-sassmaq/#processo\">Processo de avaliação</a>.</p>"
+   "pergunta": "Onde encontrar o manual SASSMAQ?",
+   "resposta": "<p>O manual é publicado pela Abiquim e adquirido no portal sassmaq.org.br, na área \"Aquisição do Manual\". A 4ª edição (2026) é enviada em formato digital por e-mail. <a href=\"#manual\">Detalhes</a>.</p>"
+  },
+  {
+   "pergunta": "Quanto custa a avaliação SASSMAQ?",
+   "resposta": "<p>A auditoria não tem preço fixo: cada organismo certificador define o valor na proposta, conforme a estrutura, o número de funcionários e as filiais. Além disso, há as taxas da Abiquim publicadas no portal sassmaq.org.br desde 01/06/2026: R$ 3.540 pela análise de cadastro (paga pela transportadora não associada) e R$ 1.300 por certificado emitido (paga pelo organismo). Associadas da Abiquim são isentas.</p>"
+  },
+  {
+   "pergunta": "Qual a validade do certificado SASSMAQ?",
+   "resposta": "<p>O portal oficial informa 2 anos a contar do último dia da auditoria, regra da 3ª edição. Na 4ª edição, segundo certificadoras, o ciclo é de 3 anos: certificação, manutenções M1 (12 meses) e M2 (24 meses) e recertificação aos 36 meses. <a href=\"#prazos\">Prazos e ciclo</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são as pontuações mínimas exigidas no SASSMAQ?",
+   "resposta": "<p>Mandatórias (M): 100%. Indústria (I): 70% na primeira certificação e 85% nas recertificações. Desejáveis (D): livres na primeira e 40% nas recertificações. <a href=\"#tipos-de-questoes\">Tabela de pontuação</a>.</p>"
+  },
+  {
+   "pergunta": "Quem pode se certificar no SASSMAQ?",
+   "resposta": "<p>Prestadores logísticos de químicos nos módulos disponíveis: Rodoviário (ETC, TCP e cooperativas com frota própria e registro na ANTT), Estação de Limpeza e CDI. O transportador autônomo (TAC) não é elegível. <a href=\"#quem-pode\">Quem pode se certificar</a>.</p>"
+  },
+  {
+   "pergunta": "O que acontece se a empresa não atender a um item mandatório?",
+   "resposta": "<p>Ela tem até 90 dias para apresentar evidência. Nesse período não está certificada. Se o prazo vencer, precisa de nova avaliação. <a href=\"#prazos\">Prazos</a>.</p>"
+  },
+  {
+   "pergunta": "Quanto tempo de indicadores é preciso ter antes da avaliação?",
+   "resposta": "<p>Indicadores trimestrais com no mínimo 6 meses de histórico na primeira avaliação e 12 meses nas reavaliações. <a href=\"#requisitos\">Requisitos</a>.</p>"
+  },
+  {
+   "pergunta": "O que muda se a empresa mudar de endereço ou de escopo?",
+   "resposta": "<p>Mudança de endereço exige nova avaliação. Mudança de escopo exige reavaliação completa. Extensão de escopo verifica só os quesitos novos. <a href=\"#prazos\">Escopo e endereço</a>.</p>"
+  },
+  {
+   "pergunta": "Filiais e pontos de apoio precisam de certificado próprio?",
+   "resposta": "<p>Matriz e filial são avaliadas e certificadas. A base ou ponto de apoio entra na avaliação documental da matriz ou filial. Área com estoque, transbordo ou carreta carregada não é ponto de apoio. <a href=\"#unidades\">Unidades avaliáveis</a>.</p>"
+  },
+  {
+   "pergunta": "O que muda com a 4ª edição do SASSMAQ?",
+   "resposta": "<p>Lançada em 11/09/2026, inclui ESG, segurança de processos e proteção empresarial. Até 11/03/2027, a auditoria pode usar a 3ª ou a 4ª edição; depois, só a 4ª. Certificado da 3ª edição vale até o vencimento. <a href=\"/sassmaq-4-edicao-2026-mudancas-prazo-transicao/\">Mudanças e prazo</a>.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre SASSMAQ e ISO 9001?",
+   "resposta": "<p>O SASSMAQ usa questionário da indústria química, com pontuação mínima e validação da Abiquim, e vale só para prestadores logísticos de químicos. A ISO 9001 tem requisitos genéricos para qualquer setor. Dá para usar a mesma base de evidências. <a href=\"#diferenca-iso\">Diferenças</a>.</p>"
   }
+ ],
+ "published_at": "2021-06-09T16:02:41+00:00",
+ "tags": [
+  "SASSMAQ",
+  "transporte de produtos químicos",
+  "Abiquim",
+  "certificação",
+  "transportadora",
+  "logística"
  ]
 }
