@@ -1,44 +1,75 @@
 {
  "title": "HACCP: o que é, significado, os 7 princípios e como funciona",
+ "tldr": "HACCP significa Hazard Analysis and Critical Control Points; em português, APPCC: Análise de Perigos e Pontos Críticos de Controle. É o método que identifica os perigos capazes de tornar um alimento inseguro e define onde, no processo, o controle é indispensável, em vez de confiar na análise do produto pronto. Nasceu nos anos 1960 do trabalho entre Pillsbury, NASA e o exército americano, e foi consolidado pelo Codex Alimentarius em 7 princípios e 12 etapas. Não é uma norma ISO. Existe certificação HACCP de terceira parte, feita por organismos certificadores com base no Codex e acreditada ou não conforme o organismo. Ela não está entre os esquemas reconhecidos pelo GFSI que redes e indústrias pedem, como a FSSC 22000, que incorpora o HACCP num sistema maior. O método também não se sustenta sem os programas de pré-requisitos, e planta com muitos PCCs costuma ter BPF frágil.",
  "seo_title": "HACCP: o que é, significado e os 7 princípios (APPCC)",
- "seo_description": "HACCP significa Hazard Analysis and Critical Control Points — em português, APPCC. O que é o sistema, os 7 princípios e as 12 etapas do Codex, quem forma a equipe, como decidir o que é PCC e se existe certificação HACCP no Brasil.",
- "tldr": "HACCP significa Hazard Analysis and Critical Control Points — em português, APPCC: Análise de Perigos e Pontos Críticos de Controle. É o método que identifica os perigos capazes de tornar um alimento inseguro e define onde, no processo, o controle é indispensável — em vez de confiar na análise do produto pronto. Nasceu nos anos 1960 do trabalho entre Pillsbury, NASA e o exército americano, e foi consolidado pelo Codex Alimentarius em 7 princípios e 12 etapas. Não é uma norma ISO nem um certificado: o que grandes compradores pedem é uma certificação reconhecida pelo GFSI, como a FSSC 22000, que incorpora o HACCP num sistema maior. Ele também não se sustenta sem os programas de pré-requisitos — planta com muitos PCCs costuma ter BPF frágil, não rigor.",
+ "seo_description": "HACCP (APPCC) é o método que identifica perigos e define os pontos críticos de controle dos alimentos. Veja os 7 princípios com exemplos e quem precisa.",
  "faq": [
   {
    "pergunta": "O que significa HACCP?",
-   "resposta": "<p><em>Hazard Analysis and Critical Control Points</em> — em português, <strong>APPCC: Análise de Perigos e Pontos Críticos de Controle</strong>. É um método preventivo: em vez de testar o produto pronto, mapeia-se o processo, identificam-se os perigos razoavelmente esperados e controla-se nas etapas em que o controle é essencial.</p>"
+   "resposta": "<p><em>Hazard Analysis and Critical Control Points</em>; em português, <strong>APPCC: Análise de Perigos e Pontos Críticos de Controle</strong>. É um método preventivo: em vez de testar o produto pronto, mapeia-se o processo, identificam-se os perigos razoavelmente esperados e controla-se nas etapas em que o controle é essencial.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre HACCP e APPCC?",
+   "resposta": "<p>Nenhuma no conteúdo. HACCP é a sigla em inglês (<em>Hazard Analysis and Critical Control Points</em>) e APPCC é a tradução usada no Brasil (Análise de Perigos e Pontos Críticos de Controle). Os dois nomes se referem ao mesmo método do Codex Alimentarius, com os mesmos 7 princípios e 12 etapas.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre HACCP e BPF?",
+   "resposta": "<p>As <strong>BPF</strong> (boas práticas de fabricação) são as condições básicas de higiene, infraestrutura, pessoal, pragas e água que valem para toda a operação. O <strong>HACCP</strong> parte dessa base e analisa os perigos de cada produto e processo para definir onde o controle é crítico. Sem BPF o plano HACCP não se sustenta, e com BPF frágil o plano tende a ter PCCs demais. Veja <a href=\"/introducao-as-boas-praticas-de-fabricacao-bpf/\">boas práticas de fabricação</a>.</p>"
   },
   {
    "pergunta": "Quais são os 7 princípios do HACCP?",
-   "resposta": "<p>1) conduzir a análise de perigos; 2) determinar os pontos críticos de controle; 3) estabelecer limites críticos; 4) estabelecer o monitoramento; 5) estabelecer as ações corretivas; 6) estabelecer os procedimentos de verificação; 7) estabelecer documentação e registros. No Codex Alimentarius, esses princípios são aplicados dentro de 12 etapas — as cinco primeiras, preparatórias, são onde a maioria dos planos nasce errada.</p>"
+   "resposta": "<p>1) conduzir a análise de perigos; 2) determinar os pontos críticos de controle; 3) estabelecer limites críticos; 4) estabelecer o monitoramento; 5) estabelecer as ações corretivas; 6) estabelecer os procedimentos de verificação; 7) estabelecer documentação e registros. No Codex Alimentarius, esses princípios são aplicados dentro de 12 etapas. As cinco primeiras, preparatórias, são onde muitos planos nascem errados.</p>"
   },
   {
    "pergunta": "Qual a diferença entre PCC e oPRP?",
-   "resposta": "<p>O <strong>PCC</strong> é a etapa em que o controle é essencial e existe um <strong>limite crítico mensurável</strong>, com monitoramento capaz de detectar a perda de controle a tempo de agir sobre o produto. O <strong>oPRP</strong> também controla um perigo significativo identificado na análise, mas sem esse limite que separe seguro de inseguro em tempo real — é monitorado e tem ação definida quando falha. Já o <strong>PPR</strong> é a condição básica do ambiente, não dirigida a um perigo específico.</p>"
+   "resposta": "<p>O <strong>PCC</strong> é a etapa em que o controle é essencial e existe um <strong>limite crítico mensurável</strong>, com monitoramento capaz de detectar a perda de controle a tempo de agir sobre o produto. O <strong>oPRP</strong> também controla um perigo significativo identificado na análise, mas sem esse limite que separe seguro de inseguro em tempo real. Ele é monitorado e tem ação definida quando falha. Já o <strong>PPR</strong> é a condição básica do ambiente, não dirigida a um perigo específico.</p>"
   },
   {
    "pergunta": "O que é o sistema HACCP?",
-   "resposta": "<p>É o conjunto em funcionamento: os programas de pré-requisitos, a análise de perigos, os controles operando nas linhas, os registros que eles geram e a verificação que confirma que tudo isso funciona. Não confunda com o <strong>plano HACCP</strong>, que é o documento descrevendo esse sistema para um produto ou família de produtos — empresa com linhas muito diferentes costuma ter mais de um plano. O auditor avalia o sistema; o plano é só a descrição dele.</p>"
+   "resposta": "<p>É o conjunto em funcionamento: os programas de pré-requisitos, a análise de perigos, os controles operando nas linhas, os registros que eles geram e a verificação que confirma que tudo isso funciona. Não confunda com o <strong>plano HACCP</strong>, que é o documento descrevendo esse sistema para um produto ou família de produtos. Empresa com linhas muito diferentes costuma ter mais de um plano. O auditor avalia o sistema; o plano é a descrição dele.</p>"
   },
   {
    "pergunta": "Existe uma norma HACCP?",
-   "resposta": "<p>Não no sentido de norma certificável. A referência internacional é o documento de Princípios Gerais de Higiene dos Alimentos do <strong>Codex Alimentarius</strong> (CXC 1-1969), cujo anexo descreve o sistema HACCP — um texto de recomendação, adotado pelas legislações nacionais. Quando alguém fala em \"norma HACCP\", em geral está se referindo a esse documento, à exigência legal do seu segmento ou à cláusula 8 da ISO 22000, que incorpora os princípios do método.</p>"
+   "resposta": "<p>Não no sentido de norma ISO. A referência internacional é o documento de Princípios Gerais de Higiene dos Alimentos do <strong>Codex Alimentarius</strong> (CXC 1-1969), que descreve o sistema HACCP. É um texto de recomendação que serve de base para legislações nacionais. Quando alguém fala em \"norma HACCP\", em geral está se referindo a esse documento, à exigência legal do seu segmento ou à cláusula 8 da ISO 22000, que incorpora os princípios do método.</p>"
   },
   {
    "pergunta": "Quem faz parte da equipe HACCP?",
-   "resposta": "<p>Uma equipe multidisciplinar — produção, qualidade, manutenção e quem opera o processo —, com competência registrada e um coordenador designado; na ISO 22000, o líder da equipe de segurança de alimentos é figura exigida nominalmente. Time só de qualidade escreve um plano que descreve a fábrica que deveria existir. O Codex admite apoio externo quando falta conhecimento na casa, mas a responsabilidade pelo plano continua sendo da empresa.</p>"
+   "resposta": "<p>Uma equipe multidisciplinar (produção, qualidade, manutenção e quem opera o processo), com competência registrada e um coordenador designado; na ISO 22000, o líder da equipe de segurança de alimentos é figura exigida nominalmente. Time só de qualidade escreve um plano que descreve a fábrica que deveria existir. O Codex admite apoio externo quando falta conhecimento na casa, mas a responsabilidade pelo plano continua sendo da empresa.</p>"
   },
   {
    "pergunta": "HACCP é obrigatório no Brasil?",
    "resposta": "<p>Depende do segmento. O APPCC está na regulamentação sanitária brasileira desde a Portaria MS nº 1.428/1993, e para produtos de origem animal sob inspeção federal a exigência foi detalhada pela Portaria MAPA nº 46/1998; outros segmentos têm regras próprias. Como esse conjunto muda e varia por produto e órgão competente, confirme a norma vigente do seu segmento antes de desenhar o plano.</p>"
   },
   {
+   "pergunta": "HACCP é obrigatório para restaurante?",
+   "resposta": "<p>Para restaurantes e serviços de alimentação, o que a Anvisa exige são as <strong>boas práticas</strong>, com manual e procedimentos. O APPCC aparece em normas oficiais para alguns segmentos, e por isso vale conferir a regra vigente do seu tipo de serviço com a vigilância sanitária local. Além da lei, o cliente pode exigir. Contratantes de refeição coletiva e redes costumam pedir o plano HACCP em contrato ou auditoria.</p>"
+  },
+  {
    "pergunta": "Existe certificado HACCP?",
-   "resposta": "<p>HACCP é um método, não uma norma de sistema de gestão — embora existam esquemas de certificação de sistemas HACCP no mercado. O que grandes compradores costumam exigir é uma certificação reconhecida pelo GFSI, como a FSSC 22000, que incorpora o HACCP dentro de um sistema de gestão completo, com pré-requisitos setoriais e requisitos adicionais.</p>"
+   "resposta": "<p>Existe. É uma certificação de terceira parte em que um organismo certificador audita o plano com base no Codex Alimentarius (CXC 1-1969). Algumas são acreditadas e outras não; a BSI, por exemplo, declara que a sua não é acreditada. Certificados HACCP baseados só no Codex não estão entre os esquemas reconhecidos pelo GFSI que redes e indústrias pedem, como FSSC 22000, BRCGS, IFS e SQF. Antes de contratar, confira se o certificado é acreditado e se o seu cliente o aceita.</p>"
+  },
+  {
+   "pergunta": "Quem emite o certificado HACCP?",
+   "resposta": "<p>Um <strong>organismo certificador</strong>, que audita o sistema da empresa e emite o certificado. A consultoria orienta a empresa, mas não certifica. Pergunte ao organismo se a certificação HACCP dele é acreditada e por qual acreditador, e confirme com o seu cliente se ele aceita esse certificado.</p>"
+  },
+  {
+   "pergunta": "O HACCP é reconhecido pelo GFSI?",
+   "resposta": "<p>O método HACCP faz parte dos esquemas reconhecidos pelo GFSI, mas o certificado HACCP baseado só no Codex não é um desses esquemas. Quem precisa de reconhecimento GFSI busca uma certificação como a <a href=\"/fssc-22000/\">FSSC 22000</a>, BRCGS, IFS ou SQF, que incorporam o HACCP num sistema maior.</p>"
   },
   {
    "pergunta": "Quantos PCCs um processo deve ter?",
-   "resposta": "<p>Não há número certo — há um sinal de alerta. Plano com muitos PCCs quase sempre indica programas de pré-requisitos frágeis, que estão sendo compensados dentro do plano HACCP. O caminho é fortalecer BPF, higienização, controle de pragas e manutenção, e deixar como ponto crítico apenas aquilo em que o controle é realmente essencial e mensurável.</p>"
+   "resposta": "<p>Não há número certo, mas o excesso é sinal de alerta. Plano com muitos PCCs quase sempre indica programas de pré-requisitos frágeis, que estão sendo compensados dentro do plano HACCP. O caminho é fortalecer BPF, higienização, controle de pragas e manutenção, e deixar como ponto crítico apenas aquilo em que o controle é realmente essencial e mensurável.</p>"
   }
+ ],
+ "published_at": "2018-05-09T10:24:48+00:00",
+ "tags": [
+  "segurança de alimentos",
+  "HACCP",
+  "APPCC",
+  "análise de perigos",
+  "BPF",
+  "ISO 22000",
+  "FSSC 22000",
+  "legislação sanitária"
  ]
 }

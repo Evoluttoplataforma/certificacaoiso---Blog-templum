@@ -1,15 +1,34 @@
-<p><strong>HACCP é a sigla de <em>Hazard Analysis and Critical Control Points</em>. O significado, em português, é Análise de Perigos e Pontos Críticos de Controle — daí a sigla APPCC, usada no Brasil.</strong> É um método para identificar os perigos que podem tornar um alimento inseguro e definir onde, no processo, o controle é indispensável para evitá-los.</p>
-<p>A ideia por trás dele é simples e mudou a indústria: em vez de testar o produto pronto e torcer para a amostra representar o lote, controla-se o <em>processo</em>, no ponto e no momento em que o perigo pode ser eliminado ou reduzido. Análise de produto final continua existindo — como verificação, não como controle.</p>
+<style>.banner-sgsa{position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px}.banner-sgsa>div{min-width:0}.banner-sgsa img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none}.banner-sgsa strong{display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px}.banner-sgsa p{font-size:14.5px;color:var(--text-mid);margin:0 0 14px}.banner-sgsa a.btn{text-decoration:none}.banner-sgsa a.btn::after{content:"";position:absolute;inset:0}@media(max-width:560px){.banner-sgsa{flex-direction:column;align-items:flex-start}}</style>
+<p><strong>HACCP (APPCC, em português) é o método de segurança dos alimentos que identifica os perigos de cada etapa do processo e define os pontos em que o controle é indispensável.</strong> O objetivo é que o alimento chegue seguro ao consumidor. A sigla vem de <em>Hazard Analysis and Critical Control Points</em>, que significa Análise de Perigos e Pontos Críticos de Controle. Traduzida, ela vira APPCC, o nome usado no Brasil.</p>
+<p>A ideia por trás dele é simples e mudou a indústria. Em vez de testar o produto pronto e torcer para a amostra representar o lote, controla-se o <em>processo</em>. O controle fica no ponto e no momento em que o perigo pode ser eliminado ou reduzido. A análise de produto final continua existindo, como verificação, e deixa de ser o controle principal.</p>
+
+<div class="post-portas">
+  <a href="#respostas-rapidas"><strong>Respostas rápidas</strong><span>Significado, princípios, certificado</span></a>
+  <a href="#para-que-serve"><strong>Quem precisa</strong><span>Indústria, restaurante, fornecedor</span></a>
+  <a href="/iso-22000/"><strong>ISO 22000</strong><span>O sistema de gestão completo</span></a>
+  <a href="/fssc-22000/"><strong>FSSC 22000</strong><span>O certificado que as redes pedem</span></a>
+</div>
+
+<h2 id="respostas-rapidas">Respostas rápidas sobre HACCP (APPCC)</h2>
+<ul>
+<li><strong>O que significa HACCP?</strong> <em>Hazard Analysis and Critical Control Points</em>, ou APPCC: Análise de Perigos e Pontos Críticos de Controle. <a href="#o-que-e">Origem e conceito</a>.</li>
+<li><strong>Quais são os 7 princípios?</strong> Análise de perigos, PCCs, limites críticos, monitoramento, ações corretivas, verificação e registros. <a href="#principios">Tabela com exemplo prático</a>.</li>
+<li><strong>Existe certificado HACCP?</strong> Existe. Organismos certificadores auditam o plano com base no Codex Alimentarius. Esse certificado, porém, não está entre os esquemas reconhecidos pelo GFSI que redes e indústrias costumam pedir. <a href="#norma">Norma e certificação</a>.</li>
+<li><strong>HACCP, ISO 22000 ou FSSC 22000?</strong> O HACCP é o método; a ISO 22000 é o sistema de gestão que o incorpora; a FSSC 22000 soma pré-requisitos e requisitos adicionais e é reconhecida pelo GFSI. <a href="#normas">Comparação em tabela</a>.</li>
+<li><strong>Quem precisa?</strong> Indústrias de alimentos, serviços de alimentação e fornecedores de redes, conforme a legislação do segmento e a exigência do cliente. <a href="#para-que-serve">Para que serve e quem precisa</a>.</li>
+</ul>
+
 <p><strong>Neste artigo:</strong></p>
 <ul>
 <li><a href="#o-que-e">O que é o HACCP (APPCC)</a></li>
+<li><a href="#para-que-serve">Para que serve e quem precisa</a></li>
 <li><a href="#pre">O que precisa existir antes: os pré-requisitos</a></li>
 <li><a href="#sistema">Sistema, plano e equipe HACCP: o que é cada um</a></li>
-<li><a href="#principios">Os 7 princípios</a></li>
+<li><a href="#principios">Os 7 princípios, com exemplo prático</a></li>
 <li><a href="#etapas">As 12 etapas de aplicação</a></li>
 <li><a href="#pcc">Como decidir o que é PCC (e o que não é)</a></li>
 <li><a href="#limites">Limites críticos, monitoramento e ação corretiva</a></li>
-<li><a href="#norma">Existe uma norma HACCP? E certificação no Brasil?</a></li>
+<li><a href="#norma">Existe uma norma HACCP? E certificação?</a></li>
 <li><a href="#normas">HACCP, ISO 22000 e FSSC 22000</a></li>
 <li><a href="#brasil">O HACCP na regulamentação brasileira</a></li>
 <li><a href="#erros">Os erros que mais aparecem na auditoria</a></li>
@@ -17,45 +36,59 @@
 </ul>
 
 <h2 id="o-que-e">O que é o HACCP (APPCC)</h2>
-<p>O método nasceu nos anos 1960, do trabalho conjunto entre a Pillsbury, a NASA e laboratórios do exército americano, diante de um problema sem margem para erro: garantir que a comida levada ao espaço não adoecesse ninguém. Testar amostras não bastava, porque a amostragem só encontra o que já aconteceu. A solução foi mapear o processo, prever onde o perigo pode entrar e controlar exatamente ali.</p>
-<p>Décadas depois, o <strong>Codex Alimentarius</strong> — programa conjunto da FAO e da OMS — consolidou o método em sete princípios e doze etapas, no documento de <em>Princípios Gerais de Higiene dos Alimentos</em> (CXC 1-1969), cujo anexo descreve o sistema HACCP. É essa a referência usada no mundo inteiro, e a base do que a <a href="/iso-22000/">ISO 22000</a> exige.</p>
-<p>Os perigos que o HACCP trata são de quatro naturezas: <strong>biológicos</strong> (patógenos como <em>Salmonella</em>, <em>Listeria</em>, <em>E. coli</em>), <strong>químicos</strong> (resíduos de agrotóxico e de produto de limpeza, micotoxinas, migração de embalagem), <strong>físicos</strong> (metal, vidro, plástico rígido, osso) e <strong>alergênicos</strong>, que hoje são tratados como categoria própria pela forma como contaminam — por contato cruzado e por erro de rótulo.</p>
+<p>O método nasceu nos anos 1960, do trabalho conjunto entre a Pillsbury, a NASA e laboratórios do exército americano. O desafio não tinha margem para erro, porque a comida levada ao espaço não podia adoecer ninguém. Testar amostras não bastava, porque a amostragem só encontra o que já aconteceu. A solução foi mapear o processo, prever onde o perigo pode entrar e controlar exatamente ali.</p>
+<p>Décadas depois, o <strong>Codex Alimentarius</strong>, programa conjunto da FAO e da OMS, consolidou o método em sete princípios e doze etapas. O texto de referência é o documento de <em>Princípios Gerais de Higiene dos Alimentos</em> (CXC 1-1969), que descreve o sistema HACCP. É essa a referência usada no mundo inteiro, e a base do que a <a href="/iso-22000/">ISO 22000</a> exige.</p>
+<p>Os perigos que o HACCP trata são de quatro naturezas: <strong>biológicos</strong> (patógenos como <em>Salmonella</em>, <em>Listeria</em>, <em>E. coli</em>), <strong>químicos</strong> (resíduos de agrotóxico e de produto de limpeza, micotoxinas, migração de embalagem), <strong>físicos</strong> (metal, vidro, plástico rígido, osso) e <strong>alergênicos</strong>. Os alergênicos hoje são tratados como categoria própria porque contaminam de outro jeito, por contato cruzado e por erro de rótulo.</p>
+
+<h2 id="para-que-serve">Para que serve e quem precisa do HACCP</h2>
+<p>O HACCP serve para tirar a segurança do alimento do acaso. Com ele, a empresa sabe quais perigos podem aparecer em cada etapa, onde está o controle que impede o problema, quem mede, com que frequência e o que fazer quando o resultado sai do limite. Na prática, isso reduz recolhimento de produto, reclamação de cliente e surpresa na fiscalização.</p>
+<ul>
+<li><strong>Indústria de alimentos e bebidas.</strong> É onde o método nasceu e onde ele é cobrado com mais rigor, pela legislação de alguns segmentos e pelos clientes;</li>
+<li><strong>Restaurantes e cozinhas industriais.</strong> Para serviços de alimentação, a base legal são as boas práticas exigidas pela Anvisa. O raciocínio do HACCP ajuda a definir os controles das etapas críticas, como cocção, resfriamento e manutenção a quente. Muitos contratantes de refeição coletiva pedem o plano;</li>
+<li><strong>Fornecedores de redes e de grandes indústrias.</strong> Quem vende para varejo, atacado ou multinacional costuma ter de mostrar o plano HACCP em auditoria de cliente e, muitas vezes, uma certificação reconhecida pelo GFSI, como a <a href="/fssc-22000/">FSSC 22000</a>;</li>
+<li><strong>Embalagens, transporte e armazenagem.</strong> Empresas da cadeia que não fabricam alimento também analisam perigos, porque o cliente delas é cobrado por isso.</li>
+</ul>
+<p>Se a sua empresa está entre esses casos, o ponto de partida são os pré-requisitos, descritos a seguir.</p>
 
 <h2 id="pre">O que precisa existir antes: os pré-requisitos</h2>
-<p>Este é o ponto que mais atrasa projeto: <strong>o HACCP não se sustenta sem os programas de pré-requisitos</strong>. Boas práticas de fabricação, higienização, controle de pragas, potabilidade da água, manutenção, layout e fluxo, higiene pessoal, controle de fornecedores e rastreabilidade formam a base sobre a qual o plano se apoia.</p>
-<p>Sem essa base, o plano HACCP vira uma tentativa de controlar em dois ou três pontos o que a operação inteira está gerando. Na prática, é o que produz plantas com dez PCCs — quase sempre sinal de pré-requisito frágil, não de rigor. O ponto de partida está em <a href="/introducao-as-boas-praticas-de-fabricacao-bpf/">boas práticas de fabricação (BPF)</a> e em <a href="/higiene-na-industria-dos-alimentos/">higiene na indústria de alimentos</a>.</p>
+<p><strong>O HACCP não se sustenta sem os programas de pré-requisitos</strong>, e é esse ponto que costuma atrasar o projeto. Boas práticas de fabricação, higienização, controle de pragas, potabilidade da água, manutenção, layout e fluxo, higiene pessoal, controle de fornecedores e rastreabilidade formam a base sobre a qual o plano se apoia.</p>
+<p>Sem essa base, o plano HACCP vira uma tentativa de controlar em dois ou três pontos o que a operação inteira está gerando. Na prática, é daí que saem plantas com dez PCCs. Tantos pontos críticos quase sempre indicam pré-requisito frágil, e raramente rigor. O ponto de partida está em <a href="/introducao-as-boas-praticas-de-fabricacao-bpf/">boas práticas de fabricação (BPF)</a> e em <a href="/higiene-na-industria-dos-alimentos/">higiene na indústria de alimentos</a>.</p>
 
 <h2 id="sistema">Sistema, plano e equipe HACCP: o que é cada um</h2>
-<p>Três termos que aparecem como sinônimos e não são — e a confusão entre eles atrapalha auditoria e conversa com cliente.</p>
+<p>Três termos aparecem como sinônimos, mas têm sentidos diferentes, e a confusão entre eles atrapalha auditoria e conversa com cliente.</p>
 <ul>
-<li><strong>Sistema HACCP</strong> é o conjunto em funcionamento: os pré-requisitos, a análise de perigos, os controles operando nas linhas, os registros que eles geram e a verificação que confirma que tudo isso funciona. É o sistema que o auditor avalia — não o documento;</li>
+<li><strong>Sistema HACCP</strong> é o conjunto em funcionamento: os pré-requisitos, a análise de perigos, os controles operando nas linhas, os registros que eles geram e a verificação que confirma que tudo isso funciona. O auditor avalia o sistema, e o documento é só uma parte dele;</li>
 <li><strong>Plano HACCP</strong> é o documento que descreve o sistema para um produto ou família de produtos: perigos identificados, PCCs, limites críticos, monitoramento, ações corretivas, verificação e registros. Empresa com linhas muito diferentes costuma ter mais de um plano;</li>
-<li><strong>Equipe HACCP</strong> é quem faz. A primeira das doze etapas do Codex, e a que mais decide a qualidade do resultado.</li>
+<li><strong>Equipe HACCP</strong> é quem faz. Formá-la é a primeira das doze etapas do Codex e a que mais decide a qualidade do resultado.</li>
 </ul>
 <h3>A equipe HACCP</h3>
-<p>Ela precisa ser <strong>multidisciplinar</strong> — produção, qualidade, manutenção, e quem opera de fato o processo. Um time só de qualidade escreve um plano que descreve a fábrica que deveria existir; o operador é quem sabe onde a linha realmente para, o que se retrabalha e por onde o produto volta.</p>
-<p>Três exigências práticas: a equipe precisa ter <strong>competência registrada</strong> (formação, experiência ou treinamento em HACCP), precisa ter um <strong>coordenador designado</strong> — na ISO 22000, o líder da equipe de segurança de alimentos é figura exigida nominalmente — e precisa <strong>se reunir de verdade</strong>, com registro, quando muda produto, equipamento, fornecedor ou legislação. Equipe formada em ata e nunca mais reunida é achado de auditoria, e dos mais comuns.</p>
-<p>Quando não há conhecimento suficiente na casa, o Codex admite apoio externo — o que não transfere a responsabilidade: o plano continua sendo da empresa, e é a equipe dela que responde por ele na auditoria.</p>
+<p>Ela precisa ser <strong>multidisciplinar</strong>: produção, qualidade, manutenção e quem opera de fato o processo. Um time só de qualidade escreve um plano que descreve a fábrica que deveria existir. O operador é quem sabe onde a linha realmente para, o que se retrabalha e por onde o produto volta.</p>
+<p>Há três exigências práticas. A equipe precisa ter <strong>competência registrada</strong> (formação, experiência ou treinamento em HACCP). Precisa ter um <strong>coordenador designado</strong>; na ISO 22000, o líder da equipe de segurança de alimentos é figura exigida nominalmente. E precisa <strong>se reunir de verdade</strong>, com registro, quando muda produto, equipamento, fornecedor ou legislação. Equipe formada em ata e nunca mais reunida está entre os achados de auditoria mais comuns.</p>
+<p>Quando não há conhecimento suficiente na casa, o Codex admite apoio externo. Esse apoio não transfere a responsabilidade. O plano continua sendo da empresa, e é a equipe dela que responde por ele na auditoria.</p>
 
-<h2 id="principios">Os 7 princípios</h2>
-<ol>
-<li><strong>Conduzir a análise de perigos</strong> — identificar os perigos razoavelmente esperados em cada etapa e avaliar quais são significativos, cruzando severidade e probabilidade;</li>
-<li><strong>Determinar os pontos críticos de controle (PCC)</strong> — as etapas em que o controle é essencial;</li>
-<li><strong>Estabelecer limites críticos</strong> — o valor mensurável que separa o seguro do inseguro;</li>
-<li><strong>Estabelecer o monitoramento</strong> — o que se mede, com que frequência, por quem e com qual instrumento;</li>
-<li><strong>Estabelecer as ações corretivas</strong> — o que fazer com o processo e com o produto quando o limite é violado;</li>
-<li><strong>Estabelecer os procedimentos de verificação</strong> — como comprovar que o plano funciona;</li>
-<li><strong>Estabelecer documentação e registros</strong> — a prova de que tudo isso aconteceu.</li>
-</ol>
+<h2 id="principios">Os 7 princípios do HACCP, com exemplo prático</h2>
+<p>A tabela usa um exemplo ilustrativo: frango cozido numa cozinha industrial. Os valores de temperatura e tempo de cada empresa saem do próprio plano, com base na legislação aplicável ou em validação.</p>
+<table>
+<thead><tr><th>Princípio</th><th>O que pede</th><th>Exemplo prático</th></tr></thead>
+<tbody>
+<tr><td><strong>1. Conduzir a análise de perigos</strong></td><td>Identificar os perigos razoavelmente esperados em cada etapa e avaliar quais são significativos, cruzando severidade e probabilidade.</td><td>Ex.: <em>Salmonella</em> no frango cru é um perigo biológico significativo.</td></tr>
+<tr><td><strong>2. Determinar os pontos críticos de controle (PCC)</strong></td><td>Apontar as etapas em que o controle é essencial.</td><td>Ex.: o cozimento é PCC, porque nenhuma etapa seguinte elimina o patógeno.</td></tr>
+<tr><td><strong>3. Estabelecer limites críticos</strong></td><td>Definir o valor mensurável que separa o seguro do inseguro.</td><td>Ex.: temperatura mínima no centro da peça e tempo de permanência, com os valores definidos no plano e a justificativa técnica guardada.</td></tr>
+<tr><td><strong>4. Estabelecer o monitoramento</strong></td><td>Dizer o que se mede, com que frequência, por quem e com qual instrumento.</td><td>Ex.: o cozinheiro mede com termômetro calibrado a peça mais grossa de cada fornada e anota na planilha.</td></tr>
+<tr><td><strong>5. Estabelecer as ações corretivas</strong></td><td>Definir o que fazer com o processo e com o produto quando o limite é violado.</td><td>Ex.: prolongar o cozimento e medir de novo; o produto da fornada que não atingiu o limite fica separado até avaliação.</td></tr>
+<tr><td><strong>6. Estabelecer a verificação</strong></td><td>Comprovar que o plano funciona.</td><td>Ex.: a nutricionista revisa as planilhas diariamente, o termômetro tem calibração em dia e há análise microbiológica periódica.</td></tr>
+<tr><td><strong>7. Estabelecer documentação e registros</strong></td><td>Guardar a prova de que tudo isso aconteceu.</td><td>Ex.: planilha de temperatura, certificado de calibração e registro das ações corretivas.</td></tr>
+</tbody>
+</table>
 
 <h2 id="etapas">As 12 etapas de aplicação</h2>
-<p>Os sete princípios entram nas doze etapas do Codex. As cinco primeiras são preparatórias e é onde os planos costumam nascer errados:</p>
+<p>Os sete princípios entram nas doze etapas do Codex. As cinco primeiras são preparatórias, e é nelas que os planos costumam nascer errados:</p>
 <ol>
 <li><strong>Formar a equipe HACCP</strong>, multidisciplinar: produção, qualidade, manutenção, e quem realmente conhece o processo;</li>
 <li><strong>Descrever o produto</strong>: composição, atividade de água, pH, tratamento térmico, embalagem, condições de conservação, prazo de validade;</li>
-<li><strong>Identificar o uso pretendido</strong> e o consumidor — produto destinado a grupo vulnerável muda o nível aceitável de perigo;</li>
+<li><strong>Identificar o uso pretendido</strong> e o consumidor. Produto destinado a grupo vulnerável muda o nível aceitável de perigo;</li>
 <li><strong>Elaborar o fluxograma</strong> do processo, etapa por etapa, incluindo retrabalho, recirculação e insumos que entram no meio;</li>
-<li><strong>Verificar o fluxograma no local</strong>, com a linha rodando. Fluxograma nunca conferido em campo é o erro mais comum e o mais caro;</li>
+<li><strong>Verificar o fluxograma no local</strong>, com a linha rodando. Fluxograma nunca conferido em campo está entre os erros mais comuns e mais caros;</li>
 <li><strong>Listar os perigos e as medidas de controle</strong> (princípio 1);</li>
 <li><strong>Determinar os PCCs</strong> (princípio 2);</li>
 <li><strong>Estabelecer limites críticos</strong> (princípio 3);</li>
@@ -70,34 +103,47 @@
 <p>A pergunta que define um PCC é: <em>se o controle falhar nesta etapa, existe alguma etapa posterior capaz de eliminar ou reduzir o perigo a nível aceitável?</em> Se não existe, e o controle ali é essencial, você tem um ponto crítico de controle. É essa lógica que a árvore decisória do Codex organiza.</p>
 <p>Na ISO 22000 e na <a href="/fssc-22000/">FSSC 22000</a> a classificação tem três níveis, e confundi-los é achado de auditoria:</p>
 <ul>
-<li><strong>PPR</strong> — condição básica do ambiente, não dirigida a um perigo específico;</li>
-<li><strong>oPRP</strong> — medida de controle de um perigo significativo, monitorada, mas sem um limite crítico que separe seguro de inseguro em tempo real;</li>
-<li><strong>PCC</strong> — controle essencial, com limite crítico mensurável e monitoramento capaz de detectar a perda de controle a tempo de agir sobre o produto.</li>
+<li><strong>PPR</strong>: condição básica do ambiente, não dirigida a um perigo específico;</li>
+<li><strong>oPRP</strong>: medida de controle de um perigo significativo, monitorada, mas sem um limite crítico que separe seguro de inseguro em tempo real;</li>
+<li><strong>PCC</strong>: controle essencial, com limite crítico mensurável e monitoramento capaz de detectar a perda de controle a tempo de agir sobre o produto.</li>
 </ul>
-<p>Dois sinais de plano mal calibrado: <strong>PCC demais</strong>, que costuma indicar pré-requisitos frágeis sendo compensados no plano; e <strong>PCC por tradição</strong> — o detector de metais marcado como crítico porque sempre foi, sem que a análise de perigos justifique.</p>
+<p>Dois sinais de plano mal calibrado: <strong>PCC demais</strong>, que costuma indicar pré-requisitos frágeis sendo compensados no plano; e <strong>PCC por tradição</strong>, como o detector de metais marcado como crítico porque sempre foi, sem que a análise de perigos justifique.</p>
+
+<div class="banner-sgsa" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Seu cliente pediu mais que o plano HACCP?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">A Templum conduz a preparação para a FSSC 22000, com o HACCP dentro do sistema. Conte o seu cenário e peça uma proposta.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=haccp-o-que-e&amp;utm_term=meio&amp;norma=FSSC%2022000" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="fssc-22000" style="text-decoration:none;">Pedir proposta <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
 
 <h2 id="limites">Limites críticos, monitoramento e ação corretiva</h2>
-<p><strong>Limite crítico</strong> é valor, não adjetivo. "Temperatura adequada" não é limite; "≥ 72 °C por 15 segundos" é. Ele precisa ser mensurável em tempo real e ter base — legislação, literatura científica, validação própria ou desafio microbiológico. Guardar essa justificativa é parte do plano: é o que o auditor pede quando pergunta "por que esse número?".</p>
-<p><strong>Monitoramento</strong> responde a quatro perguntas: o quê, como, com que frequência e quem. A frequência precisa ser suficiente para que uma falha não passe despercebida por um lote inteiro, e o instrumento precisa estar calibrado — calibração vencida invalida o registro do período.</p>
-<p><strong>Ação corretiva</strong> tem dois lados que costumam ser confundidos: o que se faz com o <em>processo</em> (retomar o controle) e o que se faz com o <em>produto</em> fabricado desde o último resultado conforme — segregar, reprocessar, destinar ou descartar, com avaliação registrada. Some a isso a <a href="/analise-de-causa-raiz-o-que-e-e-como-fazer/">análise de causa</a>, para o desvio não voltar.</p>
-<p><strong>Verificação</strong> é o que prova que o conjunto funciona: calibração, análises laboratoriais, revisão de registros por quem não os preencheu, auditoria interna, teste de rastreabilidade e simulação de recolhimento. E <strong>validação</strong>, que não é a mesma coisa, é a evidência prévia de que a medida de controle é capaz de fazer o que se espera dela.</p>
+<p><strong>Limite crítico</strong> precisa ser um valor. "Temperatura adequada" não serve como limite; "≥ 72 °C por 15 segundos" serve. Ele precisa ser mensurável em tempo real e ter base: legislação, literatura científica, validação própria ou desafio microbiológico. Guardar essa justificativa é parte do plano, e é o que o auditor pede quando pergunta "por que esse número?".</p>
+<p><strong>Monitoramento</strong> responde a quatro perguntas: o quê, como, com que frequência e quem. A frequência precisa ser suficiente para que uma falha não passe despercebida por um lote inteiro, e o instrumento precisa estar calibrado. Com a calibração vencida, a empresa precisa reavaliar os registros do período.</p>
+<p><strong>Ação corretiva</strong> tem dois lados que costumam ser confundidos: o que se faz com o <em>processo</em> (retomar o controle) e o que se faz com o <em>produto</em> fabricado desde o último resultado conforme (segregar, reprocessar, destinar ou descartar, com avaliação registrada). Some a isso a <a href="/analise-de-causa-raiz-o-que-e-e-como-fazer/">análise de causa</a>, para o desvio não voltar.</p>
+<p><strong>Verificação</strong> é o que prova que o conjunto funciona: calibração, análises laboratoriais, revisão de registros por quem não os preencheu, auditoria interna, teste de rastreabilidade e simulação de recolhimento. Já a <strong>validação</strong> é a evidência prévia de que a medida de controle é capaz de fazer o que se espera dela.</p>
 
-<h2 id="norma">Existe uma norma HACCP? E certificação no Brasil?</h2>
-<p><strong>Não existe uma "norma ISO de HACCP".</strong> A referência internacional é o documento do Codex Alimentarius citado acima — que tem status de recomendação e é adotado pelas legislações nacionais —, e não uma norma certificável como a ISO 9001 ou a ISO 22000. Quando alguém diz "norma HACCP", quase sempre está falando de uma destas três coisas: o texto do Codex, a exigência legal do seu segmento, ou a cláusula 8 da ISO 22000, que incorpora os princípios do método.</p>
-<p>Sobre <strong>certificação</strong>: existem esquemas privados que certificam sistemas HACCP isoladamente, e eles podem servir a um cliente específico. Mas o que grandes varejistas e indústrias pedem é uma certificação <strong>reconhecida pelo GFSI</strong> — <a href="/fssc-22000/">FSSC 22000</a>, BRCGS ou IFS —, e nenhuma delas é "certificação HACCP": todas incluem o HACCP dentro de um sistema maior. Antes de contratar uma auditoria, pergunte ao cliente exatamente qual certificado ele aceita; é a pergunta que evita certificar duas vezes.</p>
-<p>No Brasil, vale separar as duas coisas: <strong>ter o sistema HACCP implantado</strong> pode ser exigência legal do seu segmento, enquanto <strong>ter um certificado</strong> é exigência comercial de cliente. Uma não substitui a outra — e a fiscalização sanitária não pede certificado, pede evidência de controle.</p>
+<h2 id="norma">Existe uma norma HACCP? E certificação?</h2>
+<p><strong>Não existe uma "norma ISO de HACCP".</strong> A referência internacional é o documento do Codex Alimentarius citado acima, que tem status de recomendação e serve de base para legislações nacionais. Quando alguém diz "norma HACCP", quase sempre está falando de uma destas três coisas: o texto do Codex, a exigência legal do seu segmento, ou a cláusula 8 da ISO 22000, que incorpora os princípios do método.</p>
+<p><strong>Certificação HACCP existe.</strong> É uma certificação de terceira parte: um organismo certificador audita o plano e o sistema HACCP da empresa com base no Codex Alimentarius (CXC 1-1969). Algumas dessas certificações são acreditadas e outras não; a BSI, por exemplo, declara que a sua não é acreditada. Certificados HACCP baseados só no Codex, porém, não estão entre os esquemas reconhecidos pelo GFSI que redes e indústrias costumam pedir, como <a href="/fssc-22000/">FSSC 22000</a>, BRCGS, IFS e SQF. Esses esquemas incluem o HACCP dentro de um sistema maior.</p>
+<p>Antes de contratar, confira duas coisas: se o certificado oferecido é acreditado e se o seu cliente aceita esse certificado. É a pergunta que evita certificar duas vezes.</p>
+<p>No Brasil, vale separar as duas coisas: <strong>ter o sistema HACCP implantado</strong> pode ser exigência legal do seu segmento, enquanto <strong>ter um certificado</strong> é exigência comercial de cliente. Uma não substitui a outra. A fiscalização sanitária pede evidência de controle, e não certificado.</p>
 
 <h2 id="normas">HACCP, ISO 22000 e FSSC 22000</h2>
-<p>O HACCP é um método, não um certificado — embora existam certificações de sistemas HACCP no mercado. Nas normas de gestão, ele aparece incorporado:</p>
-<ul>
-<li>a <strong>ISO 22000</strong> traz os princípios do HACCP dentro da cláusula 8, integrados a um sistema de gestão completo, com contexto, liderança, competência, auditoria interna e melhoria;</li>
-<li>a <strong>FSSC 22000</strong> soma a isso os programas de pré-requisitos setoriais e 18 requisitos adicionais, e é reconhecida pelo GFSI — o que grandes compradores exigem. A lista está em <a href="/requisitos-fssc-22000/">requisitos da FSSC 22000</a>.</li>
-</ul>
-<p>Na prática: quem já tem plano HACCP maduro tem meio caminho andado para a ISO 22000, e um terço do caminho para a FSSC 22000.</p>
+<p>O HACCP é um método. Nas normas de gestão, ele aparece incorporado, e cada uma delas resolve uma exigência diferente:</p>
+<table>
+<thead><tr><th></th><th>HACCP (APPCC)</th><th>ISO 22000</th><th>FSSC 22000</th></tr></thead>
+<tbody>
+<tr><td><strong>O que é</strong></td><td>Método de análise de perigos e controle de pontos críticos</td><td>Norma de sistema de gestão da segurança de alimentos</td><td>Esquema de certificação: ISO 22000 + pré-requisitos do setor + requisitos adicionais</td></tr>
+<tr><td><strong>Referência</strong></td><td>Codex Alimentarius (CXC 1-1969)</td><td>ISO 22000:2018, com a Emenda 1:2024</td><td>Documentos da Foundation FSSC (Versão 7 publicada em 2026)</td></tr>
+<tr><td><strong>Abrangência</strong></td><td>Plano por produto ou processo, apoiado nos pré-requisitos</td><td>HACCP dentro da cláusula 8, mais contexto, liderança, competência, auditoria interna e melhoria</td><td>Tudo da ISO 22000, mais PPRs setoriais (série ISO 22002) e requisitos próprios do esquema</td></tr>
+<tr><td><strong>Certificação</strong></td><td>Existe, de terceira parte; acreditada ou não, conforme o organismo</td><td>Por organismo acreditado</td><td>Por organismo acreditado e licenciado pela FSSC</td></tr>
+<tr><td><strong>Reconhecida pelo GFSI</strong></td><td>Não, quando baseada só no Codex</td><td>Não, sozinha</td><td>Sim</td></tr>
+<tr><td><strong>Quem costuma pedir</strong></td><td>Legislação de alguns segmentos e clientes específicos</td><td>Clientes que querem sistema de gestão estruturado</td><td>Grandes redes, multinacionais e exportação</td></tr>
+</tbody>
+</table>
+<p>A ISO 22000 traz os princípios do HACCP dentro da cláusula 8, integrados a um sistema de gestão completo. A FSSC 22000 soma a isso os programas de pré-requisitos setoriais e um conjunto de requisitos adicionais do esquema, e é reconhecida pelo GFSI, o que grandes compradores exigem. A lista está em <a href="/requisitos-fssc-22000/">requisitos da FSSC 22000</a>, e o processo de auditoria em <a href="/certificacao-fssc-22000/">certificação FSSC 22000: etapas, custo e prazo</a>.</p>
+<p>Na prática, quem já tem plano HACCP maduro começa a ISO 22000 com parte do caminho feita. Para a FSSC 22000, ainda faltam os pré-requisitos setoriais e os requisitos adicionais.</p>
+<p>No vídeo abaixo, Cristina Bollis mostra como ISO 22000, pré-requisitos e HACCP se somam na preparação para a FSSC 22000.</p>
+<figure class="post-video"><iframe width="720" height="405" src="https://www.youtube.com/embed/Ke6F2LfbBsI" title="Sua empresa está pronta para a certificação FSSC 22000?" data-upload="2024-12-09" data-duration="PT3M42S" data-desc="Cristina Bollis explica como ISO 22000, programas de pré-requisitos e HACCP preparam a empresa para a certificação FSSC 22000." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe><figcaption>Série Descomplicando a FSSC 22000: sua empresa está pronta para a certificação? Com Cristina Bollis.</figcaption></figure>
 
 <h2 id="brasil">O HACCP na regulamentação brasileira</h2>
-<p>Aqui o APPCC não é apenas boa prática. Ele aparece na regulamentação sanitária desde a <strong>Portaria MS nº 1.428/1993</strong>, e para produtos de origem animal sob inspeção federal a exigência foi detalhada pelo Ministério da Agricultura na <strong>Portaria nº 46/1998</strong>. Segmentos específicos têm regras próprias, e serviços de alimentação seguem exigências de boas práticas próprias da Anvisa.</p>
-<p>Como esse conjunto muda com o tempo e varia por produto e por órgão competente, a recomendação prática é conferir a norma vigente do seu segmento antes de desenhar o plano — e não presumir que a exigência do vizinho de setor é a sua. Um panorama do que a legislação cobra está em <a href="/boas-praticas-de-fabricacao-e-legislacao-brasileira/">BPF e a legislação brasileira</a>.</p>
+<p>Aqui o APPCC vai além da boa prática. Ele aparece na regulamentação sanitária desde a <strong>Portaria MS nº 1.428/1993</strong>. Para produtos de origem animal sob inspeção federal, a exigência foi detalhada pelo Ministério da Agricultura na <strong>Portaria nº 46/1998</strong>. Segmentos específicos têm regras próprias, e serviços de alimentação seguem as boas práticas definidas pela Anvisa.</p>
+<p>Esse conjunto muda com o tempo e varia por produto e por órgão competente. Por isso, confira a norma vigente do seu segmento antes de desenhar o plano, sem presumir que a exigência do vizinho de setor é a sua. Um panorama do que a legislação cobra está em <a href="/boas-praticas-de-fabricacao-e-legislacao-brasileira/">BPF e a legislação brasileira</a>.</p>
 
 <h2 id="erros">Os erros que mais aparecem na auditoria</h2>
 <ul>
@@ -110,11 +156,15 @@
 <li><strong>Plano nunca revisado</strong> depois de mudança de produto, de equipamento ou de fornecedor.</li>
 </ul>
 
-<h2>Leia mais</h2>
+<p class="post-cta"><strong>Próximo passo:</strong> <a href="https://templum.com.br/consultoria/fssc-22000/">Consultoria Templum FSSC 22000</a> · <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=haccp-o-que-e&amp;norma=FSSC%2022000">Pedir proposta</a> · <a href="/certificacao-fssc-22000/">Etapas da certificação FSSC 22000</a></p>
+<div class="banner-sgsa" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Precisa da FSSC 22000 para fornecer a uma rede?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Mais de 2.000 empresas certificadas com a Templum. A sua empresa implanta o sistema, e a nossa equipe conduz cada etapa até a auditoria.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=haccp-o-que-e&amp;utm_term=fechamento&amp;norma=FSSC%2022000" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="fssc-22000" style="text-decoration:none;">Pedir proposta <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+
+<h2 id="para-continuar">Para continuar: outros guias sobre HACCP e segurança de alimentos</h2>
 <ul>
 <li><a href="/entendendo-como-realizar-avaliacao-de-perigos-appcc-passo-passo/">Avaliação de perigos do APPCC, passo a passo</a></li>
 <li><a href="/iso-22000/">ISO 22000: o que é, requisitos e como certificar</a></li>
-<li><a href="/fssc-22000/">FSSC 22000: o que é e como funciona o esquema</a></li>
+<li><a href="/fssc-22000/">FSSC 22000: o que é, Versão 7 e como funciona o esquema</a></li>
+<li><a href="/certificacao-fssc-22000/">Certificação FSSC 22000: etapas, custo e prazo</a></li>
 <li><a href="/requisitos-fssc-22000/">Requisitos da FSSC 22000</a></li>
 <li><a href="/introducao-as-boas-praticas-de-fabricacao-bpf/">Introdução às boas práticas de fabricação</a></li>
 <li><a href="/o-que-e-seguranca-dos-alimentos/">O que é segurança dos alimentos</a></li>

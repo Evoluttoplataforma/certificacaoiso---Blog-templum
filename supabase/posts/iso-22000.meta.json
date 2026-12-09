@@ -1,32 +1,59 @@
 {
- "title": "ISO 22000: o que é, requisitos e como certificar",
- "seo_title": "ISO 22000: o que é, requisitos e a diferença para a FSSC",
- "seo_description": "A ISO 22000 é a norma do sistema de gestão da segurança de alimentos, da produção primária à mesa. O que ela exige cláusula por cláusula, a diferença entre PPR, oPRP e PCC, e por que ela não é a FSSC 22000.",
- "tldr": "A ISO 22000 é a norma internacional que define os requisitos de um sistema de gestão da segurança de alimentos, aplicável a toda a cadeia — da produção primária à mesa. A versão vigente é a de 2018, que adotou a Estrutura de Alto Nível, separou o ciclo PDCA do sistema do ciclo operacional e esclareceu a diferença entre PPR, oPRP e PCC. Ela é certificável, mas não é reconhecida pelo GFSI sozinha: quem tem exigência de cliente ou meta de exportação precisa da FSSC 22000, que soma a ISO 22000 aos programas de pré-requisitos setoriais e a 18 requisitos adicionais. Estar certificado na ISO 22000 não significa atender à FSSC — e é nos dois blocos que faltam que se concentram as não conformidades dessa transição.",
+ "title": "ISO 22000: o que é, requisitos, certificação e prazo",
+ "tldr": "A ISO 22000 é a norma internacional que define os requisitos de um sistema de gestão da segurança de alimentos, aplicável a toda a cadeia, da produção primária ao serviço de alimentação. A versão vigente é a ISO 22000:2018, com a Emenda 1:2024 (mudanças climáticas), e uma nova edição está em revisão na ISO, ainda sem data de publicação. Ela é certificável por organismo acreditado, com certificado de 3 anos e manutenções anuais, mas sozinha não é reconhecida pelo GFSI. Quem atende grandes redes, indústrias ou exportação costuma precisar da FSSC 22000, que soma a ISO 22000 aos PPR setoriais e a requisitos adicionais do esquema. O prazo e o custo dependem do escopo, do estado das boas práticas e dos dias de auditoria.",
+ "seo_title": "ISO 22000: o que é, requisitos, certificação e prazo",
+ "seo_description": "ISO 22000 é a norma do sistema de gestão da segurança de alimentos. Veja a versão vigente, requisitos, PPR x PCC, diferença para FSSC e como certificar.",
  "faq": [
   {
    "pergunta": "O que é a ISO 22000?",
-   "resposta": "<p>É a norma internacional que define os requisitos de um <strong>sistema de gestão da segurança de alimentos</strong>, aplicável a qualquer organização da cadeia — da produção primária ao serviço de alimentação, incluindo embalagens, insumos, transporte e armazenagem. Ela combina a estrutura de um sistema de gestão, os princípios do HACCP/APPCC e os programas de pré-requisitos. A versão vigente é a ISO 22000:2018.</p>"
+   "resposta": "<p>É a norma internacional que define os requisitos de um <strong>sistema de gestão da segurança de alimentos</strong>, aplicável a qualquer organização da cadeia, da produção primária ao serviço de alimentação, incluindo embalagens, insumos, transporte e armazenagem. Ela combina a estrutura de um sistema de gestão, os princípios do HACCP/APPCC e os programas de pré-requisitos.</p>"
+  },
+  {
+   "pergunta": "Qual é a versão vigente da ISO 22000 e ela está em revisão?",
+   "resposta": "<p>A versão vigente é a <strong>ISO 22000:2018</strong>, com a <strong>Emenda 1:2024</strong>, que incluiu as mudanças climáticas na análise de contexto. A terceira edição está em revisão na ISO (ISO/DIS 22000), com a votação do projeto já encerrada, e vai substituir a de 2018. A ISO ainda não divulgou a data de publicação. O prazo de transição para quem já é certificado será definido depois da publicação.</p>"
   },
   {
    "pergunta": "Qual é a diferença entre ISO 22000 e FSSC 22000?",
-   "resposta": "<p>A ISO 22000 é uma <strong>norma</strong>; a FSSC 22000 é um <strong>esquema de certificação</strong> que soma a ISO 22000, os programas de pré-requisitos setoriais (série ISO 22002) e 18 requisitos adicionais próprios. A diferença que pesa é comercial: a ISO 22000 sozinha não é reconhecida pelo GFSI, e é esse reconhecimento que grandes varejistas e indústrias exigem dos fornecedores.</p>"
+   "resposta": "<p>A ISO 22000 é uma <strong>norma</strong>. A FSSC 22000 é um <strong>esquema de certificação</strong> que soma a ISO 22000, os programas de pré-requisitos setoriais (ISO 22002) e requisitos adicionais próprios, como food defense, food fraud, alergênicos e cultura de segurança de alimentos. A diferença que pesa é comercial: a FSSC 22000 é reconhecida pelo GFSI, e a ISO 22000 sozinha não é.</p>"
+  },
+  {
+   "pergunta": "A ISO 22000 é reconhecida pelo GFSI?",
+   "resposta": "<p>Sozinha, não. O GFSI (<em>Global Food Safety Initiative</em>) reconhece esquemas de certificação, como FSSC 22000, BRCGS, IFS e SQF. A FSSC 22000 usa a ISO 22000 como base e é reconhecida. Quando um contrato pede \"certificação reconhecida pelo GFSI\", a ISO 22000 sozinha não atende.</p>"
   },
   {
    "pergunta": "Qual a diferença entre PPR, oPRP e PCC?",
-   "resposta": "<p><strong>PPR</strong> é a condição básica de higiene e infraestrutura que vale para o ambiente inteiro, sem ser dirigida a um perigo específico. <strong>oPRP</strong> é uma medida de controle aplicada a um perigo significativo identificado na análise, com monitoramento e ação definida quando falha. <strong>PCC</strong> é a etapa em que o controle é essencial, com limite crítico mensurável e monitoramento capaz de detectar a perda de controle a tempo. A classificação sai da análise de perigos — nunca do costume.</p>"
+   "resposta": "<p><strong>PPR</strong> é a condição básica de higiene e infraestrutura que vale para o ambiente inteiro e não é dirigida a um perigo específico. <strong>oPRP</strong> é uma medida de controle aplicada a um perigo significativo, com critério de ação e monitoramento. <strong>PCC</strong> é a etapa em que o controle é essencial, com limite crítico mensurável e monitoramento capaz de detectar a perda de controle a tempo. Quem classifica cada medida é a análise de perigos.</p>"
+  },
+  {
+   "pergunta": "Quanto tempo leva para implementar e certificar a ISO 22000?",
+   "resposta": "<p>Não há prazo único. O tempo depende do estado das boas práticas de fabricação, do tamanho do escopo (produtos, linhas e unidades), da complexidade do processo, da disponibilidade da equipe, do tempo de registros que o organismo quer ver e da agenda do organismo certificador. Um diagnóstico de lacunas é o melhor ponto de partida para estimar o seu caso.</p>"
+  },
+  {
+   "pergunta": "Quanto custa a certificação ISO 22000?",
+   "resposta": "<p>O investimento soma a auditoria do organismo certificador, a consultoria (se houver) e as adequações internas. O que muda a conta: dias de auditoria (calculados pelo número de pessoas, estudos HACCP e unidades), obras e ajustes de infraestrutura, análises laboratoriais, horas da equipe e as manutenções anuais do ciclo de 3 anos. Compare propostas de mais de um organismo acreditado para o mesmo escopo.</p>"
   },
   {
    "pergunta": "Quanto tempo vale o certificado ISO 22000?",
-   "resposta": "<p>Três anos, com auditorias de acompanhamento anuais e recertificação ao fim do ciclo. Na FSSC 22000 há ainda uma auditoria não anunciada obrigatória dentro do ciclo, que chega sem aviso prévio em dia de produção.</p>"
+   "resposta": "<p>Três anos, com auditorias de manutenção anuais e recertificação ao fim do ciclo. Na FSSC 22000 há ainda uma auditoria não anunciada obrigatória dentro do ciclo, que chega sem aviso em dia de produção.</p>"
   },
   {
-   "pergunta": "O que é o GFSI?",
-   "resposta": "<p>A <em>Global Food Safety Initiative</em> é uma iniciativa criada em 2000, conduzida por grandes varejistas e indústrias de alimentos. Ela não certifica ninguém: avalia esquemas de certificação contra os seus requisitos de benchmarking e reconhece os que passam — FSSC 22000, BRCGS e IFS, entre outros. Quando um contrato pede \"certificação reconhecida pelo GFSI\", é disso que se trata.</p>"
+   "pergunta": "Curso de ISO 22000 certifica a empresa?",
+   "resposta": "<p>Não. O curso forma pessoas: interpretação da norma, auditor interno e HACCP/APPCC ajudam a equipe a montar o sistema e a provar competência. O certificado da empresa só é emitido por um organismo certificador acreditado, depois das auditorias de estágio 1 e 2.</p>"
   },
   {
    "pergunta": "Que empresas podem se certificar na ISO 22000?",
    "resposta": "<p>Qualquer organização da cadeia alimentar, de qualquer porte: produção primária, indústrias de alimentos e bebidas, fabricantes de ingredientes e de embalagens, serviços de alimentação, transporte e armazenagem, varejo, ração animal e fornecedores de equipamentos e produtos de limpeza usados na indústria. O porte importa menos que a clareza do escopo.</p>"
   }
+ ],
+ "published_at": "2018-11-14T11:41:40+00:00",
+ "tags": [
+  "segurança de alimentos",
+  "ISO 22000",
+  "ISO 22000:2018",
+  "FSSC 22000",
+  "HACCP",
+  "SGSA",
+  "PPR",
+  "GFSI"
  ]
 }

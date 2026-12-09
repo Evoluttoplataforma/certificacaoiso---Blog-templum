@@ -1,12 +1,12 @@
 {
- "title": "Certificação FSSC 22000: etapas, auditoria e custo",
- "seo_title": "Certificação FSSC 22000: etapas, auditoria e custo",
- "seo_description": "Como funciona a certificação FSSC 22000: o que ter pronto antes do auditor, os estágios 1 e 2, a auditoria não anunciada, o ciclo de três anos, as classes de não conformidade e o que define o custo.",
- "tldr": "A certificação FSSC 22000 acontece em dois estágios de auditoria por um organismo acreditado e licenciado pela fundação, depois de a empresa ter definido categoria e escopo, implantado os PPRs, feito a análise de perigos e o plano HACCP, atendido aos requisitos adicionais e operado tempo suficiente para gerar registro, com auditoria interna e análise crítica pela direção realizadas. O certificado vale três anos, com manutenções anuais e uma auditoria não anunciada dentro do ciclo. O custo da certificação vem do tempo de auditoria, calculado pelas regras do esquema e da ISO 22003-1 a partir do número de funcionários, turnos, estudos HACCP, categoria e número de sites; o da implantação inclui a obra que os PPRs exigirem, que em planta antiga costuma ser a maior linha.",
+ "title": "Certificação FSSC 22000: etapas, custo e prazo na V7",
+ "tldr": "A certificação FSSC 22000 acontece em dois estágios de auditoria por um organismo acreditado e licenciado pela fundação. Antes, a empresa define categoria e escopo, implanta os PPRs, faz a análise de perigos e o plano HACCP, atende aos requisitos adicionais e opera tempo suficiente para gerar registro, com auditoria interna e análise crítica pela direção realizadas. A versão atual é a V7, publicada em 1º de maio de 2026. Auditorias na V6 são permitidas até 30 de abril de 2027, auditorias iniciais na V7 começam em 1º de maio de 2027 e o upgrade acontece na próxima auditoria do ciclo até 30 de abril de 2028. O certificado vale três anos, com manutenções anuais e uma auditoria não anunciada no ciclo. O custo da certificação vem do tempo de auditoria, calculado pelas regras do esquema e da ISO 22003-1; o prazo depende da obra de PPR, do histórico de registros e da agenda do organismo. A consultoria conduz e orienta; quem certifica é o organismo.",
+ "seo_title": "Certificação FSSC 22000: etapas, custo e prazo na V7",
+ "seo_description": "Como é a certificação FSSC 22000 na Versão 7: etapas, estágios 1 e 2, auditoria não anunciada, o que define custo e prazo e quem emite o certificado.",
  "faq": [
   {
    "pergunta": "Quanto tempo leva para certificar na FSSC 22000?",
-   "resposta": "<p>Depende da maturidade de partida, do tamanho do escopo e — principalmente — de duas coisas que não se aceleram: a obra que os programas de pré-requisitos exigirem e o tempo de operação necessário para gerar registro. Tendência de monitoramento ambiental, indicadores de cultura e verificação de PPR precisam de meses de dados. Some a agenda do organismo certificador, o intervalo entre estágio 1 e estágio 2 e o prazo para tratar não conformidades.</p>"
+   "resposta": "<p>Depende da maturidade de partida, do tamanho do escopo e, principalmente, de duas coisas que não se aceleram: a obra que os programas de pré-requisitos exigirem e o tempo de operação necessário para gerar registro. Tendência de monitoramento ambiental, indicadores de cultura e verificação de PPR precisam de meses de dados. Some a agenda do organismo certificador, o intervalo entre estágio 1 e estágio 2 e o prazo para tratar não conformidades.</p>"
   },
   {
    "pergunta": "Quanto custa a certificação FSSC 22000?",
@@ -14,23 +14,23 @@
   },
   {
    "pergunta": "A auditoria não anunciada da FSSC 22000 é obrigatória?",
-   "resposta": "<p>Sim. O esquema exige uma auditoria sem aviso prévio dentro do ciclo de certificação, e a organização precisa recebê-la — recusar tem consequência sobre o certificado. Vale deixar definido na portaria quem recebe um auditor sem agendamento e comunicar ao organismo, com antecedência, as janelas de exclusão permitidas, como parada programada.</p>"
+   "resposta": "<p>Sim. O esquema exige uma auditoria sem aviso prévio dentro do ciclo de certificação, e a organização precisa recebê-la; recusar tem consequência sobre o certificado. Vale deixar definido na portaria quem recebe um auditor sem agendamento e comunicar ao organismo, com antecedência, as janelas de exclusão permitidas, como parada programada.</p>"
   },
   {
    "pergunta": "O que acontece se aparecer não conformidade na auditoria?",
-   "resposta": "<p>Depende da classe. A <strong>crítica</strong> afeta diretamente a segurança ou a legalidade do produto e tem consequência imediata sobre o certificado, incluindo suspensão e auditoria de acompanhamento no local. A <strong>maior</strong> impede a recomendação de certificação até ser tratada e verificada com evidência. A <strong>menor</strong> exige correção, análise de causa e plano de ação, verificados na auditoria seguinte. Os prazos são curtos: combine-os na reunião de abertura.</p>"
+   "resposta": "<p>Depende da classe. A <strong>crítica</strong> afeta diretamente a segurança ou a legalidade do produto e tem consequência imediata sobre o certificado, incluindo suspensão e auditoria de acompanhamento no local. A <strong>maior</strong> impede a recomendação de certificação até ser tratada e verificada com evidência. A <strong>menor</strong> exige correção, análise de causa e plano de ação, verificados na auditoria seguinte. Os prazos são curtos, então combine-os na reunião de abertura.</p>"
   },
   {
    "pergunta": "Quanto tempo vale o certificado FSSC 22000?",
-   "resposta": "<p>Três anos, com auditorias de manutenção — normalmente anuais, com escopo reduzido — e uma auditoria não anunciada dentro do ciclo. Ao fim, a recertificação reavalia o sistema inteiro. Mudanças relevantes de escopo, produto ou site precisam ser comunicadas ao organismo e podem exigir auditoria extraordinária.</p>"
+   "resposta": "<p>Três anos, com auditorias de manutenção, normalmente anuais e com escopo reduzido, e uma auditoria não anunciada dentro do ciclo. Ao fim, a recertificação reavalia o sistema inteiro. Mudanças relevantes de escopo, produto ou site precisam ser comunicadas ao organismo e podem exigir auditoria extraordinária.</p>"
   },
   {
    "pergunta": "Como escolher o organismo certificador da FSSC 22000?",
-   "resposta": "<p>Confirme três coisas: que ele é <strong>licenciado pela fundação FSSC</strong> para o seu escopo (a lista é pública no site do esquema), que a acreditação dele cobre a <strong>categoria</strong> da sua operação — acreditação para uma categoria não vale para outra — e que ele tem auditores familiarizados com a sua tecnologia de processo. E confirme que não há vínculo de consultoria com quem implantou o seu sistema.</p>"
+   "resposta": "<p>Confirme três coisas: que ele é <strong>licenciado pela fundação FSSC</strong> para o seu escopo (a lista é pública no site do esquema), que a acreditação dele cobre a <strong>categoria</strong> da sua operação (acreditação para uma categoria não vale para outra) e que ele tem auditores familiarizados com a sua tecnologia de processo. E confirme que não há vínculo de consultoria com quem preparou o seu sistema.</p>"
   },
   {
    "pergunta": "Como obtenho a certificação FSSC 22000 no Brasil?",
-   "resposta": "<p>Implante o sistema nos três blocos (ISO 22000, PPRs da categoria, requisitos adicionais 2.5.x), opere com registro, faça auditoria interna e análise crítica, e contrate organismo <strong>licenciado pela FSSC</strong> e acreditado para o seu escopo. A auditoria inicial é em dois estágios. O passo a passo está nesta página e no hub <a href=\"/fssc-22000/\">FSSC 22000</a>.</p>"
+   "resposta": "<p>Implante o sistema nos três blocos (ISO 22000, PPRs da categoria, requisitos adicionais 2.5.x), opere com registro, faça auditoria interna e análise crítica, e contrate organismo <strong>licenciado pela FSSC</strong> e acreditado para o seu escopo. A auditoria inicial é em dois estágios. O passo a passo está nesta página, e o que é o esquema em <a href=\"/fssc-22000/\">FSSC 22000: o que é e Versão 7</a>.</p>"
   },
   {
    "pergunta": "A auditoria de upgrade para a FSSC 22000 Versão 7 pode ser feita separada do ciclo?",
@@ -39,6 +39,24 @@
   {
    "pergunta": "Quantos estudos HACCP entram no cálculo de tempo de auditoria na V7?",
    "resposta": "<p>Contam as <strong>famílias de produto/processo</strong> com perigos e tecnologia semelhantes, validadas pelo certificador. Na V7, sites com menos de 20 FTE e <strong>até 2 estudos</strong> podem ter mínimo de 1,5 dia de auditoria. Mais detalhes em <a href=\"/certificacao-fssc-22000/#tempo-auditoria-v7\">tempo de auditoria na V7</a>.</p>"
+  },
+  {
+   "pergunta": "Quem emite o certificado FSSC 22000?",
+   "resposta": "<p>Um <strong>organismo certificador acreditado e licenciado pela Foundation FSSC</strong>. A consultoria conduz e orienta a implantação, mas não pode auditar nem certificar a empresa que orientou, por regra de imparcialidade.</p>"
+  },
+  {
+   "pergunta": "Posso fazer a auditoria inicial da FSSC 22000 na Versão 6?",
+   "resposta": "<p>Até 30 de abril de 2027, sim. A partir de 1º de maio de 2027, as auditorias iniciais já são na Versão 7. Quem está implantando agora deve alinhar com o organismo certificador em qual versão a auditoria vai cair e, se for na V7, preparar os PPRs pela série ISO 22002:2025.</p>"
   }
+ ],
+ "published_at": "2026-09-10T18:45:43.764+00:00",
+ "tags": [
+  "segurança de alimentos",
+  "FSSC 22000",
+  "certificação FSSC 22000",
+  "auditoria",
+  "GFSI",
+  "ISO 22000",
+  "custo da certificação"
  ]
 }

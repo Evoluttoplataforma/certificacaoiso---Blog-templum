@@ -1,91 +1,226 @@
-<p><strong>A ISO 22000 é a norma internacional que define os requisitos de um sistema de gestão da segurança de alimentos (SGSA)</strong> — um sistema que vale para toda a cadeia, da produção primária à mesa, e cujo objetivo é um só: garantir que o alimento não cause dano a quem consome.</p>
-<p>Ela é certificável, mas não é a mesma coisa que a <a href="/fssc-22000/">FSSC 22000</a>, que é o esquema reconhecido pelo GFSI e construído sobre ela. A diferença entre as duas decide o seu projeto — e está explicada abaixo, antes de qualquer outra coisa.</p>
+<style>.banner-sgsa{position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px}.banner-sgsa>div{min-width:0}.banner-sgsa img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none}.banner-sgsa strong{display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px}.banner-sgsa p{font-size:14.5px;color:var(--text-mid);margin:0 0 14px}.banner-sgsa a.btn{text-decoration:none}.banner-sgsa a.btn::after{content:"";position:absolute;inset:0}@media(max-width:560px){.banner-sgsa{flex-direction:column;align-items:flex-start}}</style>
+<p><strong>A ISO 22000 é a norma internacional que define os requisitos de um sistema de gestão da segurança de alimentos (SGSA)</strong> para qualquer organização da cadeia alimentar, da produção primária ao serviço de alimentação. O objetivo é garantir que o alimento não cause dano a quem consome.</p>
+<p>A versão vigente é a <strong>ISO 22000:2018</strong>, com a <strong>Emenda 1:2024</strong>, que incluiu as mudanças climáticas na análise de contexto. Uma nova edição já está em revisão na ISO e vai substituir a de 2018. Até dezembro de 2026, não há data oficial de publicação.</p>
+<p>A ISO 22000 é certificável, mas, sozinha, não é reconhecida pelo GFSI. Quem precisa atender a grandes redes e indústrias costuma ir para a <a href="/fssc-22000/">FSSC 22000</a>, o esquema construído sobre ela. As duas aparecem lado a lado na comparação abaixo.</p>
+
+<div class="post-portas">
+  <a href="#respostas-rapidas"><strong>Respostas rápidas</strong><span>Versão, prazo, custo, GFSI</span></a>
+  <a href="/fssc-22000/"><strong>FSSC 22000</strong><span>O esquema reconhecido pelo GFSI</span></a>
+  <a href="/haccp-o-que-e/"><strong>HACCP (APPCC)</strong><span>Os 7 princípios e o plano</span></a>
+  <a href="/certificacao-fssc-22000/"><strong>Certificação FSSC</strong><span>Etapas, auditoria e custo</span></a>
+</div>
+
+<h2 id="respostas-rapidas">Respostas rápidas sobre a ISO 22000</h2>
+<ul>
+<li><strong>Qual é a versão atual?</strong> A ISO 22000:2018, com a Emenda 1:2024. A próxima edição está em revisão na ISO, ainda sem data de publicação. <a href="#versao">Versão e revisão</a>.</li>
+<li><strong>A ISO 22000 é reconhecida pelo GFSI?</strong> Sozinha, não. A FSSC 22000, que soma a ISO 22000 a programas de pré-requisitos setoriais e requisitos próprios, é reconhecida. <a href="#fssc">Comparação com FSSC e APPCC</a>.</li>
+<li><strong>Quanto tempo leva?</strong> Depende do escopo, do número de linhas e unidades e do estado das boas práticas de fabricação. <a href="#prazo">O que muda o prazo</a>.</li>
+<li><strong>Quanto tempo vale o certificado?</strong> Três anos, com auditorias de manutenção anuais e recertificação ao fim do ciclo. <a href="#certificar">Etapas da certificação</a>.</li>
+<li><strong>Um curso de ISO 22000 certifica a empresa?</strong> Não. O curso forma pessoas. Quem certifica a empresa é um organismo certificador acreditado. <a href="#curso">Curso de ISO 22000</a>.</li>
+</ul>
+
 <p><strong>Neste artigo:</strong></p>
 <ul>
 <li><a href="#o-que-e">O que é a ISO 22000</a></li>
-<li><a href="#fssc">ISO 22000 e FSSC 22000: a diferença</a></li>
-<li><a href="#quem">Quem pode certificar</a></li>
-<li><a href="#estrutura">A estrutura da norma, cláusula por cláusula</a></li>
-<li><a href="#ppr-pcc">PPR, oPRP e PCC: a distinção que a auditoria cobra</a></li>
-<li><a href="#certificar">Como funciona a certificação</a></li>
+<li><a href="#versao">Versão vigente e revisão da norma</a></li>
+<li><a href="#quem">Para quem é a ISO 22000</a></li>
+<li><a href="#estrutura">Requisitos: as cláusulas 4 a 10 e o PDCA</a></li>
+<li><a href="#ppr-pcc">PPR, oPRP e PCC</a></li>
+<li><a href="#fssc">ISO 22000, FSSC 22000 e APPCC</a></li>
+<li><a href="#documentos">Documentos e registros</a></li>
+<li><a href="#implementacao">Como implementar, passo a passo</a></li>
+<li><a href="#certificar">Etapas da certificação</a></li>
+<li><a href="#prazo">Quanto tempo leva</a></li>
+<li><a href="#custo">Quanto custa</a></li>
 <li><a href="#ganha">O que a empresa ganha</a></li>
-<li><a href="#erros">As falhas mais comuns na implementação</a></li>
-<li><a href="#duvidas">Dúvidas frequentes</a></li>
+<li><a href="#erros">As falhas mais comuns</a></li>
+<li><a href="#legislacao">ISO 22000 e a legislação brasileira</a></li>
+<li><a href="#curso">Curso de ISO 22000</a></li>
 </ul>
 
 <h2 id="o-que-e">O que é a ISO 22000</h2>
-<p>Publicada pela primeira vez em 2005 e revisada em <strong>2018</strong>, a ISO 22000 combina três coisas que antes viviam separadas: a estrutura de um sistema de gestão (a mesma lógica da <a href="/iso-9001/">ISO 9001</a>), os princípios do <a href="/haccp-o-que-e/">HACCP/APPCC</a> e os programas de pré-requisitos. É o que permite que uma padaria, uma transportadora de carga refrigerada e uma fábrica de embalagens usem a mesma norma com profundidades diferentes.</p>
-<p>A revisão de 2018 trouxe três mudanças que ainda se sentem na auditoria: a adoção da <strong>Estrutura de Alto Nível</strong> (o Anexo SL), que facilitou integrar o SGSA com outros sistemas de gestão; o <strong>duplo ciclo PDCA</strong>, separando o ciclo do sistema de gestão do ciclo operacional da análise de perigos; e o esclarecimento de conceitos que geravam interpretação livre — abordagem de risco no nível do negócio <em>versus</em> perigo no nível do processo, retirada e recolhimento, e a distinção entre oPRP e PCC.</p>
-<p>Cobrimos a revisão em detalhe na série: <a href="/iso-22000-2018-o-que-ha-de-novo-parte-1/">a nova estrutura, os termos e as definições</a>, <a href="/iso-22000-2018-parte-2/">contexto, liderança e planejamento</a>, <a href="/iso-220002018-o-que-ha-de-novo-parte-3/">o requisito 8, PPRs e análise de perigos</a> e <a href="/iso-22000-2018-o-que-ha-de-novo-parte-4/">verificação, desempenho e melhoria</a>.</p>
+<p>A ISO 22000 junta três coisas que antes viviam separadas. A primeira é a estrutura de um sistema de gestão, com a mesma lógica da <a href="/iso-9001/">ISO 9001</a>. A segunda são os princípios do <a href="/haccp-o-que-e/">HACCP/APPCC</a>, o método de análise de perigos e pontos críticos de controle do Codex Alimentarius. A terceira são os programas de pré-requisitos, a base de higiene e infraestrutura.</p>
+<p>O tema pesa. Segundo a <a href="https://www.who.int/news-room/fact-sheets/detail/food-safety" target="_blank" rel="noopener">Organização Mundial da Saúde</a>, cerca de 600 milhões de pessoas adoecem por ano depois de comer alimento contaminado, e 420 mil morrem. Um SGSA ajuda a empresa a prevenir esse risco com método, antes que o incidente aconteça.</p>
 
-<h2 id="fssc">ISO 22000 e FSSC 22000: a diferença</h2>
-<p>A ISO 22000 é uma <strong>norma</strong>. A FSSC 22000 é um <strong>esquema de certificação</strong>, que soma três blocos:</p>
-<ol>
-<li>a própria ISO 22000;</li>
-<li>os <strong>programas de pré-requisitos</strong> setoriais — a série ISO 22002, específica para cada categoria da cadeia;</li>
-<li>os <strong>requisitos adicionais</strong> da FSSC: food defense, food fraud, alergênicos, monitoramento ambiental, cultura de segurança de alimentos e outros, num total de 18. A lista está em <a href="/requisitos-fssc-22000/">requisitos da FSSC 22000</a>.</li>
-</ol>
-<p>A diferença que pesa na prática é comercial: <strong>a ISO 22000 sozinha não é reconhecida pelo GFSI</strong>, e é o reconhecimento do GFSI que grandes varejistas e indústrias exigem dos fornecedores. Por isso, quem certifica na ISO 22000 costuma fazê-lo por decisão própria de organizar o sistema, e quem tem exigência de cliente ou meta de exportação vai direto para a FSSC 22000 — ou usa a ISO 22000 como primeira etapa.</p>
-<p>Estar certificado na ISO 22000 <strong>não</strong> significa atender à FSSC: faltam os PPRs setoriais e os requisitos adicionais, e é neles que se concentram as não conformidades de quem faz essa transição. Se a dúvida é qual esquema o seu cliente aceita, compare em <a href="/diferenca-entre-os-programas-do-gfsi/">FSSC, IFS e BRC</a>.</p>
-
-<h2 id="quem">Quem pode certificar</h2>
-<p>Qualquer organização da cadeia alimentar, de qualquer porte: produtores primários, indústrias de alimentos e bebidas, fabricantes de ingredientes e de embalagens, serviços de alimentação, transportadoras e operadores logísticos, varejo, produtores de ração e fabricantes de equipamentos e produtos de limpeza usados na indústria. A norma se aplica também a quem não toca o alimento diretamente, mas influencia a sua segurança.</p>
-<p>Nossos clientes nessa vertical incluem produtores primários, fabricantes de embalagens, fabricantes de insumos, indústrias de produto acabado e serviços de alimentação — e a experiência mostra que o porte importa muito menos que a clareza do escopo. Um exemplo de operação pequena que certificou está em <a href="/iso-22000-para-buffets-e-possivel-sim/">ISO 22000 para buffets</a>.</p>
-
-<h2 id="estrutura">A estrutura da norma, cláusula por cláusula</h2>
-<p>As cláusulas 1 a 3 são escopo, referências e definições. Os requisitos auditáveis começam na 4:</p>
+<h2 id="versao">Versão vigente e revisão da norma</h2>
+<p>A primeira edição saiu em 2005. A segunda, de <strong>2018</strong>, ainda é a vigente e trouxe três mudanças que a auditoria cobra até hoje:</p>
 <ul>
-<li><strong>4 — Contexto da organização.</strong> Questões internas e externas que afetam a segurança de alimentos, partes interessadas e seus requisitos, e o <strong>escopo do SGSA</strong>: produtos, processos e sites que entram;</li>
-<li><strong>5 — Liderança.</strong> Comprometimento da direção, política de segurança de alimentos comunicada, papéis e responsabilidades — incluindo a designação formal do <strong>líder da equipe de segurança de alimentos</strong>;</li>
-<li><strong>6 — Planejamento.</strong> Ações para tratar riscos e oportunidades <em>do sistema</em> (que não se confundem com os perigos do processo), objetivos mensuráveis e planejamento das mudanças;</li>
-<li><strong>7 — Apoio.</strong> Recursos, infraestrutura, ambiente de trabalho, competência da equipe, conscientização, comunicação interna e externa — com clientes, fornecedores e autoridades — e informação documentada;</li>
-<li><strong>8 — Operação.</strong> A cláusula maior: programas de pré-requisitos, rastreabilidade, preparação e resposta a emergências, análise de perigos completa (descrição de matérias-primas e produtos, fluxogramas verificados <em>in loco</em>, identificação e avaliação de perigos, seleção das medidas de controle), plano de controle de perigos, validação, verificação e controle de produto não conforme, com retirada e <a href="/recall-de-alimentos-o-que-fazer/">recolhimento</a>;</li>
-<li><strong>9 — Avaliação de desempenho.</strong> Monitoramento, medição, análise, auditoria interna e análise crítica pela direção;</li>
-<li><strong>10 — Melhoria.</strong> Não conformidade, correção, ação corretiva com <a href="/analise-de-causa-raiz-o-que-e-e-como-fazer/">análise de causa</a>, melhoria contínua e atualização do sistema.</li>
+<li><strong>Estrutura de Alto Nível</strong> (Anexo SL), que facilitou integrar o SGSA a outros sistemas de gestão;</li>
+<li><strong>duplo ciclo PDCA</strong>, que separa o ciclo do sistema de gestão do ciclo operacional da análise de perigos;</li>
+<li>conceitos mais claros: risco no nível do negócio e perigo no nível do processo, retirada e recolhimento, e a diferença entre oPRP e PCC.</li>
 </ul>
+<p>Em 2024 a ISO publicou a <strong>Emenda 1</strong>. Ela pede que a empresa avalie se as mudanças climáticas afetam o contexto do sistema e se as partes interessadas têm requisitos ligados ao clima. A mesma emenda entrou em várias normas de sistema de gestão.</p>
+<p>A <strong>terceira edição</strong> está em revisão na ISO, como ISO/DIS 22000. A votação do projeto (DIS) já foi encerrada, e a nova edição vai substituir a de 2018. A ISO ainda não divulgou a data de publicação, segundo a <a href="https://www.iso.org/standard/88794.html" target="_blank" rel="noopener">página oficial do projeto</a>.</p>
+<p>Até lá, quem implementa segue a 2018 com a emenda.</p>
+<p>A revisão de 2018 está detalhada na série: <a href="/iso-22000-2018-o-que-ha-de-novo-parte-1/">a nova estrutura, os termos e as definições</a>, <a href="/iso-22000-2018-parte-2/">contexto, liderança e planejamento</a>, <a href="/iso-220002018-o-que-ha-de-novo-parte-3/">o requisito 8, PPRs e análise de perigos</a> e <a href="/iso-22000-2018-o-que-ha-de-novo-parte-4/">verificação, desempenho e melhoria</a>.</p>
+
+<h2 id="quem">Para quem é a ISO 22000</h2>
+<p>Serve para qualquer organização da cadeia alimentar, de qualquer porte: produtores primários, indústrias de alimentos e bebidas, fabricantes de ingredientes e embalagens, serviços de alimentação, transportadoras e armazéns, varejo, produtores de ração e fabricantes de equipamentos e produtos de limpeza usados na indústria.</p>
+<p>A norma vale também para quem não toca o alimento, mas influencia a sua segurança. O porte importa menos que a clareza do escopo. Um exemplo de operação pequena está em <a href="/iso-22000-para-buffets-e-possivel-sim/">ISO 22000 para buffets</a>.</p>
+
+<h2 id="estrutura">Requisitos: as cláusulas 4 a 10 e o PDCA</h2>
+<p>As cláusulas 1 a 3 tratam de escopo, referências e definições. Os requisitos auditáveis começam na 4:</p>
+<ul>
+<li><strong>4. Contexto da organização.</strong> Questões internas e externas, incluindo as climáticas desde a emenda de 2024, partes interessadas e o <strong>escopo do SGSA</strong>: produtos, processos e unidades que entram;</li>
+<li><strong>5. Liderança.</strong> Comprometimento da direção, política de segurança de alimentos, papéis e responsabilidades. Inclui a designação do <strong>líder da equipe de segurança de alimentos</strong>;</li>
+<li><strong>6. Planejamento.</strong> Riscos e oportunidades <em>do sistema</em>, que não se confundem com os perigos do processo, objetivos mensuráveis e planejamento das mudanças;</li>
+<li><strong>7. Apoio.</strong> Recursos, infraestrutura, ambiente de trabalho, competência, conscientização, comunicação interna e externa (com clientes, fornecedores e autoridades) e informação documentada;</li>
+<li><strong>8. Operação.</strong> A cláusula maior. Reúne PPR, rastreabilidade, preparação para emergências, análise de perigos, plano de controle de perigos, validação, verificação e controle de produto não conforme, com retirada e <a href="/recall-de-alimentos-o-que-fazer/">recolhimento</a>;</li>
+<li><strong>9. Avaliação de desempenho.</strong> Monitoramento, medição, análise, auditoria interna e análise crítica pela direção;</li>
+<li><strong>10. Melhoria.</strong> Não conformidade, ação corretiva com <a href="/analise-de-causa-raiz-o-que-e-e-como-fazer/">análise de causa</a>, melhoria contínua e atualização do sistema.</li>
+</ul>
+<p><strong>Os dois ciclos PDCA.</strong> O primeiro gira o sistema inteiro: planejar (cláusulas 4 a 7), fazer (8), checar (9) e agir (10). O segundo gira dentro da cláusula 8. A análise de perigos planeja, as medidas de controle executam, a verificação checa e a atualização do plano corrige.</p>
 
 <h2 id="ppr-pcc">PPR, oPRP e PCC: a distinção que a auditoria cobra</h2>
-<p>Se há uma confusão que reprova sistema na auditoria, é esta:</p>
-<ul>
-<li><strong>PPR (programa de pré-requisito)</strong> — a condição básica que vale para o ambiente inteiro: higiene, layout, controle de pragas, manutenção, água, resíduos. Não é dirigido a um perigo específico. É a base descrita nas <a href="/introducao-as-boas-praticas-de-fabricacao-bpf/">boas práticas de fabricação</a>;</li>
-<li><strong>oPRP (PPR operacional)</strong> — medida de controle aplicada a um perigo significativo identificado na análise, com monitoramento e ação definida quando falha;</li>
-<li><strong>PCC (ponto crítico de controle)</strong> — a etapa em que o controle é essencial para prevenir ou reduzir o perigo a um nível aceitável, com <strong>limite crítico mensurável</strong> e monitoramento capaz de detectar a perda de controle a tempo de agir.</li>
-</ul>
-<p>O caminho correto é sempre o mesmo: a análise de perigos vem primeiro e é ela que classifica a medida de controle. Detector de metais marcado como PCC porque "sempre foi" — sem que a análise justifique — é achado clássico. O passo a passo está em <a href="/entendendo-como-realizar-avaliacao-de-perigos-appcc-passo-passo/">avaliação de perigos do APPCC</a>.</p>
+<p>Essa confusão está entre as que mais geram não conformidade na auditoria. A tabela resume a diferença:</p>
+<table>
+<thead><tr><th></th><th>PPR (programa de pré-requisito)</th><th>oPRP (PPR operacional)</th><th>PCC (ponto crítico de controle)</th></tr></thead>
+<tbody>
+<tr><td>O que é</td><td>Condição básica de higiene e infraestrutura do ambiente</td><td>Medida de controle para um perigo significativo</td><td>Etapa em que o controle é essencial para prevenir, eliminar ou reduzir o perigo a um nível aceitável</td></tr>
+<tr><td>Dirigido a um perigo?</td><td>Não. Vale para o ambiente inteiro</td><td>Sim, definido na análise de perigos</td><td>Sim, definido na análise de perigos</td></tr>
+<tr><td>Critério</td><td>Procedimento e frequência</td><td>Critério de ação mensurável ou observável</td><td>Limite crítico mensurável</td></tr>
+<tr><td>Monitoramento</td><td>Inspeção e verificação de rotina</td><td>Monitoramento com ação definida quando falha</td><td>Monitoramento capaz de detectar a perda de controle a tempo</td></tr>
+<tr><td>Exemplos</td><td>Controle de pragas, limpeza, água, manutenção, resíduos</td><td>Separação de alergênicos, peneira em linha, controle de umidade</td><td>Pasteurização, cozimento, detector de metais quando a análise justifica</td></tr>
+</tbody>
+</table>
+<p>O mesmo controle pode ser oPRP numa fábrica e PCC em outra. Quem decide é a análise de perigos.</p>
+<p>Detector de metais marcado como PCC porque "sempre foi", sem justificativa na análise, é achado clássico de auditoria. O PPR, por sua vez, é a base descrita nas <a href="/introducao-as-boas-praticas-de-fabricacao-bpf/">boas práticas de fabricação</a>. O passo a passo da análise está em <a href="/entendendo-como-realizar-avaliacao-de-perigos-appcc-passo-passo/">avaliação de perigos do APPCC</a>.</p>
 
-<h2 id="certificar">Como funciona a certificação</h2>
-<p>A organização escolhe um organismo certificador acreditado e passa por uma auditoria em <strong>dois estágios</strong>: o estágio 1 verifica se o sistema foi planejado e documentado conforme a norma — escopo, análise de perigos, plano de controle, auditoria interna e análise crítica —; o estágio 2 acontece com a operação rodando e verifica a implementação, com o auditor caminhando o processo, entrevistando quem executa e amostrando registros.</p>
-<p>O certificado vale <strong>três anos</strong>, com auditorias de acompanhamento anuais e recertificação ao fim do ciclo. Quem vai para a FSSC 22000 tem ainda a <strong>auditoria não anunciada</strong> obrigatória dentro do ciclo — o passo a passo completo, com o que define o custo, está em <a href="/certificacao-fssc-22000/">certificação FSSC 22000: etapas, auditoria e custo</a>.</p>
-<p>Vale lembrar o que a certificação não substitui: registro, licenciamento e as exigências sanitárias brasileiras continuam valendo, e a própria norma cobra que a legislação aplicável seja atendida. Veja <a href="/boas-praticas-de-fabricacao-e-legislacao-brasileira/">boas práticas de fabricação e a legislação brasileira</a>.</p>
+<div class="banner-sgsa" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Seu cliente pede certificação reconhecida pelo GFSI?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">A Templum conduz e orienta a sua equipe na implementação da FSSC 22000, da análise de perigos à auditoria. Conte o seu cenário e peça uma proposta.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=iso-22000&amp;utm_term=meio&amp;norma=FSSC%2022000" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="fssc-22000" style="text-decoration:none;">Pedir proposta <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+
+<h2 id="fssc">ISO 22000, FSSC 22000 e APPCC: qual a diferença</h2>
+<p>As três aparecem juntas em contratos e editais, mas têm papéis diferentes. A ISO 22000 é uma <strong>norma</strong> de sistema de gestão. A FSSC 22000 é um <strong>esquema de certificação</strong> construído sobre ela. O APPCC (HACCP) é um <strong>método</strong> de análise de perigos, que está dentro das outras duas.</p>
+<table>
+<thead><tr><th></th><th>ISO 22000</th><th>FSSC 22000</th><th>APPCC / HACCP</th></tr></thead>
+<tbody>
+<tr><td>O que é</td><td>Norma de sistema de gestão da segurança de alimentos</td><td>Esquema de certificação</td><td>Método de análise de perigos e pontos críticos de controle</td></tr>
+<tr><td>Quem publica</td><td>ISO</td><td>Fundação FSSC</td><td>Codex Alimentarius (CXC 1-1969)</td></tr>
+<tr><td>Composição</td><td>Sistema de gestão, princípios do HACCP e PPR</td><td>ISO 22000, PPR setoriais (ISO 22002) e requisitos adicionais do esquema</td><td>7 princípios e 12 etapas de aplicação</td></tr>
+<tr><td>Reconhecida pelo GFSI?</td><td>Não, sozinha</td><td>Sim</td><td>Não, quando a certificação se baseia só no Codex</td></tr>
+<tr><td>Quando faz sentido</td><td>Organizar o sistema por decisão própria ou como primeira etapa</td><td>Exigência de grandes redes, indústrias e exportação</td><td>Base obrigatória de qualquer sistema e exigência sanitária em vários segmentos</td></tr>
+<tr><td>Validade do certificado</td><td>3 anos, com manutenções anuais</td><td>3 anos, com manutenções anuais e auditoria não anunciada</td><td>Definida pelo organismo certificador</td></tr>
+</tbody>
+</table>
+<p><strong>Sobre a FSSC 22000.</strong> O esquema soma a ISO 22000, os programas de pré-requisitos setoriais (na Versão 7, pela série ISO 22002:2025, dividida em partes por setor) e requisitos adicionais, como food defense, food fraud, alergênicos, monitoramento ambiental e cultura de segurança de alimentos. A lista completa está em <a href="/requisitos-fssc-22000/">requisitos da FSSC 22000</a>.</p>
+<p>A <a href="/fssc-22000-versao-7/">Versão 7 da FSSC 22000</a> foi publicada em 1º de maio de 2026. Auditorias na Versão 6 seguem até 30 de abril de 2027, e as auditorias iniciais na Versão 7 começam em 1º de maio de 2027, segundo a <a href="https://www.fssc.com/fssc-22000/version-7-faq/" target="_blank" rel="noopener">FSSC</a>.</p>
+<p>Estar certificado na ISO 22000 <strong>não</strong> significa atender à FSSC. Faltam os PPR setoriais e os requisitos adicionais, e é neles que costumam aparecer as não conformidades de quem faz a transição. O caminho de uma para a outra está em <a href="/fssc-22000-vs-iso-22000-na-pratica/">FSSC 22000 e ISO 22000 na prática</a>. Se a dúvida é qual esquema o seu cliente aceita, compare <a href="/diferenca-entre-os-programas-do-gfsi/">FSSC, IFS e BRC</a>.</p>
+<p><strong>Sobre o APPCC.</strong> Existe certificação HACCP/APPCC de terceira parte, em que um organismo certificador audita o plano com base no Codex Alimentarius. Algumas são acreditadas, outras não. Esses certificados não estão entre os esquemas reconhecidos pelo GFSI que redes e indústrias pedem (FSSC 22000, BRCGS, IFS, SQF). Antes de contratar, confira se o certificado é acreditado e se o seu cliente aceita.</p>
+<p>No vídeo abaixo, da série Descomplicando a FSSC 22000, a Cristina Bollis explica a diferença entre FSSC 22000 e ISO 22000 e por que grandes compradores exigem a FSSC.</p>
+<figure class="post-video"><iframe width="720" height="405" src="https://www.youtube.com/embed/rD7g7QsaN7Q" title="FSSC 22000 ou ISO 22000: por que a indústria exige" data-upload="2024-11-26" data-duration="PT3M20S" data-desc="Cristina Bollis explica a diferença entre FSSC 22000 e ISO 22000 e por que grandes compradores exigem a FSSC." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe><figcaption>FSSC 22000 ou ISO 22000: por que a indústria exige. Série Descomplicando a FSSC 22000, com Cristina Bollis (Templum).</figcaption></figure>
+
+<h2 id="documentos">Documentos e registros que a ISO 22000 pede</h2>
+<p>A norma chama tudo de "informação documentada" (cláusula 7.5). O formato é livre, mas o que está escrito precisa corresponder ao que acontece na fábrica, e os registros precisam provar isso. O auditor pede:</p>
+<ul>
+<li><strong>escopo do SGSA</strong> (4.3), com produtos, processos e unidades;</li>
+<li><strong>política de segurança de alimentos</strong> (5.2) e objetivos com indicadores;</li>
+<li><strong>PPR</strong> descritos e com registros de execução: limpeza, pragas, manutenção, água, higiene pessoal, controle de fornecedores;</li>
+<li><strong>análise de perigos</strong>: descrição de matérias-primas e produtos, uso pretendido, fluxogramas verificados no local e avaliação de cada perigo;</li>
+<li><strong>plano de controle de perigos</strong> (8.5.4), com PCC, oPRP, limites, critérios, monitoramento e correções;</li>
+<li>registros de <strong>monitoramento, validação e verificação</strong> das medidas de controle;</li>
+<li><strong>rastreabilidade</strong>, com teste executado e balanço de massa;</li>
+<li>plano de <strong>emergência</strong> e de <strong>retirada e recolhimento</strong>, com simulação registrada;</li>
+<li>registros de <strong>competência</strong> e treinamento da equipe;</li>
+<li>relatórios de <strong>auditoria interna</strong> (9.2), ata da <strong>análise crítica</strong> (9.3) e tratamento de não conformidades.</li>
+</ul>
+<p>Procedimento bem escrito com planilha de monitoramento em branco gera não conformidade.</p>
+
+<h2 id="implementacao">Como implementar a ISO 22000, passo a passo</h2>
+<p>Quem implanta o sistema é a própria empresa. Uma consultoria conduz e orienta a equipe em cada etapa, mas a rotina, os registros e as decisões são de quem opera. A sequência abaixo é a mais comum:</p>
+<ol>
+<li><strong>Diagnóstico.</strong> Compare a operação atual com a norma e com as exigências sanitárias que já valem para a empresa. O resultado é a lista de lacunas.</li>
+<li><strong>Escopo e equipe.</strong> Defina produtos, linhas e unidades que entram. Nomeie o líder e a equipe de segurança de alimentos, com pessoas de produção, qualidade, manutenção e compras.</li>
+<li><strong>Base de PPR.</strong> Ajuste higiene, infraestrutura, pragas, água, manutenção e fornecedores antes de montar o plano de controle.</li>
+<li><strong>Descrição e fluxogramas.</strong> Descreva matérias-primas, produtos e uso pretendido. Desenhe os fluxogramas e confira cada um caminhando pela linha.</li>
+<li><strong>Análise de perigos.</strong> Identifique perigos biológicos, químicos, físicos e alergênicos em cada etapa. Avalie e escolha as medidas de controle.</li>
+<li><strong>Plano de controle de perigos.</strong> Classifique cada medida como PCC ou oPRP, defina limites e critérios, monitoramento, correção e responsáveis. Valide as medidas antes de usar.</li>
+<li><strong>Sistema de gestão.</strong> Política, objetivos, riscos do sistema, comunicação, controle de documentos, rastreabilidade e plano de emergência.</li>
+<li><strong>Treinamento e operação.</strong> Treine quem executa e rode o sistema por um período com registros completos, para que haja evidência na auditoria.</li>
+<li><strong>Auditoria interna e análise crítica.</strong> Audite o sistema inteiro, trate as não conformidades e faça a análise crítica com a direção.</li>
+<li><strong>Auditoria de certificação.</strong> Contrate um organismo certificador acreditado e passe pelos estágios 1 e 2.</li>
+</ol>
+<p>Se o destino final for a FSSC 22000, planeje desde o passo 3 com os PPR setoriais e os requisitos adicionais do esquema.</p>
+
+<h2 id="certificar">Etapas da certificação ISO 22000</h2>
+<p>Quem emite o certificado é um <strong>organismo certificador acreditado</strong>, pela Cgcre/Inmetro ou por um acreditador membro do IAF. A ISO não certifica, e a consultoria também não.</p>
+<table>
+<thead><tr><th>Etapa</th><th>O que acontece</th><th>Quando</th></tr></thead>
+<tbody>
+<tr><td>Estágio 1</td><td>O auditor verifica se o sistema foi planejado e documentado conforme a norma: escopo, análise de perigos, plano de controle, auditoria interna e análise crítica</td><td>Depois que o sistema está rodando, com registros</td></tr>
+<tr><td>Estágio 2</td><td>Auditoria com a operação em funcionamento. O auditor caminha o processo, entrevista quem executa e amostra registros</td><td>Após o estágio 1 e a correção das pendências apontadas</td></tr>
+<tr><td>Certificado</td><td>Emitido pelo organismo depois do tratamento das não conformidades do estágio 2</td><td>Vale 3 anos</td></tr>
+<tr><td>Manutenções</td><td>Auditorias de acompanhamento, por amostragem do sistema</td><td>Uma por ano, no 1º e no 2º ano do ciclo</td></tr>
+<tr><td>Recertificação</td><td>Nova auditoria completa para renovar o certificado por mais 3 anos</td><td>Antes do vencimento</td></tr>
+</tbody>
+</table>
+<p>Na FSSC 22000 há ainda uma <strong>auditoria não anunciada</strong> obrigatória dentro do ciclo, que chega sem aviso em dia de produção. O passo a passo completo do esquema está em <a href="/certificacao-fssc-22000/">certificação FSSC 22000: etapas, auditoria e custo</a>.</p>
+
+<h2 id="prazo">Quanto tempo leva para implementar e certificar a ISO 22000</h2>
+<p>Não existe prazo único. O tempo depende mais do ponto de partida do que da norma. Os fatores que mais pesam:</p>
+<ul>
+<li><strong>Estado das boas práticas.</strong> Quem já cumpre as exigências sanitárias e tem PPR rodando ganha meses. Quem precisa de obra ou de troca de equipamento perde.</li>
+<li><strong>Tamanho do escopo.</strong> Número de produtos, linhas, turnos e unidades.</li>
+<li><strong>Complexidade do processo.</strong> Alimento de alto risco, alergênicos e várias etapas de processamento pedem análise de perigos mais longa.</li>
+<li><strong>Disponibilidade da equipe.</strong> O líder de segurança de alimentos precisa de horas reservadas na agenda para o sistema.</li>
+<li><strong>Tempo de registros.</strong> O organismo quer ver o sistema funcionando, com histórico de monitoramento, auditoria interna e análise crítica.</li>
+</ul>
+
+<h2 id="custo">Quanto custa a certificação ISO 22000</h2>
+<p>O investimento tem três partes: a auditoria do organismo certificador, a consultoria (se a empresa contratar) e as adequações internas. Os fatores que mudam a conta:</p>
+<ul>
+<li><strong>Dias de auditoria</strong>, que o organismo calcula pelo número de pessoas, de estudos HACCP e de unidades;</li>
+<li><strong>adequações de infraestrutura</strong> apontadas no diagnóstico, como pisos, barreiras sanitárias, controle de pragas e água;</li>
+<li><strong>análises laboratoriais</strong> para validar medidas de controle e monitorar o ambiente;</li>
+<li><strong>horas da equipe interna</strong> dedicadas ao sistema;</li>
+<li><strong>escolha do esquema.</strong> A FSSC 22000 inclui a auditoria não anunciada e requisitos adicionais;</li>
+<li><strong>manutenções anuais</strong> e recertificação, que entram no custo do ciclo de 3 anos.</li>
+</ul>
+<p>Compare os dias de auditoria propostos por mais de um organismo acreditado para o mesmo escopo. Veja como escolher em <a href="/fssc-22000-organismos-certificadores-brasil/">organismos certificadores FSSC 22000 no Brasil</a>.</p>
 
 <h2 id="ganha">O que a empresa ganha</h2>
 <ul>
-<li><strong>Acesso a mercado.</strong> Grandes compradores trabalham com fornecedores certificados; sem certificado, muitas conversas comerciais nem começam;</li>
-<li><strong>Menos auditoria de cliente.</strong> Uma auditoria de certificação substitui várias auditorias de comprador — dias de fábrica que voltam para a operação;</li>
-<li><strong>Menos perda.</strong> Sistema que controla perigo controla também retrabalho, devolução e descarte. Veja <a href="/voce-sabe-se-esta-perdendo-dinheiro-com-sua-producao-de-alimentos/">se você está perdendo dinheiro na produção</a>;</li>
-<li><strong>Redução de risco jurídico e de imagem.</strong> Rastreabilidade testada e recolhimento ensaiado mudam completamente a resposta a um incidente;</li>
-<li><strong>Integração.</strong> Com a Estrutura de Alto Nível, o SGSA se integra à ISO 9001 e às demais normas de gestão sem duplicar documentação.</li>
+<li><strong>Acesso a mercado.</strong> Grandes compradores trabalham com fornecedores certificados;</li>
+<li><strong>menos auditoria de cliente</strong>, porque uma auditoria de certificação pode substituir várias auditorias de comprador;</li>
+<li><strong>menos perda</strong> com retrabalho, devolução e descarte. Veja <a href="/voce-sabe-se-esta-perdendo-dinheiro-com-sua-producao-de-alimentos/">se você está perdendo dinheiro na produção</a>;</li>
+<li><strong>integração</strong> com a ISO 9001 e outras normas de gestão, sem duplicar documentos.</li>
 </ul>
 
 <h2 id="erros">As falhas mais comuns na implementação</h2>
 <ul>
-<li><strong>Fluxograma de escritório.</strong> Desenhado em reunião e nunca verificado no chão de fábrica — o auditor caminha o processo com ele na mão;</li>
-<li><strong>Análise de perigos copiada</strong> de outra empresa ou de modelo, com perigos que não existem no seu processo e sem os que existem;</li>
-<li><strong>PCC por tradição</strong>, sem lastro na análise, e perigo significativo controlado por oPRP sem validação;</li>
+<li><strong>Fluxograma de escritório.</strong> Desenhado em reunião e nunca conferido no chão de fábrica. O auditor caminha o processo com ele na mão;</li>
+<li><strong>análise de perigos copiada</strong> de outra empresa ou de modelo, com perigos que não existem no seu processo e sem os que existem;</li>
+<li><strong>PCC por tradição</strong>, sem base na análise, e perigo significativo controlado por oPRP sem validação;</li>
 <li><strong>PPR frágil.</strong> Nenhum plano HACCP se sustenta sobre higiene e infraestrutura ruins;</li>
-<li><strong>Rastreabilidade só no papel.</strong> Sem teste executado, cronometrado e com balanço de massa fechado;</li>
-<li><strong>Direção ausente.</strong> A cláusula 5 pede liderança demonstrada, e a ata da análise crítica é a prova principal.</li>
+<li><strong>rastreabilidade só no papel</strong>, sem teste executado, cronometrado e com balanço de massa fechado;</li>
+<li><strong>direção ausente.</strong> A cláusula 5 pede liderança demonstrada, e a ata da análise crítica é a prova principal.</li>
 </ul>
-<p>Mais falhas, com o que fazer em cada uma, em <a href="/falhas-sistema-gestao-seguranca-alimentos/">falhas na implementação do SGSA</a> e <a href="/iso-22000-falhas-auditoria-parte-ii/">parte II</a>.</p>
+<p>Mais falhas, com o que fazer em cada uma, em <a href="/falhas-sistema-gestao-seguranca-alimentos/">falhas na implementação do SGSA</a> e na <a href="/iso-22000-falhas-auditoria-parte-ii/">parte II</a>. Para sustentar o sistema no dia a dia, leia sobre <a href="/cultura-de-seguranca-de-alimentos-como-implementar-de-forma-pratica-continua-e-auditavel-nas-empresas/">cultura de segurança de alimentos de forma auditável</a>.</p>
 
-<h2>Leia mais</h2>
+<h2 id="legislacao">ISO 22000 e a legislação brasileira</h2>
+<p>A certificação é voluntária e não substitui nenhuma obrigação legal. Registro, licenciamento, boas práticas de fabricação, rotulagem e as exigências da vigilância sanitária e, para produtos de origem animal, do Ministério da Agricultura continuam valendo.</p>
+<p>A própria norma cobra que a legislação aplicável seja identificada e atendida, e o auditor confere isso.</p>
+<p>A ordem que funciona é cumprir a lei primeiro e organizar o sistema sobre ela. Veja <a href="/boas-praticas-de-fabricacao-e-legislacao-brasileira/">boas práticas de fabricação e a legislação brasileira</a>.</p>
+
+<h2 id="curso">Curso de ISO 22000: ajuda, mas não certifica a empresa</h2>
+<p>O curso forma <strong>pessoas</strong>. O certificado da <strong>empresa</strong> só sai depois da auditoria de um organismo acreditado.</p>
+<p>Os cursos mais úteis para a equipe são três:</p>
+<ul>
+<li><strong>interpretação da norma</strong>, para quem vai montar e manter o sistema;</li>
+<li><strong>auditor interno</strong>, para quem vai conduzir a auditoria interna exigida na cláusula 9.2;</li>
+<li><strong>HACCP/APPCC</strong>, para a equipe que faz a análise de perigos e o plano de controle.</li>
+</ul>
+<p>Esses cursos ajudam a provar a competência pedida na cláusula 7.2. O sistema só fica pronto quando roda com registros.</p>
+
+<p class="post-cta"><strong>Próximo passo:</strong> <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=iso-22000&amp;norma=FSSC%2022000">Pedir proposta</a> · <a href="https://templum.com.br/consultoria/fssc-22000/">Consultoria Templum FSSC 22000</a> · <a href="/certificacao-fssc-22000/">Etapas da certificação FSSC</a></p>
+<div class="banner-sgsa" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Quer levar a sua empresa à FSSC 22000?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Mais de 2.000 empresas certificadas com a condução da Templum. Conte o seu escopo e peça uma proposta.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=iso-22000&amp;utm_term=fechamento&amp;norma=FSSC%2022000" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="fssc-22000" style="text-decoration:none;">Pedir proposta <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+
+<h2 id="para-continuar">Para continuar: outros guias sobre segurança de alimentos</h2>
 <ul>
 <li><a href="/fssc-22000/">FSSC 22000: o que é e como funciona o esquema</a></li>
-<li><a href="/requisitos-fssc-22000/">Requisitos da FSSC 22000: os três blocos e os 18 adicionais</a></li>
 <li><a href="/certificacao-fssc-22000/">Certificação FSSC 22000: etapas, auditoria e custo</a></li>
+<li><a href="/requisitos-fssc-22000/">Requisitos da FSSC 22000: os três blocos e os requisitos adicionais</a></li>
+<li><a href="/fssc-22000-vs-iso-22000-na-pratica/">FSSC 22000 e ISO 22000 na prática: diferença e quando migrar</a></li>
 <li><a href="/haccp-o-que-e/">HACCP (APPCC): o que é e como montar o plano</a></li>
-<li><a href="/o-que-e-seguranca-dos-alimentos/">O que é segurança dos alimentos</a></li>
-<li><a href="/cultura-de-seguranca-de-alimentos-como-implementar-de-forma-pratica-continua-e-auditavel-nas-empresas/">Cultura de segurança de alimentos, de forma auditável</a></li>
 <li><a href="/fssc-22000-versao-7/">FSSC 22000 Versão 7: o que muda e o prazo</a></li>
+<li><a href="/o-que-e-seguranca-dos-alimentos/">O que é segurança dos alimentos</a></li>
 <li><a href="/diferenca-entre-os-programas-do-gfsi/">FSSC, IFS e BRC: qual é a diferença</a></li>
 </ul>
