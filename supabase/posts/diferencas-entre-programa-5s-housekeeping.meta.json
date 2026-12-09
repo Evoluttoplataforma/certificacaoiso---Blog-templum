@@ -1,5 +1,26 @@
 {
-  "title": "5S e housekeeping: diferença e quando usar cada um",
-  "seo_title": "5S e housekeeping: diferença e quando usar cada um",
-  "seo_description": "Housekeeping é limpeza operacional; 5S é método completo com padronização e disciplina. Compare escopo, ISO 9001 e como não confundir na auditoria."
+ "title": "5S e housekeeping: diferença e quando usar cada um",
+ "seo_title": "5S e housekeeping: diferença e quando usar cada um",
+ "seo_description": "Housekeeping é limpeza operacional; 5S é método completo com padronização e disciplina. Compare escopo, ISO 9001 e como não confundir na auditoria.",
+ "faq": [
+  {
+   "pergunta": "Qual a diferença entre 5S e housekeeping?",
+   "resposta": "<p><strong>Housekeeping</strong> é limpeza e arrumação do ambiente — uma prática operacional. O <strong>5S</strong> é um programa de mudança de comportamento em cinco etapas, que inclui a limpeza mas não para nela: vai até padronizar e sustentar por disciplina. Todo 5S tem housekeeping dentro; nem todo housekeeping vira 5S.</p>"
+  },
+  {
+   "pergunta": "Housekeeping é suficiente para a minha empresa?",
+   "resposta": "<p>Depende do objetivo. Se a meta é ambiente limpo e seguro, housekeeping resolve. Se a meta é reduzir desperdício, tempo de procura, retrabalho e variação de processo, é preciso ir aos dois últimos sensos do 5S — os que transformam o esforço pontual em padrão que se mantém sozinho.</p>"
+  },
+  {
+   "pergunta": "O 5S serve para escritório?",
+   "resposta": "<p>Serve, e costuma dar retorno rápido. Os desperdícios só mudam de forma: pasta duplicada, arquivo sem padrão de nome, e-mail que ninguém acha, aprovação parada. O senso de utilização aplicado a arquivos digitais e o de padronização aplicado a nomenclatura resolvem problemas que ninguém enxergava como desperdício.</p>"
+  }
+ ],
+ "published_at": "2024-06-13T16:12:32+00:00",
+ "tags": [
+  "5S",
+  "housekeeping",
+  "programa 5S",
+  "qualidade"
+ ]
 }

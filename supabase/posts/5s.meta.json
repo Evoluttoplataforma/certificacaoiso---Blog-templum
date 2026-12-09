@@ -1,40 +1,72 @@
 {
- "title": "5S: o que é, os 5 sensos e como implementar na empresa",
- "seo_title": "5S: o que é, os 5 sensos e como implementar na empresa",
- "seo_description": "O que é 5S (Seiri a Shitsuke), passo a passo de implantação, exemplos e relação com ISO 9001. Guia prático para indústria, serviços e obras.",
- "tldr": "O 5S usa cinco sensos: utilização, organização, limpeza, padronização e disciplina. Melhora segurança, produtividade e padrão no ambiente de trabalho. Não é requisito explícito da ISO 9001, mas facilita evidências de ordem e ambiente (7.1.4). Comece por área piloto e audite o 5º S.",
+ "title": "5S: o que é, os 5 sensos e como implantar na empresa",
+ "tldr": "O 5S é um método japonês de organização do trabalho com cinco sensos: utilização (Seiri), organização (Seiton), limpeza (Seiso), padronização (Seiketsu) e disciplina (Shitsuke). Comece por uma área piloto, siga essa ordem e sustente o padrão com auditoria periódica. A ISO 9001 não exige o 5S, mas ele gera evidências para o requisito 7.1.4.",
+ "seo_title": "Programa 5S: o que é, os 5 sensos e checklist de auditoria",
+ "seo_description": "5S é o método japonês dos 5 sensos: Seiri, Seiton, Seiso, Seiketsu e Shitsuke. Veja a tabela com exemplos, o passo a passo e um checklist de auditoria.",
  "faq": [
   {
-   "pergunta": "O que é o 5S?",
-   "resposta": "<p>O <strong>5S</strong> é um programa de organização do trabalho com cinco sensos japoneses: utilização, organização, limpeza, padronização e disciplina. Serve para indústria, serviços, obras e escritórios.</p>\n<p><a href=\"#o-que-e-um-sistema-5s\">Definição completa</a> · <a href=\"#quais-sao-os-5-sensos-de-5s\">Os cinco sensos</a>.</p>"
+   "pergunta": "O que é o 5S e quais são os 5 sensos?",
+   "resposta": "<p>O <strong>5S</strong> é um método japonês de organização do local de trabalho baseado em cinco sensos: <strong>Seiri</strong> (utilização), <strong>Seiton</strong> (organização), <strong>Seiso</strong> (limpeza), <strong>Seiketsu</strong> (padronização) e <strong>Shitsuke</strong> (disciplina). Serve para indústria, serviços, obras e escritórios.</p>\n<p><a href=\"#o-que-e-um-sistema-5s\">Definição completa</a> · <a href=\"#quais-sao-os-5-sensos-de-5s\">Tabela dos cinco sensos</a>.</p>"
   },
   {
-   "pergunta": "Quais são os 5 sensos do 5S?",
-   "resposta": "<p><strong>Seiri</strong> (utilização): separar o necessário do desnecessário. <strong>Seiton</strong> (organização): um lugar para cada item. <strong>Seiso</strong> (limpeza): manter limpo e achar a causa da sujeira. <strong>Seiketsu</strong> (padronização): rotina e regras visíveis. <strong>Shitsuke</strong> (disciplina): sustentar o hábito.</p>"
+   "pergunta": "Qual a ordem correta do 5S?",
+   "resposta": "<p>Seiri, Seiton, Seiso, Seiketsu e Shitsuke. Primeiro se separa o necessário, depois se dá um lugar a cada item, limpa-se inspecionando, cria-se o padrão e sustenta-se o hábito com auditoria. <a href=\"#ordem-correta-do-5s\">Por que a ordem importa</a>.</p>"
   },
   {
-   "pergunta": "5S é obrigatório na ISO 9001?",
-   "resposta": "<p>Não como nome de requisito. A <a href=\"/iso-9001/\">ISO 9001</a> exige ambiente controlado, processos padronizados e melhoria contínua, e o 5S ajuda a mostrar isso na prática, sobretudo na cláusula 7.1.4. Detalhes em <a href=\"/programa-5s-e-a-iso-9001/\">programa 5S e ISO 9001</a>.</p>"
+   "pergunta": "Qual é o significado de 5S em português?",
+   "resposta": "<p>5S vem de cinco palavras japonesas que começam com S. No Brasil, elas foram traduzidas como <strong>sensos</strong>: senso de utilização, de organização, de limpeza, de padronização (ou saúde e higiene) e de disciplina (ou autodisciplina).</p>"
   },
   {
-   "pergunta": "Por onde começar a implementar o 5S?",
-   "resposta": "<p>Pelo <strong>Seiri</strong>, em uma <strong>área piloto</strong>. Implantação na empresa inteira de uma vez vira mutirão e some em poucos meses. Conclua os cinco sensos na piloto, registre antes e depois, depois expanda.</p>\n<p><a href=\"#como-implementar-o-programa-5s-na-sua-empresa\">Passo a passo no artigo</a>.</p>"
+   "pergunta": "Quais são os 5 pilares do 5S?",
+   "resposta": "<p>Pilares é outro nome para os cinco sensos, usado por exemplo no livro de Hiroyuki Hirano, <em>5 Pillars of the Visual Workplace</em>. São os mesmos Seiri, Seiton, Seiso, Seiketsu e Shitsuke.</p>"
   },
   {
-   "pergunta": "Existe certificação de 5S?",
-   "resposta": "<p>Não há norma ISO nem certificado oficial de 5S reconhecido pelo Inmetro. Selos de consultorias podem motivar o time, mas não substituem <a href=\"/iso-9001/\">certificação ISO 9001</a>. Compare <a href=\"/programas-5s-e-8s-diferencas-e-aplicacoes/\">5S e 8S</a> se a dúvida for qual programa adotar.</p>"
+   "pergunta": "Como aplicar o 5S na empresa?",
+   "resposta": "<p>Comece pelo <strong>Seiri</strong> em uma <strong>área piloto</strong>, com apoio visível da liderança e um coordenador organizado. Conclua os cinco sensos na piloto, registre o antes e o depois, faça a primeira auditoria e só então expanda. Implantar na empresa inteira de uma vez vira mutirão e perde força em poucos meses.</p>\n<p><a href=\"#como-implementar-o-programa-5s-na-sua-empresa\">Passo a passo no artigo</a>.</p>"
   },
   {
-   "pergunta": "Quanto tempo leva para ver resultado do 5S?",
-   "resposta": "<p>Mudança visual costuma aparecer em dias ou semanas na área piloto. Disciplina (5º S) exige meses de auditoria interna, indicadores e liderança presente.</p>"
+   "pergunta": "Quais são os 7 passos do programa 5S?",
+   "resposta": "<p>Não existe um roteiro oficial de 7 passos. Cada empresa ou autor divide a implantação de um jeito. Este artigo usa 9 etapas, que seguem a ordem dos sensos: liderança e comitê, área piloto, treinamento, Seiri, Seiton, Seiso, Seiketsu, Shitsuke e expansão. <a href=\"#como-implementar-o-programa-5s-na-sua-empresa\">Veja as etapas</a>.</p>"
   },
   {
    "pergunta": "5S serve só para chão de fábrica?",
-   "resposta": "<p>Não. Estoque, hospital, obra, escritório e home office usam a mesma lógica: descarte, lugar definido, limpeza, padrão e hábito.</p>"
+   "resposta": "<p>Não. Estoque, hospital, obra, escritório e home office usam a mesma lógica: descarte, lugar definido, limpeza, padrão e hábito. No escritório, o 5S vale também para arquivos digitais, pastas e e-mail.</p>"
+  },
+  {
+   "pergunta": "Como implantar o 5S em casa?",
+   "resposta": "<p>Escolha um cômodo ou um armário por vez. Separe o que não usa (Seiri), dê um lugar para cada coisa (Seiton), limpe (Seiso), combine regras com a família (Seiketsu) e revise o espaço toda semana (Shitsuke).</p>"
+  },
+  {
+   "pergunta": "Quais as vantagens e desvantagens do 5S?",
+   "resposta": "<p>As vantagens são menos tempo perdido, menos acidentes, problemas visíveis mais cedo e uma base para a ISO 9001. A principal desvantagem é o descrédito da equipe quando o programa vira campanha e não se sustenta. <a href=\"#por-que-implementar-o-programa\">Vantagens, desvantagens e cuidados</a>.</p>"
+  },
+  {
+   "pergunta": "Quanto tempo leva para ver resultado do 5S?",
+   "resposta": "<p>A mudança visual costuma aparecer em dias ou semanas na área piloto. A disciplina (5º S) exige meses de auditoria interna, indicadores e liderança presente.</p>"
   },
   {
    "pergunta": "Por que o 5S não se sustenta na maioria das empresas?",
-   "resposta": "<p>Porque param no terceiro senso. Seiri, Seiton e Seiso dão resultado rápido; Seiketsu e Shitsuke exigem padrão, auditoria e exemplo da liderança. Sem os dois últimos, a área volta ao estado original em poucos meses.</p>"
+   "resposta": "<p>Porque muitas param no terceiro senso. Seiri, Seiton e Seiso dão resultado rápido. Seiketsu e Shitsuke exigem padrão, auditoria e exemplo da liderança. Sem os dois últimos, a área volta ao estado original em poucos meses. <a href=\"#checklist-de-auditoria-5s\">Checklist de auditoria do 5S</a>.</p>"
+  },
+  {
+   "pergunta": "O que significa 6S?",
+   "resposta": "<p>O 6S acrescenta a <strong>segurança</strong> como sexto senso ao 5S. Já o 8S soma determinação e união, treinamento e economia. Comparação em <a href=\"/programas-5s-e-8s-diferencas-e-aplicacoes/\">programas 5S e 8S</a>.</p>"
+  },
+  {
+   "pergunta": "Existe certificação de 5S?",
+   "resposta": "<p>Não há norma ISO nem certificação acreditada de 5S. Certificados emitidos por empresas ou consultorias podem motivar a equipe, mas não substituem a <a href=\"/iso-9001/\">certificação ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "5S é obrigatório na ISO 9001?",
+   "resposta": "<p>Não. A <a href=\"/iso-9001/\">ISO 9001</a> não cita o 5S, mas exige ambiente adequado para a operação dos processos (requisito 7.1.4), e o 5S ajuda a gerar essa evidência. Detalhes em <a href=\"/programa-5s-e-a-iso-9001/\">programa 5S e ISO 9001</a>.</p>"
   }
+ ],
+ "published_at": "2023-03-31T09:39:26+00:00",
+ "tags": [
+  "5S",
+  "programa 5S",
+  "qualidade",
+  "housekeeping",
+  "ISO 9001"
  ]
 }

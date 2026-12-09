@@ -1,130 +1,184 @@
-<p><strong>Como fazer um fluxograma de processo:</strong> delimite início e fim, liste atividades e decisões na ordem real, desenhe com símbolos padronizados (retângulo, losango, setas), valide com quem executa e publique versão revisada. O <strong>fluxograma de processo</strong> é o desenho dessa sequência: entradas, saídas e responsáveis visíveis sem depender só de oralidade.</p>
-<p>Guia do blog Certificação ISO, da <a href="https://templum.com.br/iso-9001/"><strong>Templum Consultoria</strong></a>. Para <a href="/iso-9001/">ISO 9001</a> e auditoria: <a href="/mapeamento-de-processos-e-a-iso-9001/">mapeamento de processos (4.4)</a> · <a href="/gestao-processos-iso-9001-2026-requisito-4-4/">gestão de processos na 2026</a> · <a href="/instrucao-de-trabalho-it/">instrução de trabalho</a> · <a href="/as-sete-ferramentas-da-qualidade/">ferramentas da qualidade</a>.</p>
-<p><strong>Neste artigo:</strong></p>
-<ul>
-<li><a href="#o-que-e">O que é fluxograma de processo</a></li>
-<li><a href="#para-que-serve">Para que serve</a></li>
-<li><a href="#tipos">Tipos: linear, funcional e outros</a></li>
-<li><a href="#simbolos">Simbologia</a></li>
-<li><a href="#passo-a-passo">Como fazer passo a passo</a></li>
-<li><a href="#iso-9001">Fluxograma e ISO 9001</a></li>
-<li><a href="#ferramentas">Ferramentas para desenhar</a></li>
-<li><a href="#dicas">Dicas e análise crítica</a></li>
-</ul>
+<style>.banner-sgq{position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px}.banner-sgq>div{min-width:0}.banner-sgq img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none}.banner-sgq strong{display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px}.banner-sgq p{font-size:14.5px;color:var(--text-mid);margin:0 0 14px}.banner-sgq a.btn{text-decoration:none}.banner-sgq a.btn::after{content:"";position:absolute;inset:0}@media(max-width:560px){.banner-sgq{flex-direction:column;align-items:flex-start}}</style>
+<p id="respostas-diretas"><strong>Fluxograma</strong> é a representação gráfica de um processo: mostra, em ordem, as etapas, as decisões, as entradas e as saídas, desenhadas com símbolos padronizados ligados por setas.</p>
+<p id="deo-qa-flux-o-que">O <strong>fluxograma de processo</strong> responde a quatro perguntas em uma página: onde o processo começa, o que vem depois, onde o caminho se divide e onde termina.</p>
+<p>Os símbolos mais usados seguem a <strong>ISO 5807</strong>, norma de 1985 confirmada pela ISO em 2019, que partiu do padrão criado pela ANSI nos anos 1960.</p>
+<p>Os cinco símbolos básicos são a elipse (início e fim), o retângulo (atividade), o losango (decisão), o paralelogramo (entrada e saída de dados) e a seta (sentido do fluxo).</p>
+<p>O fluxograma é uma das <a href="/as-sete-ferramentas-da-qualidade/">sete ferramentas da qualidade</a>.</p>
+<p>A ISO 9001 não exige fluxograma pelo nome. O requisito 4.4 pede que a empresa determine a sequência e a interação dos seus processos, e o fluxograma é a forma mais comum de mostrar isso.</p>
+<p>Guia do blog Certificação ISO, da <a href="https://templum.com.br/iso-9001/"><strong>Templum Consultoria</strong></a>. Atualizado em 9 de dezembro de 2026. Leituras ligadas: <a href="/mapeamento-de-processos-e-a-iso-9001/">mapeamento de processos (4.4)</a> · <a href="/gestao-processos-iso-9001-2026-requisito-4-4/">gestão de processos na ISO 9001:2026</a> · <a href="/instrucao-de-trabalho-it/">instrução de trabalho</a>.</p>
 
 <div class="post-portas">
-  <a href="#respostas-diretas"><strong>Respostas diretas</strong><span>Definição, passos</span></a>
-  <a href="#ferramentas"><strong>Ferramentas</strong><span>Desenhar mapa</span></a>
+  <a href="#simbolos"><strong>Símbolos</strong><span>Tabela com 16 formas</span></a>
+  <a href="#exemplos"><strong>Exemplos</strong><span>5 fluxogramas prontos</span></a>
+  <a href="#modelo"><strong>Modelo em PDF</strong><span>Para imprimir</span></a>
   <a href="/mapeamento-de-processos-e-a-iso-9001/"><strong>Mapeamento ISO</strong><span>Requisito 4.4</span></a>
-  <a href="/exemplos-mapeamento-de-processos-iso-9001/"><strong>Exemplos</strong></a>
 </div>
 
+<p><strong>Neste artigo:</strong></p>
+<ul>
+<li><a href="#o-que-e">O que é fluxograma e para que serve</a></li>
+<li><a href="#simbolos">Símbolos do fluxograma (tabela)</a></li>
+<li><a href="#tipos">Tipos de fluxograma</a></li>
+<li><a href="#passo-a-passo">Como fazer um fluxograma passo a passo</a></li>
+<li><a href="#exemplos">Exemplos de fluxograma de processo</a></li>
+<li><a href="#fluxograma-bpmn-mapeamento">Fluxograma, BPMN, mapeamento e BPM</a></li>
+<li><a href="#iso-9001">Fluxograma na ISO 9001</a></li>
+<li><a href="#dicas">Erros comuns e quando não usar</a></li>
+<li><a href="#ferramentas">Ferramentas para desenhar</a></li>
+</ul>
 
 <div id="deo-lote-plano-2026-10-14">
-<h3 id="deo-qa-flux-o-que">O que é fluxograma de processo?</h3>
-<p>Desenho da sequência de atividades, decisões, entradas, saídas e responsáveis. Serve para treinar equipe, achar gargalo e documentar o fluxo real (ISO 9001, requisito 4.4). <a href="#passo-a-passo">Como fazer passo a passo</a>.</p>
-<h3 id="deo-qa-flux-processo">Fluxograma de processo x mapa de processos: qual usar?</h3>
-<p>Mapa = visão macro dos processos do SGQ; fluxograma = detalhe de um fluxo. Use os dois: <a href="/mapeamento-de-processos-e-a-iso-9001/">mapeamento ISO 9001</a>.</p>
+<h2 id="o-que-e">O que é fluxograma de processo</h2>
+<p>Um fluxograma troca o texto corrido por um desenho que se lê de cima para baixo ou da esquerda para a direita. Cada forma tem um significado: o retângulo é uma tarefa, o losango é uma pergunta com duas saídas, a seta mostra para onde o trabalho vai. Quem nunca viu o processo entende a sequência em poucos minutos.</p>
+<p>A ideia é antiga. Em 1921, o casal de engenheiros Frank e Lillian Gilbreth apresentou o "gráfico de processo" à Sociedade Americana de Engenheiros Mecânicos (ASME). Nos anos 1960, a ANSI padronizou os símbolos, e a ISO adotou o padrão em 1970. A versão em vigor é a ISO 5807, de 1985.</p>
+<figure><img src="/wp-content/uploads/2026/12/fluxograma-exemplo-troca.webp" alt="Exemplo de fluxograma linear de atendimento de troca: cliente pede a troca, conferência do produto, decisões sobre política e estoque, troca, comprovante e fim" width="1200" height="1540" loading="lazy" decoding="async"><figcaption style="font-size:14px;line-height:1.45;color:var(--text-mid);margin-top:-8px;">Exemplo de fluxograma linear: atendimento de troca em loja, com duas decisões.</figcaption></figure>
+
+<h3 id="para-que-serve">Para que serve um fluxograma</h3>
+<ul>
+<li><strong>Treinar:</strong> a pessoa nova vê o processo inteiro antes de aprender cada tarefa.</li>
+<li><strong>Padronizar:</strong> todos fazem o mesmo caminho, e as exceções ficam desenhadas.</li>
+<li><strong>Achar gargalo:</strong> espera, retrabalho, aprovação duplicada e etapa sem dono aparecem no desenho.</li>
+<li><strong>Combinar responsabilidades:</strong> no fluxograma em raias, cada área vê onde entra e onde entrega.</li>
+<li><strong>Preparar auditoria:</strong> o auditor da ISO 9001 pergunta como o processo funciona, e o desenho ajuda a responder (<a href="#iso-9001">veja a seção da ISO 9001</a>).</li>
+</ul>
 </div>
 
 <div id="deo-lote-a3-2026-10-12">
-<h3 id="deo-qa-flux-simbolos">Quais símbolos usar em fluxograma de processo?</h3>
-<p>Retângulo para atividade, losango para decisão, seta para fluxo, elipse ou círculo para início/fim, documento para registro. Mantenha legenda na mesma página. <a href="#simbolos">Simbologia neste artigo</a>.</p>
-<h3 id="deo-qa-flux-9001">Fluxograma é obrigatório na ISO 9001?</h3>
-<p>Não por nome, mas o requisito 4.4 exige entender sequência e interação dos processos. Fluxograma é a forma mais comum de cumprir isso. <a href="/mapeamento-de-processos-e-a-iso-9001/">Mapeamento e ISO 9001</a>.</p>
+<h2 id="simbolos">Símbolos do fluxograma e o que significam</h2>
+<p id="deo-qa-flux-simbolos">A tabela abaixo reúne os 16 símbolos mais usados no fluxograma de processo, com os nomes do padrão ANSI e da ISO 5807. Para a maior parte dos processos de empresa, os cinco primeiros bastam.</p>
+<table>
+<thead><tr><th>Símbolo</th><th>Forma</th><th>Uso no fluxograma de processo</th></tr></thead>
+<tbody>
+<tr><td>Terminal (início ou fim)</td><td>Elipse ou retângulo de cantos arredondados</td><td>Onde o processo começa e onde termina</td></tr>
+<tr><td>Processo (atividade)</td><td>Retângulo</td><td>Uma etapa ou tarefa executada</td></tr>
+<tr><td>Decisão</td><td>Losango</td><td>Pergunta com duas saídas (sim ou não, aprovado ou reprovado)</td></tr>
+<tr><td>Entrada ou saída de dados</td><td>Paralelogramo</td><td>Informação que entra ou sai (pedido recebido, relatório emitido)</td></tr>
+<tr><td>Linha de fluxo</td><td>Seta</td><td>Ordem e sentido entre as etapas</td></tr>
+<tr><td>Documento</td><td>Retângulo com a base ondulada</td><td>Documento ou registro gerado ou consultado</td></tr>
+<tr><td>Vários documentos</td><td>Pilha de retângulos com a base ondulada</td><td>Várias vias ou um conjunto de documentos</td></tr>
+<tr><td>Dados armazenados</td><td>Cilindro</td><td>Sistema ou banco de dados onde a informação fica guardada</td></tr>
+<tr><td>Processo predefinido</td><td>Retângulo com barras duplas nas laterais</td><td>Subprocesso descrito em outro fluxograma</td></tr>
+<tr><td>Preparação</td><td>Hexágono alongado</td><td>Ajuste ou preparação antes de executar</td></tr>
+<tr><td>Operação manual</td><td>Trapézio com o lado maior em cima</td><td>Etapa feita à mão, sem sistema</td></tr>
+<tr><td>Entrada manual</td><td>Quadrilátero com o topo inclinado</td><td>Dado digitado ou preenchido à mão</td></tr>
+<tr><td>Conector</td><td>Círculo pequeno com letra</td><td>Liga dois pontos distantes da mesma página</td></tr>
+<tr><td>Conector para outra página</td><td>Pentágono em forma de "casa"</td><td>Continuação em outra página</td></tr>
+<tr><td>Comentário</td><td>Colchete aberto ligado por linha tracejada</td><td>Observação sobre uma etapa</td></tr>
+<tr><td>Espera</td><td>Forma de "D"</td><td>Tempo parado, como aguardar uma aprovação</td></tr>
+</tbody>
+</table>
+<p>O símbolo de espera aparece em ferramentas de desenho como Lucid e IBM, mas fica fora da tabela clássica da ANSI e da ISO. Use-o se ajudar a mostrar onde o processo para.</p>
+<figure><img src="/wp-content/uploads/2026/12/fluxograma-simbolos-iso-5807.webp" alt="Quadro com os 16 símbolos do fluxograma pela ISO 5807: terminal, processo, decisão, entrada ou saída, linha de fluxo, documento, vários documentos, dados armazenados, processo predefinido, preparação, operação manual, entrada manual, conector, conector de página, comentário e espera" width="1200" height="1648" loading="lazy" decoding="async"><figcaption style="font-size:14px;line-height:1.45;color:var(--text-mid);margin-top:-8px;">Os 16 símbolos da tabela, desenhados. Os cinco primeiros cobrem a maior parte dos processos.</figcaption></figure>
+<p>Não existe regra rígida sobre quantos símbolos usar. O que importa é usar cada forma sempre com o mesmo significado e deixar uma legenda no próprio desenho. Um fluxograma com três formas e legenda clara vale mais do que um com quinze formas que ninguém entende.</p>
 </div>
 
-
-<div id="deo-lote-45001-operacional-2026-10-12">
-<h3 id="deo-qa-bpm-iso">BPM substitui mapeamento de processos na ISO 9001?</h3>
-<p>Não. BPM (gestão de processos de negócio) pode usar software ou método, mas a norma exige entender sequência, entradas, saídas e responsáveis (4.4). Fluxograma e mapa cumprem isso sem plataforma obrigatória. <a href="/mapeamento-de-processos-e-a-iso-9001/">Mapeamento e ISO 9001</a>.</p>
-<h3 id="deo-qa-bpm-flux">Qual a diferença entre fluxograma e mapa de processos?</h3>
-<p>Fluxograma detalha uma sequência; mapa mostra processos principais e ligações entre eles. Use os dois níveis: macro no mapa, micro no fluxograma da operação crítica.</p>
-</div>
-
-<h2 id="respostas-diretas">Respostas diretas: fluxograma de processo</h2>
-<p>Resumo para buscas “como criar fluxograma” e “fluxograma de processos”; símbolos e tipos estão mais abaixo.</p>
-<ul>
-<li><strong>Como fazer fluxograma de processo do zero?</strong> Escolha um processo, defina início/fim, entreviste quem opera, ordene etapas, marque decisões (losango), atribua donos, desenhe, valide no chão de fábrica e registre data de revisão. <a href="#passo-a-passo">Passo a passo</a>.</li>
-<li><strong>O que é:</strong> desenho da sequência de atividades, decisões, entradas, saídas e responsáveis. É a forma mais comum de <strong>mapear</strong> um processo.</li>
-<li><strong>Passo a passo:</strong> delimitar processo, identificar início/fim, listar etapas na ordem, marcar decisões (losango), atribuir donos, revisar com executores, versionar. <a href="#passo-a-passo">Passo a passo completo</a>.</li>
-<li><strong>Modelo:</strong> use símbolos consistentes e legenda; evite mapa gigante: quebre subprocessos. <a href="/exemplos-mapeamento-de-processos-iso-9001/#modelo-excel">Modelo em planilha</a>.</li>
-<li><strong>ISO 9001:</strong> fluxograma apoia 4.4 e documentação 7.5; não substitui registro de conformidade (9.1, 10.2).</li>
-</ul>
-
-
-
-<h2 id="o-que-e">O que é fluxograma de processo?</h2>
-<p>É um diagrama que responde, em uma página: <strong>o que acontece primeiro, o que vem depois, onde há decisão e onde o processo termina</strong>. Diferente de texto corrido ou lista de tarefas, o fluxograma mostra dependências e caminhos alternativos (sim/não, aprovado/reprovado).</p>
-<p>Na prática, equipes usam fluxograma para onboarding, padronizar atendimento, preparar auditoria e discutir melhoria. É uma das <a href="/as-sete-ferramentas-da-qualidade/">sete ferramentas da qualidade</a> mais reconhecíveis no chão de fábrica e no escritório.</p>
-
-<h2 id="para-que-serve">Para que serve um fluxograma?</h2>
-<p>Fluxograma claro reduz retrabalho e ajuda auditoria ISO 9001 a ver sequência e interação (4.4).</p>
-<ul>
-<li><strong>Comunicação:</strong> alinhar partes interessadas (<a href="/requisitos-4-2-partes-interessadas/">requisito 4.2</a>) sobre como o trabalho realmente flui.</li>
-<li><strong>Diagnóstico:</strong> expor gargalos, retrabalho, etapas sem dono e loops desnecessários.</li>
-<li><strong>Documentação:</strong> base para treinamento e para <a href="/instrucao-de-trabalho-it/">instrução de trabalho</a>, sem confundir nível de detalhe.</li>
-<li><strong>Melhoria contínua:</strong> ponto de partida para otimizar antes de virar não conformidade.</li>
-</ul>
-
-<h2 id="tipos">Tipos de fluxograma de processo</h2>
-<h3>Fluxograma linear</h3>
-<p>Sequência do início ao fim, com pontos de decisão no meio. Indicado para processos mais simples (ex.: fluxo de venda em loja).</p>
-<p><img src="/wp-content/uploads/2017/07/fluxograma_linear.webp" alt="Exemplo de fluxograma linear de processo" loading="lazy" width="800" height="450"></p>
-
-<h3>Fluxograma funcional (raias)</h3>
-<p>Divide o desenho por área ou responsável (comercial, financeiro, produção). Essencial quando um único fluxo cruza departamentos.</p>
-<p><img src="/wp-content/uploads/2017/07/fluxograma_funcional.webp" alt="Exemplo de fluxograma funcional com raias" loading="lazy" width="800" height="450"></p>
-
-<p>Outros formatos comuns: fluxograma de blocos (muitas decisões), fluxograma administrativo (documentos e aprovações) e fluxograma de produção (material e operação). O formato certo é o que a equipe consegue ler e manter atualizado.</p>
-
-<h2 id="simbolos">Simbologia do fluxograma</h2>
-<p>Use símbolos de forma consistente e inclua legenda. Base usual:</p>
-<ul>
-<li><strong>Retângulo:</strong> atividade ou etapa.</li>
-<li><strong>Losango:</strong> decisão (sim/não).</li>
-<li><strong>Seta:</strong> direção do fluxo.</li>
-<li><strong>Círculo ou elipse:</strong> início ou fim.</li>
-<li><strong>Documento:</strong> registro gerado ou consultado.</li>
-</ul>
-<p><img src="/wp-content/uploads/2017/07/simbolos_fluxograma.webp" alt="Símbolos principais de fluxograma de processos" loading="lazy" width="800" height="450"></p>
+<h2 id="tipos">Tipos de fluxograma</h2>
+<p>O tipo certo depende de quantas áreas participam e do que você quer mostrar. Os mais comuns:</p>
+<table>
+<thead><tr><th>Tipo</th><th>Quando usar</th><th>Exemplo</th></tr></thead>
+<tbody>
+<tr><td>Linear (vertical)</td><td>Processo simples, de uma área só</td><td>Atendimento de troca na loja</td></tr>
+<tr><td>Funcional ou em raias</td><td>O processo passa por várias áreas; cada raia é um responsável</td><td>Compras: solicitante, compras, financeiro e almoxarifado</td></tr>
+<tr><td>De blocos</td><td>Visão rápida, com poucos símbolos e muitas decisões</td><td>Triagem de chamados</td></tr>
+<tr><td>De decisão</td><td>Escolha entre caminhos por critérios</td><td>Aprovar ou não um fornecedor</td></tr>
+<tr><td>Administrativo</td><td>Circulação de documentos e aprovações</td><td>Admissão de funcionário</td></tr>
+<tr><td>De produção</td><td>Material e operações no chão de fábrica</td><td>Recebimento, inspeção e estoque</td></tr>
+<tr><td>De dados ou de programa</td><td>Sistemas e algoritmos</td><td>Login em um sistema</td></tr>
+</tbody>
+</table>
+<p><strong>Fluxograma administrativo</strong> é o que mostra a circulação de documentos e aprovações entre áreas de escritório, como compras, RH e financeiro. Ele usa muito os símbolos de documento e de vários documentos.</p>
+<p>Na dúvida, comece pelo linear. Se o desenho começar a ter "o financeiro faz isso" e "o almoxarifado faz aquilo" dentro das caixas, passe para raias.</p>
 
 <h2 id="passo-a-passo">Como fazer um fluxograma passo a passo</h2>
-<p>Sequência prática para “como montar fluxograma” e “como elaborar fluxograma” em processo empresarial, antes de fechar documento do SGQ.</p>
+<p>Estes sete passos servem para qualquer processo de empresa, do atendimento à produção:</p>
 <ol>
-<li><strong>Defina escopo e objetivo:</strong> qual processo, onde começa e onde termina (<a href="/como-definir-o-escopo-do-sgi-da-minha-empresa/">escopo</a> ajuda no hábito).</li>
-<li><strong>Liste atividades e decisões</strong> com quem executa (entrevista quem opera, não só o gestor).</li>
-<li><strong>Ordene o fluxo</strong> e marque entradas (insumos, informações) e saídas (produto, serviço, registro).</li>
-<li><strong>Desenhe</strong> com símbolos padronizados; evite microdetalhe que ninguém atualiza.</li>
-<li><strong>Valide na operação</strong> e ajuste até refletir a realidade.</li>
-<li><strong>Analise:</strong> pergunte a cada etapa se agrega valor, se há espera, duplicidade ou risco.</li>
+<li><strong>Escolha um processo e diga onde ele começa e onde termina.</strong> "Compras" é amplo demais. "Da requisição ao pagamento do fornecedor" tem começo e fim. Se ajudar, defina antes o <a href="/como-definir-o-escopo-do-sgi-da-minha-empresa/">escopo do sistema de gestão</a>.</li>
+<li><strong>Liste as atividades na ordem real, com quem executa.</strong> Converse com quem opera o processo, e não só com o gestor. A rotina real costuma ter etapas que ninguém escreveu.</li>
+<li><strong>Marque as decisões e os caminhos de cada resposta.</strong> Toda pergunta tem pelo menos duas saídas, e cada saída precisa levar a algum lugar.</li>
+<li><strong>Escolha o tipo:</strong> linear para uma área, em raias para várias.</li>
+<li><strong>Desenhe com os símbolos da tabela e uma legenda.</strong> Uma ideia por caixa, com verbo no começo ("Conferir a nota").</li>
+<li><strong>Valide com quem executa</strong> e corrija até o desenho bater com a rotina.</li>
+<li><strong>Analise e registre a versão.</strong> Procure espera, retrabalho, etapa sem dono e aprovação duplicada. Anote a data e a versão no desenho.</li>
 </ol>
-<p>Para processos ligados ao SGQ, combine fluxograma com <a href="/mapeamento-de-processos-e-a-iso-9001/">mapeamento de processos na ISO 9001</a> e, se fizer sentido, com a metodologia <a href="/como-mapear-processos-e-atender-os-requisitos-da-iso-90012015-utilizando-tartaruga-turbinada-da-templum/">Tartaruga turbinada</a> antes de fechar o desenho.</p>
+<p>Ferramentas como Lucid, Miro e Canva já geram um fluxograma a partir de um texto. A IA acelera o primeiro rascunho, mas o desenho ainda precisa ser conferido com quem executa o processo.</p>
+<p>Nos processos do sistema de gestão da qualidade, use o fluxograma junto com o <a href="/mapeamento-de-processos-e-a-iso-9001/">mapeamento de processos na ISO 9001</a>. Se fizer sentido, acrescente a <a href="/como-mapear-processos-e-atender-os-requisitos-da-iso-90012015-utilizando-tartaruga-turbinada-da-templum/">tartaruga turbinada</a>, que organiza entradas, saídas, recursos e indicadores de cada processo.</p>
 
-<h2 id="iso-9001">Fluxograma e ISO 9001</h2>
-<p>A norma não lista “fluxograma” como documento obrigatório. Ela exige <strong>determinar os processos do SGQ e como eles se relacionam</strong> (requisito 4.4). Fluxograma é meio eficaz para mostrar sequência, entradas, saídas e interfaces entre áreas.</p>
-<p>Erro comum: entregar fluxograma bonito sem dono de processo, sem critério de desempenho e sem ligação com riscos e melhoria. Auditoria pergunta como o processo é controlado, não qual software desenhou o diagrama. Leitura atualizada: <a href="/gestao-processos-iso-9001-2026-requisito-4-4/">gestão de processos ISO 9001:2026</a> · <a href="/iso-9001-requisitos-4-4-processos/">requisito 4.4 explicado</a>.</p>
-<p>Fluxograma também apoia <a href="/iso-9001-requisitos-7-5-informacao-documentada/">informação documentada (7.5)</a> quando você decide que aquele nível de desenho é a evidência certa (e mantém revisão quando o processo muda).</p>
+<h3 id="modelo">Modelo de fluxograma para baixar</h3>
+<p>Para começar no papel, baixe o <a href="/wp-content/uploads/2026/12/modelo-fluxograma-processo-templum.pdf" download>modelo de fluxograma de processo em PDF</a>. É uma página A4 com a legenda dos símbolos, campos para processo, responsável e versão, e um quadro pontilhado para desenhar. O download é livre, sem cadastro.</p>
+
+<h2 id="exemplos">Exemplos de fluxograma de processo</h2>
+<p>Os cinco exemplos abaixo são processos comuns em empresas. Cada um mostra um tipo de fluxograma e usa símbolos diferentes da tabela. O texto de cada exemplo repete os passos para quem prefere ler.</p>
+
+<h3 id="exemplo-troca">1. Atendimento de troca (fluxograma linear)</h3>
+<p>O cliente pede a troca e entrega o produto com a nota fiscal. O atendente confere o produto e o prazo. Se o pedido estiver fora da política, ele explica a regra e registra a recusa. Se estiver dentro, verifica o estoque: com o item disponível, faz a troca; sem ele, oferece vale-troca ou estorno. Nos dois casos, emite o comprovante. O desenho completo está no <a href="#o-que-e">início do artigo</a>.</p>
+
+<h3 id="exemplo-compras">2. Compras com aprovação (fluxograma em raias)</h3>
+<figure><img src="/wp-content/uploads/2026/12/fluxograma-exemplo-compras-raias.webp" alt="Exemplo de fluxograma funcional em raias do processo de compras, com as colunas solicitante, compras, financeiro e almoxarifado, da requisição ao pagamento do fornecedor" width="1200" height="1480" loading="lazy" decoding="async"><figcaption style="font-size:14px;line-height:1.45;color:var(--text-mid);margin-top:-8px;">Compras em raias: cada coluna é uma área responsável.</figcaption></figure>
+<p>O solicitante abre a requisição de compra. Compras cota com fornecedores aprovados e verifica se o valor passa do limite de alçada. Acima do limite, o financeiro analisa e aprova. Compras emite o pedido, o almoxarifado recebe e confere o material, e o financeiro paga o fornecedor. Na ISO 9001, esse processo se liga ao <a href="/controle-de-fornecedores-como-atender-ao-requisito-8-4-da-iso-9001-com-seguranca-clareza-e-eficiencia/">controle de fornecedores (8.4)</a>.</p>
+
+<h3 id="exemplo-nao-conforme">3. Produto não conforme (linear com decisões)</h3>
+<figure><img src="/wp-content/uploads/2026/12/fluxograma-exemplo-produto-nao-conforme.webp" alt="Exemplo de fluxograma de tratamento de produto não conforme: identificar e segregar, registrar, decidir entre retrabalho ou descarte, verificar o requisito, liberar e avaliar a ação corretiva" width="1200" height="1690" loading="lazy" decoding="async"><figcaption style="font-size:14px;line-height:1.45;color:var(--text-mid);margin-top:-8px;">Tratamento de produto não conforme, com retorno para reavaliar o retrabalho.</figcaption></figure>
+<p>Quando um produto não atende ao requisito, a equipe identifica e segrega a peça e registra a não conformidade. Se der para retrabalhar, retrabalha e verifica de novo. Se não der, descarta ou devolve. Em todos os caminhos, a causa é avaliada para decidir se cabe <a href="/nao-conformidade-acao-corretiva-iso-9001-2026-requisito-10-2/">ação corretiva (10.2)</a>. A caixa com barras laterais indica que a análise de causa tem um fluxograma próprio.</p>
+
+<h3 id="exemplo-recebimento">4. Recebimento e inspeção de material (fluxograma de produção)</h3>
+<figure><img src="/wp-content/uploads/2026/12/fluxograma-exemplo-recebimento-inspecao.webp" alt="Exemplo de fluxograma de produção para recebimento e inspeção de material: conferência da nota com o pedido, separação de amostra, inspeção, entrada no estoque e registro no sistema" width="1200" height="1480" loading="lazy" decoding="async"><figcaption style="font-size:14px;line-height:1.45;color:var(--text-mid);margin-top:-8px;">Recebimento com preparação (hexágono), sistema (cilindro) e conector para o exemplo 3.</figcaption></figure>
+<p>O material chega na doca com a nota fiscal. Se a nota não bate com o pedido de compra, o recebimento recusa e avisa compras. Se bate, separa uma amostra e inspeciona. Material aprovado entra no estoque e no sistema. Material reprovado é segregado e segue o fluxo de produto não conforme (exemplo 3), indicado pelo conector de página.</p>
+
+<h3 id="exemplo-admissao">5. Admissão de funcionário (fluxograma administrativo)</h3>
+<figure><img src="/wp-content/uploads/2026/12/fluxograma-exemplo-admissao.webp" alt="Exemplo de fluxograma administrativo de admissão de funcionário: vaga aprovada, seleção, documentos do candidato, exame admissional, contrato, envio ao eSocial, integração e funcionário em atividade" width="1200" height="1640" loading="lazy" decoding="async"><figcaption style="font-size:14px;line-height:1.45;color:var(--text-mid);margin-top:-8px;">Admissão com vários documentos, subprocesso e comentário.</figcaption></figure>
+<p>Com a vaga aprovada, o RH seleciona o candidato e recebe os documentos. Se falta algum, pede o que falta e confere de novo. Com tudo completo, o candidato faz o exame admissional, assina o contrato, e os dados vão para o eSocial. A integração e o treinamento fecham o processo, com registro de presença.</p>
+
+<div class="banner-sgq" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Quer organizar os processos da sua empresa para a ISO 9001?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">A Templum conduz e orienta a sua equipe no mapeamento dos processos e na implantação do sistema. Mais de 2.000 empresas certificadas.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=o-que-e-fluxograma-de-processos&amp;utm_term=meio&amp;norma=ISO%209001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-9001" style="text-decoration:none;">Pedir proposta <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+
+<div id="deo-lote-45001-operacional-2026-10-12">
+<h2 id="fluxograma-bpmn-mapeamento">Fluxograma, BPMN, mapeamento de processos e BPM</h2>
+<p id="deo-qa-flux-processo">O fluxograma desenha um processo; o mapeamento levanta todos os processos da empresa; o BPMN é uma notação mais detalhada, usada para modelar e automatizar; e o BPM é a gestão contínua desses processos.</p>
+<table>
+<thead><tr><th></th><th>O que é</th><th>Nível de detalhe</th><th>Quem usa</th><th>Quando usar</th></tr></thead>
+<tbody>
+<tr><td><strong>Fluxograma</strong></td><td>Desenho de um processo, com símbolos simples</td><td>Um processo, etapa por etapa</td><td>Equipe da operação, qualidade, RH</td><td>Treinar, padronizar e achar gargalo</td></tr>
+<tr><td><strong><a href="/mapeamento-de-processos-bpmn/">BPMN</a></strong></td><td>Notação padronizada de modelagem, com eventos, atividades, gateways e raias</td><td>Alto, pronto para sistema</td><td>Analistas de processo e TI</td><td>Modelar para software de processos e automação</td></tr>
+<tr><td><strong><a href="/mapeamento-de-processos-e-a-iso-9001/">Mapeamento de processos</a></strong></td><td>Levantamento de todos os processos da empresa e de como se ligam</td><td>Visão geral; cada processo pode virar um fluxograma</td><td>Direção, qualidade, consultoria</td><td>Montar o sistema de gestão e atender ao requisito 4.4</td></tr>
+<tr><td><strong><a href="/ferramentas-gestao-de-processos-bpm/">BPM</a></strong></td><td>Gestão dos processos ao longo do tempo: medir, melhorar e automatizar</td><td>Contínuo</td><td>Gestores e área de processos</td><td>Depois que os processos estão desenhados e medidos</td></tr>
+</tbody>
+</table>
+<p id="deo-qa-bpm-flux">Na prática, os dois níveis andam juntos: o mapa de processos mostra a empresa inteira numa página, e o fluxograma detalha a operação crítica. Para ver os dois lado a lado, veja os <a href="/exemplos-mapeamento-de-processos-iso-9001/">exemplos de mapeamento de processos na ISO 9001</a>.</p>
+<p id="deo-qa-bpm-iso">O BPM não substitui o mapeamento na ISO 9001. A norma pede que a empresa entenda a sequência, as entradas, as saídas e os responsáveis de cada processo, e não exige software para isso. Fluxograma e mapa feitos em papel ou planilha atendem ao requisito.</p>
+</div>
+
+<h2 id="iso-9001">Fluxograma na ISO 9001</h2>
+<p id="deo-qa-flux-9001">A ISO 9001 não lista o fluxograma como documento obrigatório. O <a href="/iso-9001-requisitos-4-4-processos/">requisito 4.4</a> pede que a empresa determine os processos do sistema de gestão da qualidade. Para cada um, a norma pede entradas, saídas, sequência, interação, responsáveis, critérios e indicadores. O fluxograma mostra bem a sequência e a interação. O restante pede o mapa de processos e os indicadores.</p>
+<p>O fluxograma também pode ser <a href="/iso-9001-requisitos-7-5-informacao-documentada/">informação documentada (7.5)</a>, se a empresa decidir que ele é a evidência certa. Nesse caso, ele precisa de versão, aprovação e revisão quando o processo mudar. Ele também ajuda a explicar a <a href="/abordagem-por-processos/">abordagem por processos</a> para a equipe.</p>
+<p>O erro mais comum na auditoria é o fluxograma bonito que ninguém usa: falta dono, falta critério de desempenho, falta revisão. O auditor quer saber como o processo é controlado, quem responde por ele e quando o desenho foi revisado.</p>
+<p>Na live abaixo, Daniela Albuquerque, sócia diretora da Templum, explica o requisito 4.4 da ISO 9001:2026 e por que um fluxograma na parede, sozinho, não organiza a empresa.</p>
+<figure class="post-video"><iframe width="720" height="405" src="https://www.youtube.com/embed/zGxdeeGyYq8" title="ISO 9001:2026 | Gestão de processos (requisito 4.4)" data-upload="2026-09-23" data-duration="PT1H10M43S" data-desc="Live com Daniela Albuquerque, sócia diretora da Templum, sobre gestão de processos no requisito 4.4 da ISO 9001:2026 e por que só desenhar o fluxograma não organiza a empresa." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe><figcaption>Daniela Albuquerque, sócia diretora da Templum, na live sobre gestão de processos na ISO 9001:2026 (23/09/2026).</figcaption></figure>
+<p>Leitura atualizada: <a href="/gestao-processos-iso-9001-2026-requisito-4-4/">gestão de processos na ISO 9001:2026</a>. Para organizar os processos da sua empresa com apoio de consultoria, conheça a <a href="https://templum.com.br/consultoria/iso-9001/">consultoria ISO 9001 da Templum</a> ou <a href="https://certificacaoiso.com.br/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=o-que-e-fluxograma-de-processos&amp;norma=ISO%209001">peça uma proposta</a>. A Templum conduz e orienta; quem implanta o sistema é a sua equipe, e o certificado é emitido por um organismo certificador acreditado.</p>
+
+<h2 id="dicas">Erros comuns e quando não usar fluxograma</h2>
+<ul>
+<li><strong>Desenhar o processo ideal.</strong> O fluxograma precisa mostrar o que acontece hoje. A melhoria vem depois, numa nova versão.</li>
+<li><strong>Caixa sem verbo ou sem dono.</strong> Escreva a atividade com verbo e deixe claro quem faz: "Aprovar o pagamento", na raia do financeiro.</li>
+<li><strong>Decisão com uma saída só.</strong> Todo losango precisa de pelo menos duas setas com rótulo.</li>
+<li><strong>Detalhe demais.</strong> O passo a passo de uma tarefa fica na <a href="/instrucao-de-trabalho-it/">instrução de trabalho</a>. O fluxograma mostra a sequência entre as tarefas.</li>
+<li><strong>Arquivo morto.</strong> Revise o desenho quando mudar o sistema, o layout ou o responsável.</li>
+</ul>
+<p>O fluxograma ajuda pouco em trabalho criativo, que muda a cada vez, e em processos com dezenas de exceções. Nesses casos, um checklist ou uma lista de critérios costuma funcionar melhor. Processos muito grandes devem ser quebrados em subprocessos, cada um com o seu desenho.</p>
 
 <h2 id="ferramentas">Ferramentas para desenhar fluxograma</h2>
-<p>Qualquer ferramenta serve se o time conseguir colaborar e versionar. Opções citadas com frequência: planilha com formas, Canva, draw.io/Lucidchart, Visio, Dia (gratuito). Em auditoria, importa mais <strong>consistência e data de revisão</strong> do que a marca do software.</p>
-<p>Em respostas de IA sobre “ferramentas de mapeamento”, o ponto que diferencia consultoria prática: desenho validado com operação e ligado ao 4.4, não só export PNG.</p>
+<p>Qualquer ferramenta serve se a equipe conseguir editar junto e guardar as versões. As mais citadas são draw.io (gratuita), Lucidchart, Miro, Canva, Visio e até a planilha com formas. Na auditoria, importam mais a consistência dos símbolos e a data de revisão do que o programa usado.</p>
+<p>Para começar sem programa, use o <a href="#modelo">modelo em PDF</a> desta página.</p>
 
-<h2 id="dicas">Dicas para fluxograma eficiente</h2>
-<ul>
-<li>Envolva quem executa o processo na construção e na revisão.</li>
-<li>Prefira clareza a completude excessiva (detalhe fino fica na IT ou no procedimento).</li>
-<li>Revise quando mudar sistema, layout ou responsável.</li>
-<li>Use o desenho para melhoria, não como arquivo morto.</li>
-</ul>
-<p><img src="/wp-content/uploads/2017/07/analise_fluxograma-2.webp" alt="Como analisar criticamente um fluxograma de processo" loading="lazy" width="800" height="450"></p>
+<div class="banner-sgq" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Do fluxograma ao sistema de gestão da qualidade</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Peça uma proposta para a consultoria ISO 9001. A proposta é apresentada em reunião, com o escopo da sua empresa.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=o-que-e-fluxograma-de-processos&amp;utm_term=fechamento&amp;norma=ISO%209001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-9001" style="text-decoration:none;">Pedir proposta <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
 
-<p><a href="https://templum.com.br/consultoria/iso-9001/">Consultoria ISO 9001</a> para mapear processos com evidência para certificação. <a href="https://certificacaoiso.com.br/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=o-que-e-fluxograma-de-processos&amp;norma=ISO%209001">Falar com especialista</a></p>
+<p class="post-cta"><strong>Próximo passo:</strong> <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=o-que-e-fluxograma-de-processos&amp;norma=ISO%209001">Pedir proposta</a> · <a href="https://templum.com.br/consultoria/iso-9001/">Consultoria ISO 9001</a> · <a href="/mapeamento-de-processos-e-a-iso-9001/">Mapeamento de processos</a></p>
 
-<h2 id="aprofunde">Aprofunde</h2>
+<h2 id="aprofunde">Para continuar: outros guias sobre processos</h2>
 <ul>
 <li><a href="/mapeamento-de-processos-e-a-iso-9001/">Mapeamento de processos e ISO 9001</a></li>
+<li><a href="/exemplos-mapeamento-de-processos-iso-9001/">Exemplos de mapeamento de processos</a></li>
+<li><a href="/mapeamento-de-processos-bpmn/">Mapeamento de processos com BPMN</a></li>
 <li><a href="/mapeamento-dos-processos/">Mapeamento em 5 passos</a></li>
+<li><a href="/as-sete-ferramentas-da-qualidade/">As sete ferramentas da qualidade</a></li>
 <li><a href="/iso-9001/">ISO 9001: guia completo</a></li>
 <li><a href="/passo-a-passo-certificacao-iso-9001/">Passo a passo da certificação</a></li>
 </ul>
