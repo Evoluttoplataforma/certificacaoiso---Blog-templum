@@ -427,5 +427,9 @@
 /programa-5s-vantagens-e-desvantagens/    /5s/   301
 
 # PQTA leva 1 (10/12/2026): página fina dos 55 Diamante foi para o guia do Diamante
-/categoria-diamante-do-pqta-premia-55-cartorios-no-pais     /pqta-saiba-o-passo-a-passo-para-a-conquista-lo/   301
-/categoria-diamante-do-pqta-premia-55-cartorios-no-pais/    /pqta-saiba-o-passo-a-passo-para-a-conquista-lo/   301
+/categoria-diamante-do-pqta-premia-55-cartorios-no-pais     /pqta-diamante/   301
+/categoria-diamante-do-pqta-premia-55-cartorios-no-pais/    /pqta-diamante/   301
+
+# Guia do Diamante mudou de endereço (10/12/2026)
+/pqta-saiba-o-passo-a-passo-para-a-conquista-lo     /pqta-diamante/   301
+/pqta-saiba-o-passo-a-passo-para-a-conquista-lo/    /pqta-diamante/   301
