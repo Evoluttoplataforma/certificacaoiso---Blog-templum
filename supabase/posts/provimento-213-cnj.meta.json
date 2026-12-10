@@ -1,0 +1,65 @@
+{
+ "title": "Provimento 213 CNJ atualizado: resumo, 5 etapas, prazos por classe e prorrogação (Provimento 243/2026)",
+ "tldr": "O Provimento CN 213/2026 fixa os padrões mínimos de tecnologia e segurança da informação dos cartórios, em 5 etapas, e revogou o Provimento 74. O Provimento 243/2026 mudou as classes e reiniciou os prazos: Etapas 1 e 2 até 18/02/2027 (Classe 3), 19/04/2027 (Classe 2) e 18/06/2027 (Classe 1); as 5 etapas até 22/08/2028, 22/02/2029 e 22/08/2029. A prorrogação individual pelo art. 21 soma até 180 dias.",
+ "seo_title": "Provimento 213 CNJ atualizado: prazos, etapas e prorrogação",
+ "seo_description": "Provimento 213 do CNJ atualizado pelo 243/2026: prazos de 180, 240 e 300 dias por classe, as 5 etapas, a prorrogação de até 180 dias e o PDF oficial.",
+ "faq": [
+  {
+   "pergunta": "O que é o Provimento 213 do CNJ?",
+   "resposta": "<p>É o Provimento CN 213, de 20/02/2026, da Corregedoria Nacional de Justiça. Ele define os padrões mínimos de tecnologia e segurança da informação que os cartórios devem cumprir, em 5 etapas, e revogou o Provimento 74/2018 (art. 26). <a href=\"#o-que-e\">Veja o resumo</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são as 5 etapas do Provimento 213?",
+   "resposta": "<p>1) Governança, estruturação organizacional e conformidade legal; 2) Infraestrutura e continuidade operacional; 3) Proteção do acervo digital e resiliência tecnológica; 4) Monitoramento, auditoria e validação de controles; 5) Interoperabilidade, consolidação e governança evolutiva (Anexo IV). <a href=\"#etapas-e-prazos\">Veja a tabela</a>.</p>"
+  },
+  {
+   "pergunta": "Qual é o prazo do Provimento 213 do CNJ?",
+   "resposta": "<p>Pelo texto alterado pelo Provimento 243/2026, as Etapas 1 e 2 vencem em 18/02/2027 na Classe 3, 19/04/2027 na Classe 2 e 18/06/2027 na Classe 1. As 5 etapas completas vencem em 22/08/2028, 22/02/2029 e 22/08/2029, respectivamente, segundo a Corregedoria Nacional. <a href=\"#etapas-e-prazos\">Veja as datas</a>.</p>"
+  },
+  {
+   "pergunta": "O Provimento 213 do CNJ foi prorrogado ou suspenso em 2026?",
+   "resposta": "<p>Os prazos não foram suspensos. O Provimento CN 243, de 21/07/2026, ampliou os prazos e reiniciou a contagem a partir da sua entrada em vigor, 30 dias após a publicação de 23/07/2026. As Etapas 1 e 2 passaram de 90, 150 e 210 dias para 180, 240 e 300 dias. Até 10/12/2026, a página oficial do ato não registra outra alteração. <a href=\"#prorrogacao-geral\">Entenda a mudança</a>.</p>"
+  },
+  {
+   "pergunta": "Dá para pedir prorrogação individual do prazo?",
+   "resposta": "<p>Sim, pelo art. 21. A Corregedoria do Tribunal de Justiça pode prorrogar os prazos das Etapas 1 e 2, uma ou mais vezes, até somar 180 dias, se o cartório provar inviabilidade temporária técnica ou financeira, apresentar plano de adequação e adotar medidas compensatórias. <a href=\"#prorrogacao-individual\">Veja os requisitos</a>.</p>"
+  },
+  {
+   "pergunta": "Como saber a classe do meu cartório no Provimento 213?",
+   "resposta": "<p>Pela receita bruta semestral (art. 16, redação do Provimento 243): Classe 1 até R$ 300 mil; Classe 2 acima de R$ 300 mil até R$ 1,5 milhão; Classe 3 acima de R$ 1,5 milhão. O enquadramento é revisto todo ano. <a href=\"#classes\">Veja as subclasses</a>.</p>"
+  },
+  {
+   "pergunta": "Quem fiscaliza o cumprimento do Provimento 213?",
+   "resposta": "<p>As Corregedorias dos Tribunais de Justiça, em inspeções e correições, com base nas declarações feitas pelo cartório no Sistema Justiça Aberta do CNJ. Declaração falsa e descumprimento injustificado podem gerar penalidades e processo disciplinar (arts. 17, 24 e 25). <a href=\"#fiscalizacao\">Veja como funciona</a>.</p>"
+  },
+  {
+   "pergunta": "O Provimento 213 exige aterramento elétrico?",
+   "resposta": "<p>Sim. A infraestrutura elétrica dos ativos críticos de TI precisa de aterramento funcional e tecnicamente aferido, com laudo atualizado assinado por profissional habilitado e com ART (art. 12, §8º). O aterramento faz parte da Etapa 2, junto com o nobreak. <a href=\"#checklist-infraestrutura\">Veja o checklist</a>.</p>"
+  },
+  {
+   "pergunta": "O que o art. 17 do Provimento 213 estabelece?",
+   "resposta": "<p>O art. 17 obriga o responsável pelo cartório a declarar no Sistema Justiça Aberta, do CNJ, o cumprimento das fases de cada etapa. A declaração é renovada todo ano, com síntese do dossiê técnico, e a declaração falsa comprovada em inspeção ou correição sujeita o responsável às penalidades da lei (§2º). <a href=\"#fiscalizacao\">Veja como funciona</a>.</p>"
+  },
+  {
+   "pergunta": "O Provimento 213 exige certificação ISO 27001?",
+   "resposta": "<p>Não. O provimento não exige certificação. A ISO/IEC 27001 ajuda porque cobre boa parte dos controles pedidos, como política, acesso, incidentes, continuidade, backup e criptografia, e organiza as evidências do dossiê técnico. <a href=\"#iso-27001\">Veja a correspondência</a>.</p>"
+  },
+  {
+   "pergunta": "Onde baixar o Provimento 213 CNJ em PDF?",
+   "resposta": "<p>No site de atos do CNJ (atos.cnj.jus.br/atos/detalhar/6734), que traz o PDF do texto original e o do texto compilado com as mudanças do Provimento 243. Use o compilado. <a href=\"#pdf-oficial\">Veja os links</a>.</p>"
+  },
+  {
+   "pergunta": "O Provimento 213 conta para o PQTA?",
+   "resposta": "<p>Sim. O Regulamento PQTA 2026 (item 3.4) cita o Provimento 213/2026 entre as bases técnicas da Lista de Verificação. No Ranking, cada ISO certificada, como a 27001, vale 15 pontos por ano (Anexo II). <a href=\"#pqta\">Veja a relação</a>.</p>"
+  }
+ ],
+ "published_at": "2026-12-10T12:00:00.000+00:00",
+ "tags": [
+  "Provimento 213 CNJ",
+  "cartórios",
+  "segurança da informação",
+  "ISO 27001",
+  "LGPD",
+  "PQTA"
+ ]
+}

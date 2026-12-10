@@ -1,0 +1,64 @@
+{
+ "title": "Checklist PQTA: requisitos por bloco, inscrição passo a passo e erros comuns",
+ "tldr": "A auditoria do PQTA avalia o cartório em 10 blocos de gestão, de Estratégia a Continuidade do negócio. Cada item recebe Conforme, Parcialmente conforme ou Não conforme, só com as evidências mostradas no dia da auditoria da APCER Brasil. A inscrição é feita no site da ANOREG/BR; em 2026 foi de 1º/06 a 31/07, com taxa de R$ 2.000,00 a R$ 6.090,00. O regulamento de 2027 ainda não saiu (10/12/2026). Para o Diamante, os itens 19, 22 e 38 precisam estar Conformes.",
+ "seo_title": "Checklist PQTA: requisitos, inscrição e erros comuns",
+ "seo_description": "Checklist PQTA (Lista de Verificação) por bloco: as evidências que a APCER pede, como se inscrever no PQTA e os erros mais comuns dos cartórios.",
+ "faq": [
+  {
+   "pergunta": "O que é o checklist do PQTA?",
+   "resposta": "<p>É a Lista de Verificação que a APCER Brasil usa na auditoria do PQTA. Ela tem itens em 10 blocos de gestão e fica disponível no site do PQTA mediante o CNS do cartório. <a href=\"#os-blocos-que-o-checklist-cobre\">Checklist por bloco</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são os requisitos do PQTA?",
+   "resposta": "<p>Os itens dos 10 blocos do item 4.1 do regulamento: estratégia, gestão operacional, pessoas, instalações, segurança e saúde ocupacional, socioambiental, informatização e dados, inovação, compliance e continuidade do negócio. A base técnica inclui NBR 15906, ISO 9001, ISO 27001, NRs, Provimentos CNJ 149, 134 e 213 e a LGPD. <a href=\"#base-tecnica\">Base técnica</a>.</p>"
+  },
+  {
+   "pergunta": "Como se inscrever no PQTA?",
+   "resposta": "<p>Pelo site da ANOREG/BR, no período do regulamento. Em 2026 as inscrições foram de 1º/06 a 27/07, prorrogadas até 31/07. Na inscrição o cartório escolhe auditoria remota ou presencial e paga a taxa. <a href=\"#inscricao-passo-a-passo\">Passo a passo</a>.</p>"
+  },
+  {
+   "pergunta": "Quando abrem as inscrições do PQTA 2027?",
+   "resposta": "<p>A data sai no regulamento de 2027, que a ANOREG/BR ainda não publicou até 10/12/2026. Em 2026 as inscrições abriram em 1º de junho. <a href=\"#inscricao-passo-a-passo\">Referência de 2026</a>.</p>"
+  },
+  {
+   "pergunta": "Quanto custa a inscrição no PQTA?",
+   "resposta": "<p>Em 2026, de R$ 2.000,00 (até 5 colaboradores CLT) a R$ 6.090,00 (acima de 40), à vista por boleto ou em até 12 vezes no cartão. Na auditoria presencial, o cartório também paga as despesas de viagem do auditor. <a href=\"#inscricao-passo-a-passo\">Inscrição</a>.</p>"
+  },
+  {
+   "pergunta": "Como funciona a pontuação de cada item?",
+   "resposta": "<p>Conforme vale a pontuação máxima do item, Parcialmente conforme vale metade e Não conforme vale zero (item 4.2 do regulamento). A soma define a categoria, de Menção Honrosa a Diamante. <a href=\"#o-premio-nao-e-o-trofeu\">Como a auditoria lê o checklist</a>.</p>"
+  },
+  {
+   "pergunta": "Posso entregar documentos depois da auditoria?",
+   "resposta": "<p>Não. O item 4.3 proíbe apresentar ou completar documentos depois do encerramento da auditoria, e corrigir um documento já avaliado não muda a classificação do item. <a href=\"#o-premio-nao-e-o-trofeu\">Regras da auditoria</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são os erros mais comuns no PQTA?",
+   "resposta": "<p>Deixar a certificação para depois da inscrição, montar evidências na véspera, tratar as NRs como papelada, ignorar o Provimento 213, ter documento diferente da prática e esquecer a regularidade fiscal do item 19. <a href=\"#erros-comuns\">Erros comuns</a>.</p>"
+  },
+  {
+   "pergunta": "O Provimento 213 do CNJ entra no PQTA?",
+   "resposta": "<p>Sim. O Provimento CNJ 213/2026 faz parte da base técnica da Lista de Verificação (item 3.4). Os prazos de adequação foram ampliados pelo Provimento CN 243/2026. <a href=\"/provimento-213-cnj/\">Etapas e prazos do Provimento 213</a>.</p>"
+  },
+  {
+   "pergunta": "O que é o PQTA? É uma certificação?",
+   "resposta": "<p>O PQTA é o Prêmio de Qualidade Total da ANOREG/BR para cartórios de qualquer especialidade e porte, com auditoria da APCER Brasil. É uma premiação, não uma certificação: o certificado ISO ou NBR 15906 é emitido por organismo certificador acreditado, e o item 22 da Lista cobra esse certificado para o Diamante. <a href=\"#o-que-e-o-pqta-em-2026\">O que é o PQTA</a>.</p>"
+  },
+  {
+   "pergunta": "Dá para ganhar o Diamante no primeiro ano?",
+   "resposta": "<p>Só se a estrutura já existir na prática: mais de 94% na lista e os itens 19, 22 e 38 Conformes, incluindo um sistema de gestão certificado. Sem isso, o primeiro ciclo serve para corrigir os blocos críticos. <a href=\"/pqta-saiba-o-passo-a-passo-para-a-conquista-lo/\">Guia do Diamante</a>.</p>"
+  },
+  {
+   "pergunta": "Onde a Templum explica a consultoria para cartórios?",
+   "resposta": "<p>Na página <a href=\"https://templum.com.br/consultoria/pqta/ranking-2027/\">Consultoria PQTA e Ranking 2027</a>. A Templum conduz e orienta a preparação; a equipe do cartório implanta, a APCER audita o prêmio e o organismo certificador emite o certificado ISO.</p>"
+  }
+ ],
+ "published_at": "2026-09-03T19:30:00+00:00",
+ "tags": [
+  "PQTA",
+  "Checklist PQTA",
+  "Cartórios",
+  "Anoreg",
+  "NBR 15906"
+ ]
+}
