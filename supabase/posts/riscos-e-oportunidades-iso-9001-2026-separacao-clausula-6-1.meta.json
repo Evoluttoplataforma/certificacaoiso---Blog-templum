@@ -1,0 +1,44 @@
+{
+ "title": "Riscos e oportunidades na ISO 9001:2026: por que a norma separou os dois",
+ "tldr": "A ISO 9001:2026 separa, dentro da cláusula 6.1, as ações para abordar riscos das ações para abordar oportunidades: risco passa a ser o efeito da incerteza com impacto negativo, e oportunidade, a circunstância que gera efeito benéfico. Na prática, isso expõe dois erros comuns — registrar como risco um problema que já acontece (isso é não conformidade, cláusula 10) e registrar como oportunidade a melhoria de um indicador que já existe (também cláusula 10). Oportunidade da 6.1 é alavanca de crescimento, nasce do contexto e do objetivo do processo. E aceitar um risco sem plano de ação não dispensa a empresa de definir o plano de contenção caso ele aconteça.",
+ "seo_title": "Riscos e oportunidades ISO 9001: exemplos por segmento",
+ "seo_description": "Exemplos de riscos e oportunidades da ISO 9001 na indústria, construção, laboratório, logística e serviços, com a ação para cada um e o que mudou na 2026.",
+ "faq": [
+  {
+   "pergunta": "Quais são exemplos de riscos e oportunidades na ISO 9001?",
+   "resposta": "Exemplos de risco: o único fornecedor de uma matéria-prima crítica interromper a entrega, a falta de energia aquecer uma câmara fria ou um equipamento de laboratório sair de calibração entre duas calibrações. Exemplos de oportunidade: clientes passarem a exigir uma certificação que a empresa ainda não tem, como FSSC 22000, PBQP-H, SASSMAQ ou ISO 27001, ou uma tecnologia nova que amplia o que o processo entrega. O risco precisa ser incerto; o que já aconteceu é não conformidade."
+  },
+  {
+   "pergunta": "O que muda em riscos e oportunidades na ISO 9001:2026?",
+   "resposta": "A cláusula 6.1 passa a se desdobrar em dois subitens distintos: ações para abordar riscos e ações para abordar oportunidades. O risco deixa de ter o duplo sentido da versão 2015 (efeito positivo ou negativo) e passa a estar associado ao impacto negativo, enquanto a oportunidade é definida como a circunstância que torna possível alcançar efeitos benéficos sobre o sistema de gestão da qualidade. O texto ainda deixa explícito que riscos e oportunidades são distintos e podem ser determinados e abordados por processos separados."
+  },
+  {
+   "pergunta": "Qual a diferença entre oportunidade da cláusula 6.1 e melhoria da cláusula 10?",
+   "resposta": "A oportunidade da 6.1 é estratégica e sistêmica: está no P do PDCA, nasce do contexto da organização, das partes interessadas e do objetivo dos processos, e responde à pergunta sobre o que de novo a empresa poderia perseguir. A melhoria da cláusula 10 é operacional e de desempenho: está no A do PDCA, nasce de dados já conhecidos como não conformidade, auditoria, reclamação ou indicador ruim, e responde à pergunta sobre como melhorar o resultado que a empresa já entrega hoje."
+  },
+  {
+   "pergunta": "Um problema que já acontece na empresa pode ser registrado como risco?",
+   "resposta": "Não. Risco é o efeito da incerteza, e por isso se fala em probabilidade e impacto. Quando o evento já ocorreu e pode se repetir, a incerteza deixou de existir: trata-se de uma não conformidade, com causa e dado conhecidos, e o tratamento correto acontece nos requisitos de melhoria da norma."
+  },
+  {
+   "pergunta": "É obrigatório criar plano de ação para todos os riscos identificados?",
+   "resposta": "Não. A empresa pode aceitar conscientemente um risco quando não tem recursos ou capacidade de atuação naquele momento, e cada organização define seu próprio critério de priorização a partir da classificação de probabilidade e impacto. O que não se pode fazer é parar por aí: para todo risco aceito é preciso definir o plano de contenção, ou seja, o que será feito caso ele se materialize, registrado em plano de contingência, plano de continuidade de negócios ou no procedimento do próprio processo."
+  },
+  {
+   "pergunta": "Como identificar se um item do mapa de processos é oportunidade da 6.1 ou melhoria?",
+   "resposta": "Um teste prático é observar a que o item está ancorado. Se o risco ou a oportunidade se refere à execução das atividades do processo, trata-se de melhoria, ligada à cláusula 10. Se está ligado ao objetivo do processo, ampliando o resultado que ele deveria entregar, trata-se de oportunidade da cláusula 6.1."
+  }
+ ],
+ "published_at": "2026-08-13T19:37:00+00:00",
+ "tags": [
+  "ISO 9001:2026",
+  "riscos e oportunidades",
+  "cláusula 6.1",
+  "mentalidade de risco",
+  "melhoria contínua",
+  "não conformidade",
+  "FDIS ISO 9001",
+  "gestão de riscos",
+  "matriz de risco"
+ ]
+}
