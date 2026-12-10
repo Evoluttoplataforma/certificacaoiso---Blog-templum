@@ -1,40 +1,67 @@
 {
-  "title": "PQTA: o que é, Ranking 2026, critérios e níveis",
-  "seo_title": "PQTA: o que é, ranking, critérios e níveis (2026)",
-  "seo_description": "O que é o PQTA (Prêmio de Qualidade Total Anoreg): Ranking 2026, critérios, níveis Diamante a Menção, ISOs e como a Templum prepara o cartório.",
-  "tldr": "PQTA é o prêmio anual da ANOREG/BR para cartórios. O Ranking soma três anos (2024-2026): prêmio, Rubi, NBR 15906, Cartório TOP e ISOs (15 pts cada). Níveis: Menção a Diamante. A Templum prepara a gestão; não certifica nem garante colocação.",
-  "faq": [
-    {
-      "pergunta": "O que é o PQTA?",
-      "resposta": "<p>O <strong>PQTA</strong> (Prêmio de Qualidade Total Anoreg) é a premiação anual da ANOREG/BR para cartórios notariais e de registro que demonstram excelência na gestão e no atendimento. A validade é anual. Não é certificado ISO. <a href=\"#respostas-diretas\">Respostas diretas</a>.</p>"
-    },
-    {
-      "pergunta": "O que significa o Ranking PQTA e como é calculado?",
-      "resposta": "<p>O Ranking Nacional da Qualidade Notarial e Registral, da ANOREG/BR, soma a pontuação anual de três edições do PQTA. Em 2026 o período é 2024, 2025 e 2026. Entram categoria do prêmio, Rubi, certificações (NBR 15906 e ISOs), Cartório TOP e, quando aplicável, ANOREG Pontua. <a href=\"#o-que-e-ranking\">Cálculo</a>.</p>"
-    },
-    {
-      "pergunta": "Quais são os critérios de avaliação do Ranking PQTA 2026?",
-      "resposta": "<p>Cada item vale pontos por ano. Exemplo: Diamante (50) + NBR 15906 (50) + ISO 9001 (15) + ISO 27001 (15) = 130 pontos naquele ano. Cartório TOP vale 50 no pequeno e 10 no médio ou grande. A novidade de 2026 na tabela é a ISO 14001. <a href=\"#criterios-2026\">Tabela</a>.</p>"
-    },
-    {
-      "pergunta": "Quais são os níveis de certificação (premição) do PQTA?",
-      "resposta": "<p>Menção Honrosa, Bronze, Prata, Ouro e Diamante, conforme faixas da lista de verificação. Há ainda Rubi Master e Rubi Evolução. Não confundir com certificado ISO de organismo acreditado. <a href=\"#niveis-pqta\">Níveis</a>.</p>"
-    },
-    {
-      "pergunta": "O que é obrigatório para o selo Diamante?",
-      "resposta": "<p>Pontuação acima de 94% e classificação CONFORME nos itens 19 (regularidade fiscal), 22 (certificação do sistema de gestão) e 38 (SSO). Sem SSO pleno, não há Diamante.</p>"
-    },
-    {
-      "pergunta": "Como conquistar o PQTA passo a passo?",
-      "resposta": "<p>Inscrição no site da ANOREG, checklist da edição, evidências reais (não pasta de fachada), auditoria APCER e ciclo anual. Roteiro de erros e prioridade: <a href=\"/pqta-2026-requisitos-erros-e-por-onde-comecar/\">PQTA 2026 requisitos e por onde começar</a>.</p>"
-    },
-    {
-      "pergunta": "Empresas que oferecem consultoria para o PQTA fazem o quê?",
-      "resposta": "<p>Preparam gestão e evidências; não emitem o prêmio nem o certificado ISO. A Templum faz diagnóstico e implantação; o PQTA é auditado pela APCER Brasil. <a href=\"#consultoria-pqta\">Consultoria</a>.</p>"
-    },
-    {
-      "pergunta": "Quando começar a se preparar para o ciclo de 2027?",
-      "resposta": "<p>O regulamento de 2027 ainda não foi publicado. Em 2026 as inscrições foram de 1/6 a 27/7 e as auditorias de agosto a outubro. Quem inicia ISO entre dezembro e fevereiro tem chance real de chegar certificado ao ciclo seguinte.</p>"
-    }
-  ]
+ "title": "PQTA 2027: o que é, Ranking, critérios, níveis e ISOs para o Diamante",
+ "tldr": "PQTA é o prêmio anual da ANOREG/BR para cartórios. O regulamento de 2027 ainda não saiu (09/12/2026); a referência é 2026: inscrições até 31/07, auditorias até 23/10. Diamante exige mais de 94% e os itens 19, 22 e 38. No Ranking, NBR 15906 vale 50 pontos por ano e cada ISO 15.",
+ "seo_title": "PQTA 2027: ranking, critérios, níveis e ISOs para o Diamante",
+ "seo_description": "PQTA 2027: o regulamento ainda não saiu. Veja o calendário de referência, os itens do Diamante, quanto vale cada ISO no Ranking e o vídeo da live.",
+ "faq": [
+  {
+   "pergunta": "O que é o PQTA?",
+   "resposta": "<p>O <strong>PQTA</strong> (Prêmio de Qualidade Total Anoreg) é a premiação anual da ANOREG/BR para cartórios notariais e de registro que comprovam boa gestão e bom atendimento em auditoria da APCER Brasil. Não é certificado ISO. <a href=\"#respostas-diretas\">Respostas diretas</a>.</p>"
+  },
+  {
+   "pergunta": "O PQTA 2027 já tem regulamento?",
+   "resposta": "<p>Não. Até 09/12/2026 a ANOREG/BR não publicou o regulamento, o calendário nem as taxas da 23ª edição. A referência é o regulamento de 2026. <a href=\"#pqta-2027\">O que já se sabe</a>.</p>"
+  },
+  {
+   "pergunta": "Quando abrem as inscrições do PQTA 2027?",
+   "resposta": "<p>A data sai no regulamento de 2027. Em 2026 as inscrições foram de 1º de junho a 27 de julho, prorrogadas até 31 de julho, no site da ANOREG/BR. <a href=\"#calendario-referencia\">Calendário de referência</a>.</p>"
+  },
+  {
+   "pergunta": "Quanto custa a inscrição no PQTA?",
+   "resposta": "<p>Em 2026 a taxa variou de R$ 2.000,00 (até 5 colaboradores CLT) a R$ 6.090,00 (acima de 40), conforme o item 7.3 do regulamento. Os valores de 2027 saem no regulamento novo. <a href=\"#taxas-inscricao\">Taxas</a>.</p>"
+  },
+  {
+   "pergunta": "O que significa o Ranking PQTA e como é calculado?",
+   "resposta": "<p>O Ranking Nacional da Qualidade Notarial e Registral, da ANOREG/BR, soma a pontuação anual de três edições do PQTA: categoria do prêmio, Rubi, certificações (NBR 15906 e ISOs), Cartório TOP e ANOREG Pontua. <a href=\"#o-que-e-ranking\">Cálculo</a>.</p>"
+  },
+  {
+   "pergunta": "Quando sai o Ranking com o PQTA 2026?",
+   "resposta": "<p>Até maio de 2027, segundo o item 16.1 do regulamento de 2026. Ele somará 2024, 2025 e 2026. O Ranking divulgado em 09/11/2026 é a edição PQTA 2025, com os anos de 2023 a 2025. <a href=\"#ranking-publicado\">Edições do Ranking</a>.</p>"
+  },
+  {
+   "pergunta": "Quanto vale cada ISO no ranking?",
+   "resposta": "<p>Cada ISO certificada vale 15 pontos por ano: 9001, 27001, 27701, 37001, 45001 e 14001. A NBR 15906 vale 50, o mesmo que um Diamante. Exemplo: Diamante (50) + NBR 15906 (50) + ISO 9001 (15) + ISO 27001 (15) = 130 pontos no ano. <a href=\"#ponte-normas\">Tabela por norma</a>.</p>"
+  },
+  {
+   "pergunta": "Quais são os níveis do PQTA?",
+   "resposta": "<p>Menção Honrosa (até 35%), Bronze (até 49%), Prata (até 84%), Ouro (até 94%) e Diamante (acima de 94% com os itens 19, 22 e 38 conformes). Há ainda Rubi Master e Rubi Evolução. <a href=\"#niveis-pqta\">Níveis</a>.</p>"
+  },
+  {
+   "pergunta": "O que é preciso para o Diamante?",
+   "resposta": "<p>Pontuação acima de 94% na lista de verificação e classificação CONFORME nos itens 19 (regularidade fiscal e contribuição com entidades de classe), 22 (certificação do sistema de gestão) e 38 (segurança e saúde ocupacional). <a href=\"#diamante-sso\">Os três itens</a>.</p>"
+  },
+  {
+   "pergunta": "O que mudou no Ranking de 2025 para 2026?",
+   "resposta": "<p>Os 15 pontos por ISO já valiam em 2025. Em 2026 entraram a ISO 14001, a ISO 45001 para médios e grandes cartórios e as versões novas da 27701 e da 37001. <a href=\"#mudancas-2025-2026\">Mudanças</a>.</p>"
+  },
+  {
+   "pergunta": "Quando começar a se preparar para o PQTA 2027?",
+   "resposta": "<p>Entre dezembro e fevereiro. Assim dá tempo de implantar o sistema, fazer a auditoria interna em maio ou junho e chegar às auditorias de agosto com as evidências prontas. <a href=\"#preparacao-2027\">Cronograma</a>.</p>"
+  },
+  {
+   "pergunta": "Empresas que oferecem consultoria para o PQTA fazem o quê?",
+   "resposta": "<p>Conduzem e orientam a preparação: levantamento da situação, implantação pela equipe do cartório, evidências e auditoria interna. Não emitem o prêmio nem o certificado ISO. O PQTA é auditado pela APCER Brasil, e o certificado ISO é emitido por um organismo certificador. <a href=\"#consultoria-pqta\">Consultoria</a>.</p>"
+  }
+ ],
+ "published_at": "2026-11-25T18:01:42.773+00:00",
+ "tags": [
+  "PQTA",
+  "Ranking PQTA",
+  "cartórios",
+  "NBR 15906",
+  "ISO 9001",
+  "ISO 27001",
+  "ISO 45001",
+  "ISO 14001"
+ ]
 }
