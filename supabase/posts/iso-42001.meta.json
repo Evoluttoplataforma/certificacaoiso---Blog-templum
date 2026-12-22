@@ -3,7 +3,7 @@
   "seo_title": "ISO 42001: o que é, requisitos e SGIA (IA)",
   "seo_description": "O que é a ISO 42001: norma do SGIA (ABNT NBR ISO/IEC 42001). Papéis, risco x impacto, Anexo A, certificação e diferença de 27001/LGPD.",
   "excerpt": "Guia da ISO/IEC 42001: o que é o sistema de gestão de inteligência artificial, quem precisa, requisitos, Anexo A e onde certificar.",
-  "tldr": "ISO/IEC 42001 (ABNT NBR ISO/IEC 42001) define o SGIA: política, papéis, risco para a empresa, impacto sobre pessoas e 38 controles do Anexo A. Voluntária. Certificação por organismo acreditado em ciclo de 3 anos. Não substitui LGPD nem AI Act. Etapas e custo: página de certificação.",
+  "tldr": "ISO/IEC 42001 (ABNT NBR ISO/IEC 42001) define o SGIA: política, papéis, avaliação de risco, avaliação de impacto e 38 controles do Anexo A. Voluntária. Certificação por organismo acreditado em ciclo de 3 anos. Não substitui LGPD nem AI Act. Etapas e custo: página de certificação.",
   "faq": [
     {
       "pergunta": "O que é a ISO 42001?",
@@ -27,7 +27,7 @@
     },
     {
       "pergunta": "Qual a diferença entre avaliação de risco e avaliação de impacto na ISO 42001?",
-      "resposta": "<p>Risco (6.1.2) olha dano à organização. Impacto (6.1.4) olha efeito sobre indivíduos, grupos e sociedade (viés, discriminação, dano físico). A norma exige as duas. <a href=\"#risco-e-impacto\">Distinção</a>.</p>"
+      "resposta": "<p>A avaliação de risco (6.1.2) parte dos objetivos de IA e considera consequências para a organização, os indivíduos e a sociedade. A de impacto (6.1.4) aprofunda os efeitos sobre indivíduos, grupos e sociedade, como viés, discriminação e dano físico, e o resultado é considerado na avaliação de risco. A norma exige as duas. <a href=\"#risco-e-impacto\">Distinção</a>.</p>"
     },
     {
       "pergunta": "Quantos controles tem o Anexo A da ISO 42001?",

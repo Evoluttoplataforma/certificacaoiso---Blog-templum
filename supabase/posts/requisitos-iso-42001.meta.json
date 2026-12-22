@@ -27,7 +27,7 @@
   },
   {
    "pergunta": "O que é a declaração de aplicabilidade na ISO 42001?",
-   "resposta": "É o documento exigido pela cláusula 6.1.3 que lista os controles necessários para tratar os riscos de IA, a justificativa de inclusão de cada um, se já estão implementados e a justificativa de cada exclusão em relação ao Anexo A. É um dos primeiros documentos que o auditor pede."
+   "resposta": "É o documento exigido pela cláusula 6.1.3 que lista os controles necessários para tratar os riscos de IA e a justificativa de cada inclusão e exclusão em relação ao Anexo A. Informar se o controle já está implementado é boa prática, exigida na ISO 27001 e não na ISO 42001. É um dos primeiros documentos que o auditor pede."
   }
  ],
  "tags": [

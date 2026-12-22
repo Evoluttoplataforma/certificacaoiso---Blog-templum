@@ -15,7 +15,7 @@
   },
   {
    "pergunta": "O que é a declaração de aplicabilidade da ISO 42001?",
-   "resposta": "É o documento que lista os controles necessários para tratar os riscos de IA, a justificativa de inclusão, a justificativa de exclusão dos controles do Anexo A que não se aplicam e o status de implementação de cada um. É exigida pela cláusula 6.1.3 e é um dos primeiros documentos que o auditor examina."
+   "resposta": "É o documento que lista os controles necessários para tratar os riscos de IA, a justificativa de inclusão e a justificativa de exclusão dos controles do Anexo A que não se aplicam. É exigida pela cláusula 6.1.3 e é um dos primeiros documentos que o auditor examina. Informar o status de implementação é boa prática: a ISO 27001 exige, a ISO 42001 não."
   },
   {
    "pergunta": "Qual a diferença entre o Anexo A e o Anexo B da ISO 42001?",
