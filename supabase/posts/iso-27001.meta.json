@@ -46,7 +46,7 @@
   },
   {
    "pergunta": "Quanto custa a certificação ISO 27001?",
-   "resposta": "<p>Como referência, a consultoria de implantação costuma ser a partir de R$ 40 mil, mas o valor varia bastante conforme porte, escopo e maturidade de segurança, e só o diagnóstico define o investimento. A auditoria do organismo certificador é paga à parte e se repete ao longo do ciclo de três anos. A conta completa está em <a href=\"/quanto-custa-iso-27001/\">quanto custa a ISO 27001</a>.</p>"
+   "resposta": "<p>Na Templum, a consultoria parte de R$ 3.200/mês durante a implantação. O valor varia conforme porte, escopo e maturidade de segurança, e só o diagnóstico define o investimento. A auditoria do organismo certificador é paga à parte e se repete ao longo do ciclo de três anos. A conta completa está em <a href=\"/quanto-custa-iso-27001/\">quanto custa a ISO 27001</a>.</p>"
   },
   {
    "pergunta": "Onde encontrar a norma ISO 27001 em português?",
@@ -96,5 +96,6 @@
   "certificação ISO 27001",
   "implementação ISO 27001",
   "LGPD"
- ]
+ ],
+ "excerpt": "A ISO/IEC 27001:2022 define o SGSI: avaliar riscos da informação, aplicar controles proporcionais (93 no Anexo A, justificados na SoA) e provar que funcionam. Requisitos nas cláusulas 4 a 10. Quem certifica é um organismo acreditado (Cgcre/Inmetro ou IAF); a consultoria prepara."
 }

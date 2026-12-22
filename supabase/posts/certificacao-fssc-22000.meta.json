@@ -10,7 +10,7 @@
   },
   {
    "pergunta": "Quanto custa a certificação FSSC 22000?",
-   "resposta": "<p>São dois custos separados. O da <strong>certificação</strong> é cobrado pelo organismo e vem do tempo de auditoria, que segue as regras do esquema e da ISO 22003-1: parte do número de funcionários no escopo (incluindo sazonais, terceiros e todos os turnos) e é ajustado por número de estudos HACCP, categoria, linhas, produtos, sites e deslocamento. O da <strong>implantação</strong> inclui consultoria, obra e equipamento exigidos pelos PPRs, análises laboratoriais, treinamento e as horas internas da equipe. Peça sempre o orçamento do ciclo de três anos, não só da auditoria inicial.</p>"
+   "resposta": "<p>Na Templum, a consultoria FSSC 22000 parte de R$ 3.200/mês, com a certificadora cobrada à parte. São dois custos separados. O da <strong>certificação</strong> é cobrado pelo organismo e vem do tempo de auditoria, que segue as regras do esquema e da ISO 22003-1: parte do número de funcionários no escopo (incluindo sazonais, terceiros e todos os turnos) e é ajustado por número de estudos HACCP, categoria, linhas, produtos, sites e deslocamento. O da <strong>implantação</strong> inclui consultoria, obra e equipamento exigidos pelos PPRs, análises laboratoriais, treinamento e as horas internas da equipe. Peça sempre o orçamento do ciclo de três anos, não só da auditoria inicial.</p>"
   },
   {
    "pergunta": "A auditoria não anunciada da FSSC 22000 é obrigatória?",
@@ -58,5 +58,6 @@
   "GFSI",
   "ISO 22000",
   "custo da certificação"
- ]
+ ],
+ "excerpt": "A certificação FSSC 22000 acontece em dois estágios de auditoria por um organismo acreditado e licenciado pela fundação. Antes, a empresa define categoria e escopo, implanta os PPRs, faz a análise de perigos e o plano HACCP, atende aos requisitos adicionais e opera tempo suficien"
 }

@@ -10,7 +10,7 @@
   },
   {
    "pergunta": "Quanto custa a certificação ISO 37001?",
-   "resposta": "São dois custos separados. O da certificação é cobrado pelo organismo e calculado por dias de auditoria, que variam com número de colaboradores no escopo, quantidade de unidades, complexidade e nível de risco da atividade, além de deslocamento — e deve ser orçado para o ciclo completo de três anos, incluindo manutenções e recertificação. O da implantação envolve consultoria, quando houver, e as horas internas da equipe."
+   "resposta": "Na Templum, a consultoria ISO 37001 parte de R$ 3.200/mês, com a certificadora cobrada à parte. São dois custos separados. O da certificação é cobrado pelo organismo e calculado por dias de auditoria, que variam com número de colaboradores no escopo, quantidade de unidades, complexidade e nível de risco da atividade, além de deslocamento — e deve ser orçado para o ciclo completo de três anos, incluindo manutenções e recertificação. O da implantação envolve consultoria, quando houver, e as horas internas da equipe."
   },
   {
    "pergunta": "A consultoria pode emitir o certificado ISO 37001?",
@@ -42,5 +42,6 @@
   "auditoria",
   "ISO 37001:2025",
   "acreditação"
- ]
+ ],
+ "excerpt": "As etapas da implantação, a auditoria de certificação em duas fases, o ciclo de três anos, o que faz o custo variar e o calendário de transição para a ISO 37001:2025."
 }

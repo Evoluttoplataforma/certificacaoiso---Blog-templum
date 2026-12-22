@@ -30,7 +30,7 @@
   },
   {
    "pergunta": "Quanto custa a certificação ISO 22000?",
-   "resposta": "<p>O investimento soma a auditoria do organismo certificador, a consultoria (se houver) e as adequações internas. O que muda a conta: dias de auditoria (calculados pelo número de pessoas, estudos HACCP e unidades), obras e ajustes de infraestrutura, análises laboratoriais, horas da equipe e as manutenções anuais do ciclo de 3 anos. Compare propostas de mais de um organismo acreditado para o mesmo escopo.</p>"
+   "resposta": "<p>Na Templum, a consultoria ISO 22000 parte de R$ 3.200/mês, com a certificadora cobrada à parte. O investimento soma a auditoria do organismo certificador, a consultoria (se houver) e as adequações internas. O que muda a conta: dias de auditoria (calculados pelo número de pessoas, estudos HACCP e unidades), obras e ajustes de infraestrutura, análises laboratoriais, horas da equipe e as manutenções anuais do ciclo de 3 anos. Compare propostas de mais de um organismo acreditado para o mesmo escopo.</p>"
   },
   {
    "pergunta": "Quanto tempo vale o certificado ISO 22000?",
@@ -55,5 +55,6 @@
   "SGSA",
   "PPR",
   "GFSI"
- ]
+ ],
+ "excerpt": "A ISO 22000 é a norma internacional que define os requisitos de um sistema de gestão da segurança de alimentos, aplicável a toda a cadeia, da produção primária ao serviço de alimentação. A versão vigente é a ISO 22000:2018, com a Emenda 1:2024 (mudanças climáticas), e uma nova ed"
 }

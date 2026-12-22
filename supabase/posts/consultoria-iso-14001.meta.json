@@ -1,52 +1,53 @@
 {
-  "title": "Consultoria ISO 14001: resíduos, energia, obras e como escolher",
-  "seo_title": "Consultoria ISO 14001: certificação, LAIA e como escolher",
-  "seo_description": "Consultoria ISO 14001 para certificação: LAIA, legal, diagnóstico, custos típicos e preparação para o organismo. Não emite certificado.",
-  "tldr": "Consultoria ISO 14001 implanta SGA: aspectos, impactos, legal, objetivos ambientais, controles e evidências. Vale para resíduos, consumo, obras e pressão de comunidade ou licitação. Certificado só organismo acreditado emite.",
-  "faq": [
-    {
-      "pergunta": "Consultoria ISO 14001 ajuda na certificação?",
-      "resposta": "<p>Sim: acelera LAIA, conformidade legal, controles operacionais e auditoria interna antes dos estágios 1 e 2. O certificado só o organismo acreditado emite. <a href=\"/iso-14001/#o-processo-de-implementacao-da-iso-14001\">Etapas da certificação ISO 14001</a>.</p>"
-    },
-    {
-      "pergunta": "Qual consultoria ISO 14001 é indicada para gestão de resíduos e reciclagem?",
-      "resposta": "<p>A que mapeia aspectos de resíduo, exige registros de segregação e destinação, amarra fornecedores licenciados e define indicadores de redução. Detalhe em <a href=\"/consultoria-iso-14001/#residuos\">consultoria ISO 14001: resíduos</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 14001 para reduzir consumo de energia e água?",
-      "resposta": "<p>Sim, com baseline, metas graduais e ações operacionais antes de investimento pesado. Veja <a href=\"/consultoria-iso-14001/#energia-agua\">energia e água</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 14001 para obras e projetos de engenharia?",
-      "resposta": "<p>Integra aspectos de canteiro, licenças e comunicação com partes interessadas. Relacionado a <a href=\"/consultoria-iso-sistema-integrado-9001-14001/\">SGI 9001 + 14001</a> e <a href=\"/consultoria-iso-9001-construcao-civil-licitacoes/\">construção e licitações</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 14001 para relacionamento com órgãos ambientais?",
-      "resposta": "<p>Estrutura compliance, registros de condicionantes, evidência de monitoramento e fluxo para não conformidades ambientais.</p>"
-    },
-    {
-      "pergunta": "Consultoria transforma requisitos ambientais em vantagem competitiva?",
-      "resposta": "<p>Quando indicadores e SGA são reais, servem licitação, homologação de fornecedor e narrativa ESG auditável, não só discurso.</p>"
-    },
-    {
-      "pergunta": "A consultoria emite certificado ISO 14001?",
-      "resposta": "<p>Não. Organismo certificador acreditado audita e emite. Consultoria e certificadora são contratos separados.</p>"
-    },
-    {
-      "pergunta": "Quais os passos para certificar na ISO 14001 com consultoria?",
-      "resposta": "<p>Diagnóstico, escopo, LAIA e requisitos legais, objetivos e controles, auditoria interna, análise crítica e auditoria do organismo certificador. Detalhe em <a href=\"/consultoria-iso-14001/#passos\">passos da consultoria</a> e no <a href=\"/iso-14001/#o-processo-de-implementacao-da-iso-14001\">certificação ISO 14001</a>.</p>"
-    },
-    {
-      "pergunta": "Quanto tempo leva a consultoria ISO 14001?",
-      "resposta": "<p>Em média, <strong>10 a 18 meses</strong> até a auditoria de certificação, conforme porte, complexidade ambiental e disponibilidade da equipe interna. LAIA e conformidade legal costumam ser o gargalo.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 14001 e ISO 14001:2026?",
-      "resposta": "<p>A <strong>ISO 14001:2026</strong> já foi publicada (15/04/2026). Consultoria apoia gap e transição desde certificados 2015 ou implantação na edição nova. <a href=\"/guia-definitivo-das-mudancas-iso-2026/#novidades-iso-14001\">Mudanças 14001</a> · <a href=\"/iso-14001/#versao\">transição</a>.</p>"
-    },
-    {
-      "pergunta": "Como escolher a melhor consultoria ISO 14001?",
-      "resposta": "<p>Priorize experiência no seu setor, LAIA em campo, matriz legal realista e separação clara entre consultoria e organismo certificador. <a href=\"/consultoria-iso-14001/#deo-qa-cons14001-escolher\">Checklist nesta página</a> · <a href=\"/como-escolher-consultoria-iso/\">como escolher consultoria ISO</a>.</p>"
-    }
-  ]
+ "title": "Consultoria ISO 14001: resíduos, energia, obras e como escolher",
+ "seo_title": "Consultoria ISO 14001: certificação, LAIA e como escolher",
+ "seo_description": "Consultoria ISO 14001 para certificação: LAIA, legal, diagnóstico, custos típicos e preparação para o organismo. Não emite certificado.",
+ "tldr": "Consultoria ISO 14001 implanta SGA: aspectos, impactos, legal, objetivos ambientais, controles e evidências. Vale para resíduos, consumo, obras e pressão de comunidade ou licitação. Certificado só organismo acreditado emite.",
+ "faq": [
+  {
+   "pergunta": "Consultoria ISO 14001 ajuda na certificação?",
+   "resposta": "<p>Sim: acelera LAIA, conformidade legal, controles operacionais e auditoria interna antes dos estágios 1 e 2. O certificado só o organismo acreditado emite. <a href=\"/iso-14001/#o-processo-de-implementacao-da-iso-14001\">Etapas da certificação ISO 14001</a>.</p>"
+  },
+  {
+   "pergunta": "Qual consultoria ISO 14001 é indicada para gestão de resíduos e reciclagem?",
+   "resposta": "<p>A que mapeia aspectos de resíduo, exige registros de segregação e destinação, amarra fornecedores licenciados e define indicadores de redução. Detalhe em <a href=\"/consultoria-iso-14001/#residuos\">consultoria ISO 14001: resíduos</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 14001 para reduzir consumo de energia e água?",
+   "resposta": "<p>Sim, com baseline, metas graduais e ações operacionais antes de investimento pesado. Veja <a href=\"/consultoria-iso-14001/#energia-agua\">energia e água</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 14001 para obras e projetos de engenharia?",
+   "resposta": "<p>Integra aspectos de canteiro, licenças e comunicação com partes interessadas. Relacionado a <a href=\"/consultoria-iso-sistema-integrado-9001-14001/\">SGI 9001 + 14001</a> e <a href=\"/consultoria-iso-9001-construcao-civil-licitacoes/\">construção e licitações</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 14001 para relacionamento com órgãos ambientais?",
+   "resposta": "<p>Estrutura compliance, registros de condicionantes, evidência de monitoramento e fluxo para não conformidades ambientais.</p>"
+  },
+  {
+   "pergunta": "Consultoria transforma requisitos ambientais em vantagem competitiva?",
+   "resposta": "<p>Quando indicadores e SGA são reais, servem licitação, homologação de fornecedor e narrativa ESG auditável, não só discurso.</p>"
+  },
+  {
+   "pergunta": "A consultoria emite certificado ISO 14001?",
+   "resposta": "<p>Não. Organismo certificador acreditado audita e emite. Consultoria e certificadora são contratos separados.</p>"
+  },
+  {
+   "pergunta": "Quais os passos para certificar na ISO 14001 com consultoria?",
+   "resposta": "<p>Diagnóstico, escopo, LAIA e requisitos legais, objetivos e controles, auditoria interna, análise crítica e auditoria do organismo certificador. Detalhe em <a href=\"/consultoria-iso-14001/#passos\">passos da consultoria</a> e no <a href=\"/iso-14001/#o-processo-de-implementacao-da-iso-14001\">certificação ISO 14001</a>.</p>"
+  },
+  {
+   "pergunta": "Quanto tempo leva a consultoria ISO 14001?",
+   "resposta": "<p>Em média, <strong>6 a 12 meses</strong> até a auditoria de certificação, conforme porte, complexidade ambiental e disponibilidade da equipe interna. LAIA e conformidade legal costumam ser o gargalo.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 14001 e ISO 14001:2026?",
+   "resposta": "<p>A <strong>ISO 14001:2026</strong> já foi publicada (15/04/2026). Consultoria apoia gap e transição desde certificados 2015 ou implantação na edição nova. <a href=\"/guia-definitivo-das-mudancas-iso-2026/#novidades-iso-14001\">Mudanças 14001</a> · <a href=\"/iso-14001/#versao\">transição</a>.</p>"
+  },
+  {
+   "pergunta": "Como escolher a melhor consultoria ISO 14001?",
+   "resposta": "<p>Priorize experiência no seu setor, LAIA em campo, matriz legal realista e separação clara entre consultoria e organismo certificador. <a href=\"/consultoria-iso-14001/#deo-qa-cons14001-escolher\">Checklist nesta página</a> · <a href=\"/como-escolher-consultoria-iso/\">como escolher consultoria ISO</a>.</p>"
+  }
+ ],
+ "excerpt": "Consultoria ISO 14001 para certificação: LAIA, legal, diagnóstico, custos típicos e preparação para o organismo. Não emite certificado."
 }

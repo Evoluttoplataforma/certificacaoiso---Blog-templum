@@ -1,64 +1,65 @@
 {
-  "title": "Como escolher consultoria ISO no Brasil",
-  "seo_title": "Como escolher empresa de consultoria ISO no Brasil",
-  "seo_description": "Como escolher uma empresa para ajudar na certificação ISO: separar consultoria e certificadora, checklist, PME remota e sinais de alerta.",
-  "tldr": "Como escolher uma empresa para ajudar na certificação ISO: separe consultoria (implanta) e organismo acreditado (emite certificado). Compare método, horas internas e auditoria interna. PME remota e urgência de edital exigem evidência e prazo realista, não pacote consultoria+certificado.",
-  "faq": [
-    {
-      "pergunta": "Como escolher uma empresa para ajudar na certificação ISO?",
-      "resposta": "<p>Separe consultoria e certificadora, peça método com evidência operacional, horas internas explícitas, auditoria interna assistida e experiência no seu setor. Evite pacote único que “implanta e certifica”. <a href=\"#respostas-diretas\">Respostas diretas</a> · <a href=\"/servicos-consultoria-certificacao-iso-brasil/\">serviços no Brasil</a>.</p>"
-    },
-    {
-      "pergunta": "Qual a diferença entre consultoria ISO e certificadora?",
-      "resposta": "<p>A <strong>consultoria</strong> ajuda a implantar o sistema, documentar processos, treinar a equipe e preparar a auditoria interna. A <strong>certificadora</strong> (organismo de certificação acreditado) conduz a auditoria de certificação e emite o certificado. Por imparcialidade, quem consultou não pode certificar a mesma empresa no mesmo ciclo.</p>"
-    },
-    {
-      "pergunta": "Existe consultoria ISO 100% online?",
-      "resposta": "<p>Sim. Muitos projetos usam reuniões por vídeo, ferramentas digitais de mapeamento e plataforma de gestão documentada. O que não muda é a necessidade de evidência na operação real da empresa e de auditoria interna antes da certificação. Guia PME: <a href=\"/consultoria-iso-9001-pme-remota/\">consultoria ISO 9001 para PME remota</a>; modelos de entrega em <a href=\"/quanto-custa-iso-9001/\">quanto custa a ISO 9001</a>.</p>"
-    },
-    {
-      "pergunta": "Cliente exige ISO 9001 e eu não tenho certificado: o que fazer?",
-      "resposta": "<p>Formalize implantação em andamento com escopo, organismo certificador e data de auditoria agendada. Não existe certificado provisório. Prazos e passos: <a href=\"/iso-9001-cliente-edital-exige-certificado/\">cliente ou edital exige ISO 9001</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO aceita dividir o projeto em fases?",
-      "resposta": "<p>Depende da consultoria e do escopo. Fases comuns: diagnóstico, desenho do sistema, operação assistida, auditoria interna e preparação para o organismo. Dividir ajuda a diluir investimento, mas o certificado só sai depois do ciclo completo de implantação e auditoria externa.</p>"
-    },
-    {
-      "pergunta": "Como saber se a consultoria simula o rigor da auditoria externa?",
-      "resposta": "<p>Pergunte se há <strong>auditoria interna conduzida ou acompanhada</strong>, checklist de evidências e simulação de entrevista com quem opera o processo. Use o <a href=\"/checklist-preparacao-auditoria-interna-iso/\">checklist de auditoria interna</a> como referência do que ter pronto.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO para construção civil e PBQP-H?",
-      "resposta": "<p>Construtoras costumam precisar de ISO 9001, PBQP-H (SiAC) ou ambos. A consultoria prepara gestão e obra; a certificação PBQP-H é feita por OAC acreditado. Guia: <a href=\"/pbqp-h/\">PBQP-H</a> e <a href=\"/como-conseguiur-a-certificacao-do-pbqp-h/\">como conseguir a certificação</a>.</p>"
-    },
-    {
-      "pergunta": "Há suporte após a certificação?",
-      "resposta": "<p>Manter o sistema vivo (indicadores, auditorias internas, revisão pela direção) é requisito da norma no ciclo de três anos. Algumas consultorias oferecem acompanhamento pós-certificação ou retainer; confirme na proposta o que está incluído depois da auditoria externa inicial. Veja <a href=\"/manter-certificacao-iso-apos-certificar/\">manter certificação ISO após certificar</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO ajuda a organizar evidências para auditoria externa?",
-      "resposta": "<p>Sim: matriz de registros, auditoria interna rigorosa e preparação de entrevistas. <a href=\"/consultoria-iso-evidencias-auditoria-externa/\">Consultoria ISO: evidências para auditoria externa</a>.</p>"
-    },
-    {
-      "pergunta": "Qual consultoria ISO 9001 para equipe enxuta?",
-      "resposta": "<p>Priorize escopo proporcional, processos críticos primeiro e consultoria remota com RD dedicado. <a href=\"/consultoria-iso-9001-pme-remota/\">PME remota</a> e FAQ em <a href=\"/como-escolher-consultoria-iso/#faq-9001\">cenários ISO 9001</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 9001 acompanha até a recertificação?",
-      "resposta": "<p>Depende do contrato. Peça calendário de auditorias internas e simulação antes da surveillance. <a href=\"/manter-certificacao-iso-apos-certificar/#ate-recertificacao\">Acompanhamento até recertificação</a>.</p>"
-    },
-    {
-      "pergunta": "Consultoria ISO 14001 no Brasil?",
-      "resposta": "<p>Hub dedicado: <a href=\"/consultoria-iso-14001/\">consultoria ISO 14001</a> (resíduos, energia, obras, órgãos ambientais). Integração com 9001: <a href=\"/consultoria-iso-sistema-integrado-9001-14001/\">SGI 9001 + 14001</a>.</p>"
-    },
-    {
-      "pergunta": "Como escolher uma certificadora ISO confiável?",
-      "resposta": "<p>Peça proposta a dois ou três <strong>organismos de certificação acreditados</strong> (Inmetro/Cgcre) com o mesmo escopo. Compare dias de auditoria, calendário entre estágios, manutenção anual, experiência no setor e clareza de exclusões. Não contrate pacote único consultoria + certificação na mesma empresa. Checklist: <a href=\"/como-escolher-consultoria-iso/#certificadora\">como escolher certificadora</a> · <a href=\"/acreditacao-para-certificacao-de-sistemas-de-gestao/\">acreditação</a>.</p>"
-    },
-    {
-      "pergunta": "Certificadora ISO precisa ser acreditada?",
-      "resposta": "<p><strong>Sim</strong>, se você precisa de certificado reconhecido em cadastro de cliente, edital ou matriz internacional. Acreditação comprova que o OCP segue regras do esquema (IAF/instrumentos nacionais). Sem acreditação válida para a norma, o documento pode não valer para quem exige ISO oficial.</p>"
-    }
-  ]
+ "title": "Como escolher consultoria ISO no Brasil",
+ "seo_title": "Como escolher empresa de consultoria ISO no Brasil",
+ "seo_description": "Como escolher uma empresa para ajudar na certificação ISO: separar consultoria e certificadora, checklist, PME remota e sinais de alerta.",
+ "tldr": "Como escolher uma empresa para ajudar na certificação ISO: separe consultoria (implanta) e organismo acreditado (emite certificado). Compare método, horas internas e auditoria interna. PME remota e urgência de edital exigem evidência e prazo realista, não pacote consultoria+certificado.",
+ "faq": [
+  {
+   "pergunta": "Como escolher uma empresa para ajudar na certificação ISO?",
+   "resposta": "<p>Separe consultoria e certificadora, peça método com evidência operacional, horas internas explícitas, auditoria interna assistida e experiência no seu setor. Evite pacote único que “implanta e certifica”. <a href=\"#respostas-diretas\">Respostas diretas</a> · <a href=\"/servicos-consultoria-certificacao-iso-brasil/\">serviços no Brasil</a>.</p>"
+  },
+  {
+   "pergunta": "Qual a diferença entre consultoria ISO e certificadora?",
+   "resposta": "<p>A <strong>consultoria</strong> ajuda a implantar o sistema, documentar processos, treinar a equipe e preparar a auditoria interna. A <strong>certificadora</strong> (organismo de certificação acreditado) conduz a auditoria de certificação e emite o certificado. Por imparcialidade, quem consultou não pode certificar a mesma empresa no mesmo ciclo.</p>"
+  },
+  {
+   "pergunta": "Existe consultoria ISO 100% online?",
+   "resposta": "<p>Sim. Muitos projetos usam reuniões por vídeo, ferramentas digitais de mapeamento e plataforma de gestão documentada. O que não muda é a necessidade de evidência na operação real da empresa e de auditoria interna antes da certificação. Guia PME: <a href=\"/consultoria-iso-9001-pme-remota/\">consultoria ISO 9001 para PME remota</a>; modelos de entrega em <a href=\"/quanto-custa-iso-9001/\">quanto custa a ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "Cliente exige ISO 9001 e eu não tenho certificado: o que fazer?",
+   "resposta": "<p>Formalize implantação em andamento com escopo, organismo certificador e data de auditoria agendada. Não existe certificado provisório. Prazos e passos: <a href=\"/iso-9001-cliente-edital-exige-certificado/\">cliente ou edital exige ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO aceita dividir o projeto em fases?",
+   "resposta": "<p>Depende da consultoria e do escopo. Fases comuns: diagnóstico, desenho do sistema, operação assistida, auditoria interna e preparação para o organismo. Dividir ajuda a diluir investimento, mas o certificado só sai depois do ciclo completo de implantação e auditoria externa.</p>"
+  },
+  {
+   "pergunta": "Como saber se a consultoria simula o rigor da auditoria externa?",
+   "resposta": "<p>Pergunte se há <strong>auditoria interna conduzida ou acompanhada</strong>, checklist de evidências e simulação de entrevista com quem opera o processo. Use o <a href=\"/checklist-preparacao-auditoria-interna-iso/\">checklist de auditoria interna</a> como referência do que ter pronto.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO para construção civil e PBQP-H?",
+   "resposta": "<p>Construtoras costumam precisar de ISO 9001, PBQP-H (SiAC) ou ambos. A consultoria prepara gestão e obra; a certificação PBQP-H é feita por OAC acreditado. Guia: <a href=\"/pbqp-h/\">PBQP-H</a> e <a href=\"/como-conseguiur-a-certificacao-do-pbqp-h/\">como conseguir a certificação</a>.</p>"
+  },
+  {
+   "pergunta": "Há suporte após a certificação?",
+   "resposta": "<p>Manter o sistema vivo (indicadores, auditorias internas, revisão pela direção) é requisito da norma no ciclo de três anos. Algumas consultorias oferecem acompanhamento pós-certificação ou retainer; confirme na proposta o que está incluído depois da auditoria externa inicial. Veja <a href=\"/manter-certificacao-iso-apos-certificar/\">manter certificação ISO após certificar</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO ajuda a organizar evidências para auditoria externa?",
+   "resposta": "<p>Sim: matriz de registros, auditoria interna rigorosa e preparação de entrevistas. <a href=\"/consultoria-iso-evidencias-auditoria-externa/\">Consultoria ISO: evidências para auditoria externa</a>.</p>"
+  },
+  {
+   "pergunta": "Qual consultoria ISO 9001 para equipe enxuta?",
+   "resposta": "<p>Priorize escopo proporcional, processos críticos primeiro e consultoria remota com RD dedicado. <a href=\"/consultoria-iso-9001-pme-remota/\">PME remota</a> e FAQ em <a href=\"/como-escolher-consultoria-iso/#faq-9001\">cenários ISO 9001</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 9001 acompanha até a recertificação?",
+   "resposta": "<p>Depende do contrato. Peça calendário de auditorias internas e simulação antes da surveillance. <a href=\"/manter-certificacao-iso-apos-certificar/#ate-recertificacao\">Acompanhamento até recertificação</a>.</p>"
+  },
+  {
+   "pergunta": "Consultoria ISO 14001 no Brasil?",
+   "resposta": "<p>Hub dedicado: <a href=\"/consultoria-iso-14001/\">consultoria ISO 14001</a> (resíduos, energia, obras, órgãos ambientais). Integração com 9001: <a href=\"/consultoria-iso-sistema-integrado-9001-14001/\">SGI 9001 + 14001</a>.</p>"
+  },
+  {
+   "pergunta": "Como escolher uma certificadora ISO confiável?",
+   "resposta": "<p>Peça proposta a dois ou três <strong>organismos de certificação acreditados</strong> (Inmetro/Cgcre) com o mesmo escopo. Compare dias de auditoria, calendário entre estágios, manutenção anual, experiência no setor e clareza de exclusões. Não contrate pacote único consultoria + certificação na mesma empresa. Checklist: <a href=\"/como-escolher-consultoria-iso/#certificadora\">como escolher certificadora</a> · <a href=\"/acreditacao-para-certificacao-de-sistemas-de-gestao/\">acreditação</a>.</p>"
+  },
+  {
+   "pergunta": "Certificadora ISO precisa ser acreditada?",
+   "resposta": "<p><strong>Sim</strong>, se você precisa de certificado reconhecido em cadastro de cliente, edital ou matriz internacional. Acreditação comprova que o OCP segue regras do esquema (IAF/instrumentos nacionais). Sem acreditação válida para a norma, o documento pode não valer para quem exige ISO oficial.</p>"
+  }
+ ],
+ "excerpt": "Como escolher consultoria ISO e certificadora confiável: acreditação Inmetro, checklist de OCP, PME remota, evidências, licitações e FAQ por cenário."
 }

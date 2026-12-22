@@ -26,7 +26,8 @@
   },
   {
    "pergunta": "Quanto custa a ISO 27001 para uma pequena empresa?",
-   "resposta": "<p>Como referência, a consultoria de implantação costuma ser a partir de R$ 40 mil. O investimento varia bastante conforme porte, escopo e maturidade, e só o diagnóstico define o valor de cada caso. A auditoria do organismo certificador é paga à parte, com dias calculados pela ISO/IEC 27006-1 conforme o número de pessoas no escopo e a complexidade da operação.</p>"
+   "resposta": "<p>Na Templum, a consultoria parte de R$ 3.200/mês durante a implantação. O investimento varia conforme porte, escopo e maturidade, e só o diagnóstico define o valor de cada caso. A auditoria do organismo certificador é paga à parte, com dias calculados pela ISO/IEC 27006-1 conforme o número de pessoas no escopo e a complexidade da operação.</p>"
   }
- ]
+ ],
+ "excerpt": "Pequenas empresas atendem as mesmas cláusulas 4 a 10 da ISO 27001, com escopo enxuto e controles escolhidos pelo risco. Vale a pena quando há exigência de cliente ou licitação. O prazo típico é de 6 a 12 meses, com um responsável interno de horas reservadas."
 }

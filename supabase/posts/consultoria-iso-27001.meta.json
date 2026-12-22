@@ -38,7 +38,7 @@
   },
   {
    "pergunta": "Quanto custa uma consultoria de ISO 27001?",
-   "resposta": "<p>Como referência, a consultoria de implantação costuma ser a partir de R$ 40 mil, mas o valor varia bastante conforme porte, escopo e maturidade, e só o diagnóstico define o investimento. A auditoria do organismo certificador é paga à parte, calculada por dias de auditoria com base na <strong>ISO/IEC 27006-1</strong>. Some ainda as horas da equipe interna, que costumam ser a maior linha do projeto.</p>"
+   "resposta": "<p>Na Templum, a consultoria parte de R$ 3.200/mês durante a implantação. O valor varia conforme porte, escopo e maturidade, e só o diagnóstico define o investimento. A auditoria do organismo certificador é paga à parte, calculada por dias de auditoria com base na <strong>ISO/IEC 27006-1</strong>. Some ainda as horas da equipe interna, que costumam ser a maior linha do projeto.</p>"
   },
   {
    "pergunta": "O que esperar do diagnóstico de uma consultoria ISO 27001?",
@@ -70,5 +70,6 @@
   "certificação ISO 27001",
   "implementação ISO 27001",
   "custo da certificação"
- ]
+ ],
+ "excerpt": "A consultoria ISO 27001 conduz diagnóstico, escopo, riscos, SoA, documentos e preparação para a auditoria; o certificado só o organismo acreditado emite. Decisões, controles e respostas ao auditor ficam com a sua equipe. Compare propostas pelo escopo e pelas horas internas."
 }
