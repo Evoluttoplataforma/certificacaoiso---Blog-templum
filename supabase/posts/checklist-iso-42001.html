@@ -1,0 +1,192 @@
+<style>.banner-sgq{position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px}.banner-sgq>div{min-width:0}.banner-sgq img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none}.banner-sgq strong{display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px}.banner-sgq p{font-size:14.5px;color:var(--text-mid);margin:0 0 14px}.banner-sgq a.btn{text-decoration:none}.banner-sgq a.btn::after{content:"";position:absolute;inset:0}@media(max-width:560px){.banner-sgq{flex-direction:column;align-items:flex-start}}</style>
+<p>Este <strong>checklist da ISO 42001</strong> reúne 40 perguntas sobre as cláusulas 4 a 10 e o Anexo A, com a evidência que responde a cada uma. Ele serve para dois momentos: organizar as prioridades antes do projeto, como ponto de partida para o <em>gap analysis</em>, e preparar a <strong>auditoria interna</strong> antes da certificação. O conteúdo está aberto nesta página, sem cadastro.</p>
+<p>Responda sempre olhando para a evidência. "Temos o costume de fazer" conta como não, até que exista um registro para mostrar.</p>
+
+<div class="post-portas">
+  <a href="#checklist"><strong>Checklist</strong><span>Cláusulas 4 a 10</span></a>
+  <a href="#anexo-a"><strong>Anexo A</strong><span>Controles de IA</span></a>
+  <a href="#documentos"><strong>Documentos</strong><span>O que precisa existir</span></a>
+  <a href="#auditoria-interna"><strong>Auditoria interna</strong><span>Como conduzir</span></a>
+</div>
+
+<h2 id="respostas-rapidas">Respostas rápidas sobre o checklist da ISO 42001</h2>
+<ul>
+<li><strong>Existe um checklist oficial?</strong> Não. A ISO publica os requisitos, e cada empresa ou auditor monta as próprias perguntas a partir deles. Este é um roteiro de apoio e não substitui a leitura da norma.</li>
+<li><strong>Posso usar o checklist da ISO 27001?</strong> Ele ajuda na parte comum, como documentos, auditoria interna e ação corretiva. Faltam nele o papel da empresa na IA, a avaliação de impacto, o ciclo de vida e os dados dos sistemas.</li>
+<li><strong>A auditoria interna é obrigatória?</strong> Sim, para quem quer certificar. Ela está na cláusula 9.2 e precisa acontecer antes da auditoria externa.</li>
+<li><strong>Quem pode auditar?</strong> Alguém com conhecimento da norma e de auditoria, que não audite o próprio trabalho. Pode ser da equipe ou contratado.</li>
+</ul>
+
+<h2 id="como-usar">Como usar o checklist</h2>
+<p>Dê uma nota para cada pergunta:</p>
+<ul>
+<li><strong>0:</strong> não existe.</li>
+<li><strong>1:</strong> existe em parte, ou existe sem registro.</li>
+<li><strong>2:</strong> existe, está em uso e há evidência.</li>
+</ul>
+<p>Anote ao lado onde está a evidência e quem responde por ela. As perguntas marcadas com <strong>(crítica)</strong> merecem atenção primeiro. "Crítica" é uma priorização editorial da Templum para organizar o trabalho, não uma classificação da norma. As marcadas com <strong>(boa prática)</strong> vão além do que as cláusulas pedem e ajudam a atender aos requisitos. A coluna de evidência traz exemplos: a norma não impõe esses formatos.</p>
+<p>Se alguma pergunta do Anexo A não se aplicar ao escopo, retire-a da conta e recalcule o máximo: número de perguntas respondidas × 2. Não dê nota zero a controle justificadamente não aplicável. Nesse caso, leia as faixas proporcionalmente ao máximo recalculado.</p>
+
+<h2 id="checklist">Checklist ISO 42001: cláusulas 4 a 10</h2>
+
+<h3 id="c4">Cláusula 4: contexto e escopo</h3>
+<table>
+<thead><tr><th>Nº</th><th>Pergunta</th><th>Evidência</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>A empresa determinou o seu papel em relação aos sistemas de IA (por exemplo, fornecedora, produtora, cliente ou parceira de IA)?</td><td>Análise de contexto com os papéis declarados</td></tr>
+<tr><td>2</td><td>Existe uma lista atual dos sistemas de IA, incluindo os embutidos em outros softwares? <strong>(boa prática)</strong></td><td>Inventário com dono, finalidade e data de revisão</td></tr>
+<tr><td>3</td><td>As pessoas afetadas pela IA foram consideradas, mesmo quando não são clientes?</td><td>Matriz de partes interessadas</td></tr>
+<tr><td>4</td><td>O escopo está documentado, com os limites do sistema de gestão? <strong>(crítica)</strong></td><td>Documento de escopo aprovado</td></tr>
+<tr><td>5</td><td>Leis e contratos que tratam de IA e de dados foram identificados?</td><td>Lista de requisitos legais e contratuais</td></tr>
+</tbody>
+</table>
+
+<h3 id="c5">Cláusula 5: liderança</h3>
+<table>
+<thead><tr><th>Nº</th><th>Pergunta</th><th>Evidência</th></tr></thead>
+<tbody>
+<tr><td>6</td><td>A direção aprovou uma política de IA? <strong>(crítica)</strong></td><td>Política com versão, data e aprovação</td></tr>
+<tr><td>7</td><td>A política traz compromisso com requisitos aplicáveis e com melhoria contínua?</td><td>Texto da política</td></tr>
+<tr><td>8</td><td>As pessoas sabem explicar o que podem e o que não podem fazer?</td><td>Entrevista e registro de divulgação</td></tr>
+<tr><td>9</td><td>As responsabilidades e autoridades do sistema de gestão foram atribuídas e comunicadas?</td><td>Matriz de responsabilidades</td></tr>
+</tbody>
+</table>
+<p>Se a empresa ainda não tem o documento, use o <a href="/politica-de-uso-de-ia-nas-empresas/">modelo de política de uso de IA</a> como ponto de partida.</p>
+
+<h3 id="c6">Cláusula 6: planejamento, risco e impacto</h3>
+<table>
+<thead><tr><th>Nº</th><th>Pergunta</th><th>Evidência</th></tr></thead>
+<tbody>
+<tr><td>10</td><td>O método de avaliação de risco está escrito e tem critério do que é aceitável? <strong>(crítica)</strong></td><td>Metodologia de risco de IA</td></tr>
+<tr><td>11</td><td>Todos os sistemas do escopo passaram pela avaliação de risco, um a um ou em grupos com domínio, contexto e uso pretendido semelhantes? <strong>(crítica)</strong></td><td>Registro de riscos datado</td></tr>
+<tr><td>12</td><td>Existe avaliação de impacto sobre pessoas, grupos e sociedade? <strong>(crítica)</strong></td><td>Relatório por sistema ou grupo de sistemas semelhantes</td></tr>
+<tr><td>13</td><td>O resultado da avaliação de impacto foi considerado na avaliação de risco? <strong>(crítica)</strong></td><td>Referência cruzada entre os dois registros</td></tr>
+<tr><td>14</td><td>A declaração de aplicabilidade traz os controles necessários e justifica inclusões e exclusões do Anexo A? <strong>(crítica)</strong></td><td>Declaração aprovada</td></tr>
+<tr><td>15</td><td>A direção designada aprovou o plano de tratamento e aceitou os riscos residuais? <strong>(crítica)</strong></td><td>Plano aprovado, com registro do aceite</td></tr>
+<tr><td>16</td><td>Os objetivos de IA são mensuráveis, quando viável, e têm responsável e prazo?</td><td>Painel ou planilha de objetivos</td></tr>
+</tbody>
+</table>
+<p>O método e a matriz para as perguntas 11 a 13 estão em <a href="/avaliacao-de-impacto-ia/">avaliação de impacto de IA</a>.</p>
+
+<div class="banner-sgq" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Muitas perguntas ficaram com nota zero?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">A Olívia ajuda a separar o que é prioridade do que pode vir depois.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=checklist-iso-42001&amp;utm_term=meio&amp;norma=ISO%2042001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-42001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+
+<h3 id="c7">Cláusula 7: apoio</h3>
+<table>
+<thead><tr><th>Nº</th><th>Pergunta</th><th>Evidência</th></tr></thead>
+<tbody>
+<tr><td>17</td><td>A competência necessária foi definida para quem opera, revisa e responde pela IA?</td><td>Matriz de competências</td></tr>
+<tr><td>18</td><td>As pessoas cujo trabalho afeta o desempenho da IA têm competência definida e evidenciada, e todas conhecem a política, sua contribuição e as implicações de não cumprir os requisitos?</td><td>Registros de competência e de treinamento, entrevistas</td></tr>
+<tr><td>19</td><td>Está definido o que comunicar sobre IA, a quem, quando e como?</td><td>Plano de comunicação</td></tr>
+<tr><td>20</td><td>Documentos e registros têm versão, aprovação e controle de acesso?</td><td>Lista mestra ou sistema de documentos</td></tr>
+</tbody>
+</table>
+
+<h3 id="c8">Cláusula 8: operação</h3>
+<table>
+<thead><tr><th>Nº</th><th>Pergunta</th><th>Evidência</th></tr></thead>
+<tbody>
+<tr><td>21</td><td>As avaliações de risco são refeitas em intervalos planejados e quando mudanças significativas são propostas ou ocorrem (8.2)? E as avaliações de impacto, em intervalos planejados e quando mudanças significativas são propostas (8.4)? <strong>(crítica)</strong></td><td>Calendário e avaliação ligada à mudança</td></tr>
+<tr><td>22</td><td>As mudanças planejadas são controladas, como a troca de modelo, versão ou fornecedor?</td><td>Registro de gestão de mudanças</td></tr>
+<tr><td>23</td><td>Serviços de IA contratados estão sob controle da empresa?</td><td>Avaliação do fornecedor e contrato</td></tr>
+<tr><td>24</td><td>As ações do plano de tratamento foram concluídas e verificadas?</td><td>Registro de eficácia</td></tr>
+</tbody>
+</table>
+
+<h3 id="c9">Cláusulas 9 e 10: desempenho e melhoria</h3>
+<table>
+<thead><tr><th>Nº</th><th>Pergunta</th><th>Evidência</th></tr></thead>
+<tbody>
+<tr><td>25</td><td>O desempenho dos sistemas de IA e o desempenho e a eficácia do sistema de gestão são avaliados com frequência definida?</td><td>Relatórios de monitoramento e de avaliação do sistema de gestão</td></tr>
+<tr><td>26</td><td>O programa de auditoria interna cobre, no ciclo planejado, os processos, sistemas e controles do escopo, com critérios, escopo, imparcialidade e relato à direção relevante? <strong>(crítica)</strong></td><td>Programa e relatório de auditoria</td></tr>
+<tr><td>27</td><td>A direção analisou os resultados e tomou decisões? <strong>(crítica)</strong></td><td>Ata da análise crítica</td></tr>
+<tr><td>28</td><td>As não conformidades, inclusive as reveladas por incidentes de IA, têm análise de causa?</td><td>Registro de ação corretiva</td></tr>
+<tr><td>29</td><td>A eficácia das correções foi verificada depois de um tempo?</td><td>Verificação com data e responsável</td></tr>
+</tbody>
+</table>
+
+<h2 id="anexo-a">Checklist do Anexo A da ISO 42001</h2>
+<p>O Anexo A traz 38 controles em nove grupos. Avalie os que a empresa declarou aplicáveis. As perguntas abaixo cobrem pontos centrais para começar a verificação. A explicação de cada controle está em <a href="/anexo-a-iso-42001/">Anexo A da ISO 42001</a>.</p>
+<table>
+<thead><tr><th>Nº</th><th>Grupo</th><th>Pergunta</th><th>Evidência</th></tr></thead>
+<tbody>
+<tr><td>30</td><td>A.2 Políticas</td><td>A política de IA foi comparada com as de segurança, privacidade e qualidade?</td><td>Registro da revisão conjunta</td></tr>
+<tr><td>31</td><td>A.3 Organização</td><td>Existe um canal para relatar preocupações sobre IA?</td><td>Canal divulgado e relatos tratados</td></tr>
+<tr><td>32</td><td>A.4 Recursos</td><td>Dados, ferramentas, computação e pessoas de cada sistema estão documentados?</td><td>Ficha por sistema</td></tr>
+<tr><td>33</td><td>A.5 Impacto</td><td>O processo define quando refazer a avaliação?</td><td>Procedimento com gatilhos</td></tr>
+<tr><td>34</td><td>A.6 Ciclo de vida</td><td>O critério de aceite foi definido antes do teste?</td><td>Especificação e relatório de teste</td></tr>
+<tr><td>35</td><td>A.6 Ciclo de vida</td><td>Os registros permitem reconstruir o que o sistema fez?</td><td>Logs com prazo de guarda</td></tr>
+<tr><td>36</td><td>A.7 Dados</td><td>A origem e o direito de uso dos dados são conhecidos?</td><td>Ficha de dados com origem e base legal</td></tr>
+<tr><td>37</td><td>A.8 Informação</td><td>Os usuários recebem as informações necessárias sobre o sistema (A.8.2)? Há um canal externo para relatar impactos adversos (A.8.3)?</td><td>Informação ao usuário e canal externo divulgado</td></tr>
+<tr><td>38</td><td>A.9 Uso</td><td>O sistema é usado só para a finalidade aprovada?</td><td>Lista de usos e revisão periódica</td></tr>
+<tr><td>39</td><td>A.10 Terceiros</td><td>O contrato define quem responde por dados, falhas e incidentes?</td><td>Cláusulas de IA no contrato</td></tr>
+<tr><td>40</td><td>A.10 Clientes</td><td>As exigências dos clientes sobre IA foram registradas e atendidas?</td><td>Registro de requisitos</td></tr>
+</tbody>
+</table>
+<p>Sobre a pergunta 37: avisar a pessoa de que ela fala com uma IA é boa prática e pode ser exigência legal ou contratual, conforme o caso. A ISO 42001 não pede esse aviso em todo uso.</p>
+
+<h2 id="resultado">Como ler o resultado</h2>
+<p>Some as notas. O máximo é 80. As faixas abaixo são uma referência da nossa equipe para organizar o trabalho e não fazem parte da norma.</p>
+<table>
+<thead><tr><th>Pontos</th><th>Leitura</th><th>O que fazer agora</th></tr></thead>
+<tbody>
+<tr><td>0 a 25</td><td>O uso de IA ainda não tem gestão definida</td><td>Inventário, política e donos dos sistemas</td></tr>
+<tr><td>26 a 50</td><td>Há boas práticas, com lacunas de método e registro</td><td>Avaliações de risco e impacto e declaração de aplicabilidade</td></tr>
+<tr><td>51 a 70</td><td>O sistema existe e precisa de consistência</td><td>Operar, medir e fazer a auditoria interna</td></tr>
+<tr><td>71 a 80</td><td>Há evidência para quase tudo</td><td>Fechar pendências e conferir as evidências na auditoria interna</td></tr>
+</tbody>
+</table>
+<p>A pontuação é uma triagem para organizar prioridades. Ela não mede maturidade, não substitui gap analysis com evidências e não indica, sozinha, prontidão para auditoria de certificação. Se qualquer pergunta marcada como crítica tiver nota 0, trate esse item como prioridade, mesmo que a pontuação total seja alta. Avaliações de risco bem feitas não compensam a falta da análise crítica da direção.</p>
+
+<h2 id="documentos">Documentos obrigatórios da ISO 42001</h2>
+<p>As cláusulas 4 a 10 pedem informação documentada nestes pontos. Os nomes dos arquivos são livres, e um documento pode atender a mais de um item.</p>
+<table>
+<thead><tr><th>Documento ou registro</th><th>Cláusula</th></tr></thead>
+<tbody>
+<tr><td>Escopo do sistema de gestão de IA</td><td>4.3</td></tr>
+<tr><td>O sistema de gestão de IA, com seus processos e interações</td><td>4.4</td></tr>
+<tr><td>Política de IA</td><td>5.2</td></tr>
+<tr><td>Ações para tratar riscos e oportunidades</td><td>6.1.1</td></tr>
+<tr><td>Processo e resultados da avaliação de risco</td><td>6.1.2 e 8.2</td></tr>
+<tr><td>Processo e resultados do tratamento de risco, controles necessários e declaração de aplicabilidade</td><td>6.1.3 e 8.3</td></tr>
+<tr><td>Processo e resultados da avaliação de impacto</td><td>6.1.4 e 8.4</td></tr>
+<tr><td>Objetivos de IA</td><td>6.2</td></tr>
+<tr><td>Evidência de competência</td><td>7.2</td></tr>
+<tr><td>Registros de controle da operação</td><td>8.1</td></tr>
+<tr><td>Resultados de monitoramento</td><td>9.1</td></tr>
+<tr><td>Programa e resultados da auditoria interna</td><td>9.2</td></tr>
+<tr><td>Resultados da análise crítica da direção</td><td>9.3</td></tr>
+<tr><td>Não conformidades e ações corretivas</td><td>10.2</td></tr>
+</tbody>
+</table>
+<p>A declaração de aplicabilidade traz os controles necessários e a justificativa de cada inclusão e exclusão. Informar se o controle já está implementado é exigência da ISO 27001. Na ISO 42001, é uma boa prática.</p>
+<p>Além da lista acima, contam os documentos dos controles do Anexo A que a empresa declarou aplicáveis. A explicação de cada cláusula está em <a href="/requisitos-iso-42001/">requisitos da ISO 42001</a>.</p>
+
+<h2 id="auditoria-interna">Como fazer a auditoria interna da ISO 42001</h2>
+<ol>
+<li><strong>Defina escopo e critério.</strong> Liste cláusulas, controles e sistemas que serão verificados.</li>
+<li><strong>Escolha o auditor.</strong> Ele precisa ser imparcial. Se a sua equipe conhece auditoria, mas não conhece IA, inclua um especialista técnico.</li>
+<li><strong>Separe a amostra pelo risco.</strong> Inclua o sistema mais crítico, o que mudou mais recentemente e um que a empresa considera simples.</li>
+<li><strong>Siga o rastro nos dois sentidos.</strong> Parta de um risco e chegue ao controle em uso. Depois parta de um registro e volte até o risco que o justifica.</li>
+<li><strong>Converse com quem usa.</strong> Peça para ver a tarefa acontecendo. É assim que aparecem as ferramentas fora da lista.</li>
+<li><strong>Registre os achados com fato.</strong> Escreva o requisito, o que foi visto e onde.</li>
+<li><strong>Trate a causa e verifique.</strong> Leve os resultados à direção.</li>
+</ol>
+
+<h3 id="exemplo-achado">Exemplo de achado bem escrito</h3>
+<p>Caso fictício, para servir de modelo:</p>
+<blockquote>
+<p><strong>Requisito:</strong> cláusula 8.4, avaliação de impacto em intervalos planejados e quando há proposta de mudança significativa.<br><strong>Evidência:</strong> o assistente de atendimento passou a usar outra versão do modelo em 12 de março. A avaliação de impacto mais recente é de 20 de janeiro.<br><strong>Achado:</strong> a mudança foi colocada em uso sem nova avaliação de impacto.<br><strong>Pergunta para a causa:</strong> por que o processo de publicação não exige essa verificação?</p>
+</blockquote>
+<p>Compare com "avaliação de impacto desatualizada". A segunda versão não diz qual sistema, qual data nem o que precisa mudar.</p>
+
+<p class="post-cta"><strong>Próximo passo:</strong> com as notas em mãos, dá para dimensionar o projeto com mais segurança. <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=checklist-iso-42001&amp;norma=ISO%2042001">Pedir proposta para a ISO 42001</a> · <a href="/como-implementar-iso-42001/">Como implementar em 10 passos</a> · <a href="/certificacao-iso-42001/">Etapas da certificação</a></p>
+
+<div class="banner-sgq" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Vai preparar a auditoria da ISO 42001?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Conte a situação da sua empresa e receba uma orientação sobre o próximo passo.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=checklist-iso-42001&amp;utm_term=fechamento&amp;norma=ISO%2042001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-42001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+
+<h2 id="para-continuar">Para continuar: outros guias sobre a ISO 42001</h2>
+<ul>
+<li><a href="/iso-42001/">O que é a ISO 42001 e quando ela faz sentido</a></li>
+<li><a href="/politica-de-uso-de-ia-nas-empresas/">Modelo de política de uso de IA</a></li>
+<li><a href="/por-que-implementar-iso-42001/">Por que implementar a ISO 42001 e quando vale a pena</a></li>
+<li><a href="/checklist-preparacao-auditoria-interna-iso/">Preparação para auditoria interna em outras normas ISO</a></li>
+</ul>

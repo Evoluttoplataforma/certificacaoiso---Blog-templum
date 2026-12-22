@@ -63,7 +63,9 @@ function buildSeoTitle(rawTitle, custom) {
   if (withShort.length <= TITLE_MAX) return withShort;
   return truncate(rawTitle, brandShort);
 }
-const seoTitle = buildSeoTitle(d.title, d.seoTitle);
+// Exceção pedida pela Raquel em 22/12/2026: aqui o <title> é igual ao <h1>, sem marca nem corte.
+const TITULO_IGUAL_AO_H1 = new Set(["checklist-iso-42001"]);
+const seoTitle = TITULO_IGUAL_AO_H1.has(post.slug) ? d.title : buildSeoTitle(d.title, d.seoTitle);
 const tldr = (d.tldr || tldrOf(post)).trim();
 const seoDesc = (d.seoDescription || d.description || tldr).slice(0, 160);
 const keywords = (d.keywords && d.keywords.length ? d.keywords : d.categories) || [];

@@ -1,0 +1,48 @@
+{
+ "title": "Como implementar a ISO 42001: 10 passos, entregas e exemplo",
+ "seo_title": "Como implementar a ISO 42001: 10 passos e exemplo",
+ "seo_description": "Como implementar a ISO 42001 em 10 passos: inventário de IA, escopo, política, risco, impacto, controles e auditoria, com exemplo de empresa de software.",
+ "excerpt": "Passo a passo para implementar a ISO 42001, com o que fica pronto em cada etapa, o que muda conforme o papel da empresa e um exemplo completo.",
+ "tldr": "Para implementar a ISO 42001, a empresa nomeia um responsável, faz o inventário dos sistemas de IA, define escopo e papéis, aprova a política, avalia riscos e impactos, escolhe os controles do Anexo A, coloca o sistema em operação, mede, audita internamente e corrige as falhas antes da certificação. O prazo depende da quantidade e da criticidade dos sistemas, do papel da empresa e da gestão que já existe.",
+ "faq": [
+  {
+   "pergunta": "Como implementar a ISO 42001?",
+   "resposta": "Comece pelo inventário dos sistemas de IA. Depois defina escopo e papéis, aprove a política, avalie riscos e impactos, escolha os controles, coloque o sistema em operação com registros, faça auditoria interna e análise crítica da direção e corrija as falhas."
+  },
+  {
+   "pergunta": "Quanto tempo leva para implementar a ISO 42001?",
+   "resposta": "Depende do número de sistemas de IA, do papel da empresa e do que já existe de gestão. O sistema também precisa operar por um período antes da auditoria, para que haja registros e indicadores."
+  },
+  {
+   "pergunta": "Preciso da ISO 27001 para implementar a ISO 42001?",
+   "resposta": "Não. As normas são independentes. Quem já tem a ISO 27001 aproveita controle de documentos, auditoria interna, gestão de fornecedores e tratamento de incidentes."
+  },
+  {
+   "pergunta": "Empresa que só usa ChatGPT ou outra IA de terceiros pode implementar?",
+   "resposta": "Pode. A norma vale para quem desenvolve, fornece ou usa IA. O esforço se concentra em política, regras de uso, fornecedores, treinamento e impacto sobre pessoas."
+  },
+  {
+   "pergunta": "Quem deve liderar a implementação?",
+   "resposta": "Uma pessoa com tempo e apoio da direção, geralmente de segurança da informação, qualidade, TI ou compliance. O trabalho envolve também jurídico, privacidade, RH e os donos dos sistemas."
+  },
+  {
+   "pergunta": "Dá para implementar a ISO 42001 sem certificar?",
+   "resposta": "Sim. A empresa pode usar a norma como roteiro de gestão e buscar o certificado depois, quando um cliente ou contrato pedir."
+  }
+ ],
+ "tags": [
+  "ISO 42001",
+  "Inteligência artificial",
+  "Implementação",
+  "SGIA"
+ ],
+ "seo_keywords": [
+  "como implementar iso 42001",
+  "implementação iso 42001",
+  "implantar iso 42001",
+  "iso 42001 passo a passo",
+  "sistema de gestão de inteligência artificial",
+  "sgia",
+  "consultoria iso 42001"
+ ]
+}

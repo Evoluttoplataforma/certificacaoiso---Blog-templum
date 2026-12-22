@@ -1,0 +1,47 @@
+{
+ "title": "Checklist ISO 42001: requisitos, controles e gap analysis",
+ "seo_title": "Checklist ISO 42001: requisitos, controles e gap analysis",
+ "seo_description": "Checklist da ISO 42001 com 40 perguntas sobre requisitos das cláusulas 4 a 10, controles do Anexo A, documentos obrigatórios e gap analysis.",
+ "excerpt": "Checklist aberto da ISO 42001 com 40 perguntas, evidências, pontuação para triagem, documentos obrigatórios e roteiro de auditoria interna.",
+ "tldr": "Este checklist da ISO 42001 traz 40 perguntas sobre as cláusulas 4 a 10 e o Anexo A, cada uma com a evidência esperada. Dê nota 0, 1 ou 2 e trate primeiro as perguntas críticas, como escopo, política, avaliações de risco e de impacto, declaração de aplicabilidade, auditoria interna e análise crítica. A pontuação é uma triagem para organizar prioridades. A página também lista os documentos obrigatórios e mostra como conduzir a auditoria interna.",
+ "faq": [
+  {
+   "pergunta": "Existe um checklist oficial da ISO 42001?",
+   "resposta": "Não. A ISO publica os requisitos, e cada empresa ou auditor monta as próprias perguntas. Este checklist é um roteiro de apoio e não substitui a leitura da norma."
+  },
+  {
+   "pergunta": "Quais documentos a ISO 42001 exige?",
+   "resposta": "Escopo, descrição do sistema de gestão, política de IA, ações para riscos e oportunidades, processos e resultados de risco e tratamento, declaração de aplicabilidade, avaliação de impacto, objetivos, evidência de competência, registros de operação e monitoramento, auditoria interna, análise crítica e ações corretivas, além dos documentos dos controles aplicáveis."
+  },
+  {
+   "pergunta": "Como fazer a auditoria interna da ISO 42001?",
+   "resposta": "Defina escopo e critérios, escolha um auditor imparcial, separe a amostra pelo risco, siga o rastro do risco até o controle em uso, converse com quem usa a IA, registre os achados e leve os resultados à direção."
+  },
+  {
+   "pergunta": "Quantos controles tem o Anexo A da ISO 42001?",
+   "resposta": "São 38 controles em nove grupos, de A.2 a A.10. A empresa declara quais se aplicam e justifica as exclusões."
+  },
+  {
+   "pergunta": "Quem pode fazer a auditoria interna da ISO 42001?",
+   "resposta": "Uma pessoa que conheça a norma e técnicas de auditoria e que não audite o próprio trabalho. Pode ser da equipe ou contratada. Um especialista técnico em IA pode apoiar."
+  },
+  {
+   "pergunta": "O checklist da ISO 27001 serve para a ISO 42001?",
+   "resposta": "Serve em parte. Faltam nele o papel da empresa na IA, a avaliação de impacto sobre pessoas, o ciclo de vida e os dados dos sistemas de IA."
+  }
+ ],
+ "tags": [
+  "ISO 42001",
+  "Checklist",
+  "Auditoria interna",
+  "Inteligência artificial"
+ ],
+ "seo_keywords": [
+  "checklist iso 42001",
+  "auditoria interna iso 42001",
+  "iso 42001 checklist",
+  "documentos obrigatórios iso 42001",
+  "gap analysis iso 42001",
+  "auditor interno iso 42001"
+ ]
+}

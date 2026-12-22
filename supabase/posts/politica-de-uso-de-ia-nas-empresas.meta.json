@@ -1,0 +1,48 @@
+{
+ "title": "Política de uso de IA nas empresas: modelo pronto para copiar",
+ "seo_title": "Política de uso de IA nas empresas: modelo para copiar",
+ "seo_description": "Modelo de política de uso de IA com 12 cláusulas para copiar, tabela de dados permitidos, exemplos por área e o que a ISO 42001 exige no documento.",
+ "excerpt": "Modelo de política de uso de inteligência artificial com 12 cláusulas, classificação de dados, exemplos por área e relação com a ISO 42001.",
+ "tldr": "A política de uso de IA define quais ferramentas a equipe pode usar, que dados podem entrar nelas, quem revisa o resultado e como relatar problemas. Ela deve ter um responsável, ser aprovada pela direção e caber em duas ou três páginas. Este guia traz um modelo de 12 cláusulas para copiar, uma tabela de dados em quatro níveis, exemplos por área e os pontos que a ISO 42001 pede na política de IA.",
+ "faq": [
+  {
+   "pergunta": "O que é uma política de uso de IA?",
+   "resposta": "É o documento interno que define quais ferramentas de inteligência artificial podem ser usadas, para quais tarefas, com quais dados e com que revisão humana. Também diz quem responde pelo tema e como relatar incidentes."
+  },
+  {
+   "pergunta": "O que deve ter em uma política de uso de IA?",
+   "resposta": "Objetivo, alcance, responsáveis, lista de ferramentas aprovadas, caminho para pedir ferramenta nova, classificação de dados, usos proibidos, revisão humana, transparência, canal de incidentes e prazo de revisão."
+  },
+  {
+   "pergunta": "A política de uso de IA é obrigatória?",
+   "resposta": "Nenhuma lei brasileira exige hoje um documento com esse nome. A LGPD exige medidas de segurança e governança para dados pessoais, e a ISO 42001 exige uma política de IA de quem busca a certificação."
+  },
+  {
+   "pergunta": "Pode colocar dados de clientes em uma ferramenta de IA?",
+   "resposta": "Só em ferramenta corporativa aprovada para aquela finalidade, com contrato adequado e base legal para o tratamento. Em contas pessoais e ferramentas de uso geral, dados pessoais e informações sob sigilo não devem ser inseridos."
+  },
+  {
+   "pergunta": "Quem deve aprovar a política de IA?",
+   "resposta": "A direção da empresa. TI, segurança da informação, jurídico, privacidade e as áreas que usam IA participam da redação."
+  },
+  {
+   "pergunta": "Uma pequena empresa precisa de política de IA?",
+   "resposta": "Se a equipe usa IA com dados da empresa ou de clientes, sim. Em uma empresa pequena, uma versão de uma página já resolve: ferramentas aprovadas, dados proibidos, revisão humana e a quem perguntar."
+  }
+ ],
+ "tags": [
+  "ISO 42001",
+  "Inteligência artificial",
+  "Política de IA",
+  "LGPD"
+ ],
+ "seo_keywords": [
+  "política de uso de ia",
+  "política de uso de ia nas empresas",
+  "modelo de política de uso de ia",
+  "política interna de uso de ia",
+  "política de ia",
+  "política de uso de inteligência artificial",
+  "política de ia iso 42001"
+ ]
+}

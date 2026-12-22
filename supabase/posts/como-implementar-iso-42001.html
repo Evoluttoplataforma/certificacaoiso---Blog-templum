@@ -1,0 +1,129 @@
+<style>.banner-sgq{position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px}.banner-sgq>div{min-width:0}.banner-sgq img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none}.banner-sgq strong{display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px}.banner-sgq p{font-size:14.5px;color:var(--text-mid);margin:0 0 14px}.banner-sgq a.btn{text-decoration:none}.banner-sgq a.btn::after{content:"";position:absolute;inset:0}@media(max-width:560px){.banner-sgq{flex-direction:column;align-items:flex-start}}</style>
+<p>Para <strong>implementar a ISO 42001</strong>, a empresa define o escopo e o seu papel em relação à IA, levanta os sistemas em uso, aprova uma política, avalia riscos e impactos, escolhe os controles do Anexo A, coloca tudo em operação com registros e verifica o resultado com auditoria interna e análise crítica da direção. São dez passos, e a ordem importa: cada um usa o que o anterior produziu.</p>
+<p>Este guia mostra o que fazer em cada passo, o que precisa ficar pronto e quem participa. No fim há um <a href="#exemplo">exemplo de uma empresa de software</a>, do inventário à auditoria. Se você ainda está conhecendo a norma, comece por <a href="/iso-42001/">o que é a ISO 42001</a>.</p>
+
+<div class="post-portas">
+  <a href="#passos"><strong>Os 10 passos</strong><span>Entrega e responsável</span></a>
+  <a href="#papel"><strong>Só uso IA de terceiros</strong><span>O que muda no esforço</span></a>
+  <a href="#exemplo"><strong>Exemplo</strong><span>Empresa de software</span></a>
+  <a href="/checklist-iso-42001/"><strong>Checklist</strong><span>Veja o que já existe</span></a>
+</div>
+
+<h2 id="respostas-rapidas">Respostas rápidas sobre a implementação</h2>
+<ul>
+<li><strong>Por onde começar?</strong> Pelo inventário dos sistemas de IA em uso. Ele define o tamanho do projeto. <a href="#passo-2">Como levantar</a>.</li>
+<li><strong>Quanto tempo leva?</strong> Depende do número de sistemas, do papel da empresa e do que já existe de gestão. O período de operação com registros é a parte que não dá para encurtar. <a href="#prazo">O que define o prazo</a>.</li>
+<li><strong>Preciso ter a ISO 27001 antes?</strong> Não. Quem já tem aproveita boa parte da estrutura. <a href="/iso-42001-e-iso-27001/">O que reaproveitar</a>.</li>
+<li><strong>Dá para implementar sem certificar?</strong> Sim. A norma serve como roteiro de gestão, e a certificação pode vir depois, quando um cliente ou contrato pedir.</li>
+</ul>
+
+<h2 id="papel">Antes de tudo: qual é o papel da sua empresa na IA</h2>
+<p>Duas empresas com o mesmo número de funcionários podem ter projetos muito diferentes. O que muda é a relação com a inteligência artificial:</p>
+<table>
+<thead><tr><th>Papel</th><th>Exemplo</th><th>Onde fica o esforço</th></tr></thead>
+<tbody>
+<tr><td><strong>Usa IA de terceiros</strong></td><td>Escritório que usa assistente de texto e IA embutida no CRM</td><td>Política, regras de uso, fornecedores, treinamento e impacto sobre pessoas</td></tr>
+<tr><td><strong>Oferece produto com IA de terceiros</strong></td><td>Software que conecta um modelo contratado ao seu sistema</td><td>Tudo do papel anterior, mais testes, monitoramento, informação ao cliente e contratos</td></tr>
+<tr><td><strong>Desenvolve ou treina modelos</strong></td><td>Empresa que cria o próprio modelo de crédito ou de diagnóstico</td><td>Tudo dos anteriores, mais dados de treinamento e ciclo de vida completo</td></tr>
+</tbody>
+</table>
+<p>Na linguagem da norma, quem oferece produto ou serviço com IA é <strong>fornecedor de IA</strong> (termo também encontrado como provedor de IA em fontes brasileiras). Quem projeta, desenvolve, testa ou implanta é <strong>produtor de IA</strong>. Quem adquire ou usa é <strong>cliente de IA</strong>, incluindo o usuário de IA. Há ainda parceiros, como integradores e fornecedores de dados, e autoridades pertinentes. É comum ocupar mais de um papel. Uma software house pode oferecer IA no produto e usar assistentes de código no desenvolvimento. Registre todos os papéis.</p>
+
+<h2 id="passos">Como implementar a ISO 42001 em 10 passos</h2>
+<table>
+<thead><tr><th>Passo</th><th>O que fica pronto</th><th>Cláusula</th></tr></thead>
+<tbody>
+<tr><td>1. Apoio da direção e responsável</td><td>Patrocinador e coordenador nomeados</td><td>5.1 e 5.3</td></tr>
+<tr><td>2. Inventário de IA</td><td>Lista de sistemas com dono, dados e finalidade</td><td>Base para 4.3 e Anexo A.4</td></tr>
+<tr><td>3. Contexto e escopo</td><td>Documento de escopo com os papéis da empresa</td><td>4.1 a 4.4</td></tr>
+<tr><td>4. Política e objetivos</td><td>Política aprovada e metas com indicador</td><td>5.2 e 6.2</td></tr>
+<tr><td>5. Avaliação de risco</td><td>Critérios, método e registro de riscos</td><td>6.1.1 e 6.1.2</td></tr>
+<tr><td>6. Avaliação de impacto</td><td>Relatório por sistema ou grupo de sistemas semelhantes</td><td>6.1.4</td></tr>
+<tr><td>7. Controles</td><td>Declaração de aplicabilidade e plano de tratamento</td><td>6.1.3</td></tr>
+<tr><td>8. Operação e treinamento</td><td>Controles funcionando, com registros</td><td>7 e 8</td></tr>
+<tr><td>9. Medição e auditoria interna</td><td>Indicadores, relatório de auditoria e ata da direção</td><td>9.1 a 9.3</td></tr>
+<tr><td>10. Correção e certificação</td><td>Ações corretivas tratadas e auditoria externa</td><td>10</td></tr>
+</tbody>
+</table>
+
+<h3 id="passo-1">Passo 1: garanta o apoio da direção e nomeie um responsável</h3>
+<p>A direção decide onde a empresa quer usar IA, onde não quer e quanto risco aceita. Escolha também quem coordena o projeto. Em empresas pequenas, uma pessoa de TI, qualidade ou segurança da informação cumpre esse papel, com apoio do jurídico e do encarregado de dados. Registre a decisão em ata: ela será uma das primeiras evidências do sistema.</p>
+
+<h3 id="passo-2">Passo 2: faça o inventário dos sistemas de IA</h3>
+<p>A norma não exige um documento chamado "inventário". Na prática, é ele que sustenta o escopo e a documentação de recursos do Anexo A.4. Liste cada sistema com nome, área, dono, finalidade, fornecedor, dados que entram e pessoas afetadas pelo resultado. Cruze três fontes: o que as áreas informam, as licenças e assinaturas pagas e os acessos registrados pela TI. A terceira fonte costuma revelar ferramentas que ninguém declarou. Os campos recomendados estão em <a href="/governanca-de-ia/">governança de IA</a>.</p>
+
+<h3 id="passo-3">Passo 3: defina contexto, partes interessadas e escopo</h3>
+<p>A cláusula 4.1 pede que a empresa determine o seu papel em relação aos sistemas de IA, e a 4.3 pede o escopo documentado. O escopo diz quais sistemas, processos e unidades entram no sistema de gestão. Comece pelos que afetam pessoas ou clientes e amplie depois. Um escopo que deixa de fora o sistema mais crítico, sem explicar o motivo, gera questionamento logo no início da auditoria. Entre as partes interessadas, inclua quem é afetado pela IA sem ser cliente, como candidatos a uma vaga.</p>
+
+<h3 id="passo-4">Passo 4: aprove a política de IA e os objetivos</h3>
+<p>A política registra os compromissos da direção e as regras que a equipe vai seguir. Você pode partir do nosso <a href="/politica-de-uso-de-ia-nas-empresas/">modelo de política de uso de IA</a>, que já indica o que a norma exige. Os objetivos devem ser mensuráveis quando isso for viável, além de monitorados, comunicados, documentados e atualizados quando apropriado. O planejamento define o que será feito, os recursos, o responsável, o prazo e como o resultado será avaliado. Exemplo: "100% dos sistemas do escopo com avaliação de impacto em dia até junho".</p>
+
+<div class="banner-sgq" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Não sabe quantos sistemas de IA entram no escopo?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Fale com a Olívia e entenda por onde a sua empresa deve começar.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=como-implementar-iso-42001&amp;utm_term=meio&amp;norma=ISO%2042001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-42001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+
+<h3 id="passo-5">Passo 5: avalie os riscos de IA</h3>
+<p>Defina um método simples e use o mesmo para todos os sistemas: o que pode dar errado, qual a chance, qual a consequência para a empresa, para as pessoas e para a sociedade, e o que é aceitável. O limite do aceitável vem dos critérios de risco de IA que a empresa define na cláusula 6.1.1. Resposta inventada pelo modelo, vazamento de dados, viés, dependência de um único fornecedor e queda de desempenho ao longo do tempo são riscos frequentes. O resultado precisa ser comparável entre sistemas, para mostrar por onde começar.</p>
+
+<h3 id="passo-6">Passo 6: avalie o impacto sobre as pessoas</h3>
+<p>A avaliação de risco (6.1.2) parte dos objetivos de IA da empresa e considera consequências para ela, para indivíduos e para a sociedade. A avaliação de impacto (6.1.4) aprofunda o que o sistema pode causar a indivíduos, grupos e sociedades. O resultado é documentado e considerado na avaliação de risco, por isso os passos 5 e 6 andam juntos. Um filtro de currículos pode funcionar bem para o RH e, ao mesmo tempo, excluir candidatos de forma injusta. A norma pede as duas análises. O método e a matriz estão em <a href="/avaliacao-de-impacto-ia/">avaliação de impacto de IA</a>.</p>
+
+<h3 id="passo-7">Passo 7: escolha os controles e monte a declaração de aplicabilidade</h3>
+<p>Para tratar os riscos avaliados, defina os controles necessários e compare a lista com os <a href="/anexo-a-iso-42001/">38 controles do Anexo A</a>, para não omitir nenhum controle necessário. Considere os controles relevantes do Anexo A, identifique controles adicionais quando o Anexo A não bastar e considere a orientação do Anexo B. A declaração de aplicabilidade registra os controles necessários e a justificativa de cada inclusão e exclusão. Anotar se cada controle já está implementado é boa prática: a ISO 27001 exige essa informação, e a ISO 42001 não. Os controles necessários devem estar alinhados aos objetivos de IA, disponíveis como informação documentada, comunicados internamente e disponíveis às partes interessadas, quando apropriado. A direção designada aprova o plano de tratamento e aceita os riscos residuais.</p>
+
+<h3 id="passo-8">Passo 8: coloque os controles em operação e treine a equipe</h3>
+<p>Aqui o projeto sai dos documentos. O que entra em operação depende dos controles declarados aplicáveis. Exemplos: os fornecedores são avaliados, os testes têm critério de aceite, o cliente é avisado quando fala com um robô e as mudanças de modelo passam por aprovação. Treine cada grupo no que ele precisa: regras de uso para todos, avaliação de risco e impacto para os donos dos sistemas.</p>
+
+<h3 id="passo-9">Passo 9: meça, audite e leve à direção</h3>
+<p>Acompanhe indicadores por um período suficiente para mostrar tendência. Mantenha um programa de auditoria interna que, no ciclo planejado, cubra os processos, sistemas e controles do escopo. Cada auditoria tem critérios e escopo definidos, é conduzida com imparcialidade, por alguém que não audite o próprio trabalho, e tem os resultados relatados à direção relevante. O <a href="/checklist-iso-42001/">checklist da ISO 42001</a> ajuda a preparar as perguntas. Feche o ciclo com a análise crítica da direção, registrada em ata com decisões.</p>
+
+<h3 id="passo-10">Passo 10: corrija e siga para a certificação</h3>
+<p>Trate as não conformidades encontradas, com causa e verificação da eficácia. Se o objetivo for o certificado, contrate um organismo certificador acreditado para a ISO 42001. A auditoria externa acontece em dois estágios, explicados em <a href="/certificacao-iso-42001/">certificação ISO 42001: etapas, prazo e custo</a>.</p>
+
+<h2 id="prazo">O que define o prazo da implementação</h2>
+<ul>
+<li><strong>Quantidade e criticidade dos sistemas.</strong> Dois assistentes de texto exigem bem menos do que um modelo que decide crédito.</li>
+<li><strong>Papel da empresa.</strong> Quem desenvolve precisa documentar dados, testes e ciclo de vida.</li>
+<li><strong>Gestão que já existe.</strong> Com <a href="/iso-9001/">ISO 9001</a> ou <a href="/iso-27001/">ISO 27001</a>, controle de documentos, auditoria interna e ação corretiva já estão rodando.</li>
+<li><strong>Tempo de operação.</strong> O auditor quer ver registros de um sistema em uso. Controles implantados na semana anterior não mostram resultado.</li>
+</ul>
+<p>Desconfie de prazo prometido antes do inventário. Sem saber quantos sistemas existem e o que eles decidem, qualquer data é palpite.</p>
+
+<h2 id="exemplo">Exemplo: ISO 42001 em uma empresa de software</h2>
+<p>Este caso é fictício e serve para mostrar como os passos se encaixam. Uma empresa com 45 pessoas vende um sistema de atendimento e acabou de lançar um assistente que responde aos clientes dos seus clientes, usando um modelo contratado.</p>
+<table>
+<thead><tr><th>Etapa</th><th>O que aconteceu</th></tr></thead>
+<tbody>
+<tr><td>Inventário</td><td>A direção esperava 3 sistemas. O levantamento encontrou 9, incluindo assistente de código, transcrição de reuniões e IA no sistema de RH.</td></tr>
+<tr><td>Escopo</td><td>Entraram o assistente do produto e o assistente de código. Os demais ficaram sob a política de uso, com previsão de entrar no ano seguinte.</td></tr>
+<tr><td>Risco principal</td><td>O assistente informar uma condição comercial errada ao consumidor.</td></tr>
+<tr><td>Impacto principal</td><td>Uma pessoa não conseguir falar com um atendente em situação urgente.</td></tr>
+<tr><td>Controles</td><td>Respostas limitadas à base aprovada, saída para atendente humano em qualquer ponto, aviso de que se trata de IA, teste a cada troca de versão do modelo.</td></tr>
+<tr><td>Indicadores</td><td>Respostas corrigidas por atendentes, pedidos de atendimento humano e tempo para tratar relatos.</td></tr>
+<tr><td>Auditoria interna</td><td>Encontrou uma troca de versão do modelo feita sem nova avaliação de impacto. A empresa incluiu essa verificação no processo de publicação.</td></tr>
+</tbody>
+</table>
+<p>Os sistemas fora do escopo foram registrados com a justificativa da exclusão e a data prevista de revisão. O certificado, se buscado, valerá só para o escopo declarado e não deve ser apresentado como cobertura de toda a IA da empresa.</p>
+<p>A falha encontrada na auditoria interna é um bom sinal. Ela mostra que o sistema consegue perceber um problema e corrigir a causa antes da auditoria externa.</p>
+
+<h2 id="erros">Erros que atrasam a implementação</h2>
+<ul>
+<li><strong>Começar pelos documentos.</strong> Sem inventário, a política e os controles tratam de uma empresa imaginária.</li>
+<li><strong>Entregar o projeto só para a TI.</strong> RH, jurídico, comercial e operação usam IA e conhecem os efeitos dela.</li>
+<li><strong>Querer incluir tudo no primeiro escopo.</strong> Comece pelo que é crítico e amplie no ciclo seguinte.</li>
+<li><strong>Avaliar o impacto uma única vez.</strong> A cláusula 8.4 pede a avaliação em intervalos planejados e quando uma mudança significativa é proposta. Trocar o modelo, o fornecedor ou a finalidade costuma entrar nesse caso.</li>
+<li><strong>Ignorar o contrato do fornecedor.</strong> Confira uso dos dados, aviso de incidente e aviso de mudança de versão.</li>
+</ul>
+
+<h2 id="consultoria">Fazer sozinho ou com consultoria</h2>
+<p>Empresas com experiência em sistemas de gestão e alguém com tempo dedicado conseguem conduzir o projeto internamente. A consultoria ajuda quando falta método para risco e impacto, quando há prazo de cliente ou quando a equipe nunca passou por uma auditoria. Na Templum, a consultoria conduz e orienta, e a sua equipe implanta o sistema no dia a dia. O certificado é emitido por um organismo certificador independente.</p>
+
+<p class="post-cta"><strong>Próximo passo:</strong> conte quantos sistemas de IA a empresa usa e em que papel. <a href="/form/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=como-implementar-iso-42001&amp;norma=ISO%2042001">Pedir proposta para a ISO 42001</a> · <a href="/checklist-iso-42001/">Checklist da ISO 42001</a> · <a href="/certificacao-iso-42001/">Etapas da certificação</a></p>
+
+<div class="banner-sgq" style="position:relative;display:flex;gap:18px;align-items:center;margin:30px 0;background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:var(--r-16);padding:22px 24px;"><img src="/assets/team/olivia-especialista.webp" alt="Olívia, especialista Templum" width="72" height="72" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0;flex:none;" /><div style="min-width:0;"><strong style="display:block;font-size:18px;font-weight:800;color:var(--text);margin-bottom:6px;">Pronto para planejar a ISO 42001?</strong><p style="font-size:14.5px;color:var(--text-mid);margin:0 0 14px;">Conte o porte da empresa e como ela usa IA. A Olívia indica o próximo passo.</p><a href="/form/?utm_source=blog&amp;utm_medium=cta-iso&amp;origem=cta-iso&amp;utm_campaign=como-implementar-iso-42001&amp;utm_term=fechamento&amp;norma=ISO%2042001" class="btn btn--primary" data-trk-event="cta-iso" data-trk-norma="iso-42001" style="text-decoration:none;">Falar com a Olívia <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a></div></div>
+
+<h2 id="para-continuar">Para continuar: outros guias sobre a ISO 42001</h2>
+<ul>
+<li><a href="/requisitos-iso-42001/">Requisitos da ISO 42001, cláusula por cláusula</a></li>
+<li><a href="/anexo-a-iso-42001/">Os 38 controles do Anexo A explicados</a></li>
+<li><a href="/por-que-implementar-iso-42001/">Por que implementar a ISO 42001 e quando vale a pena</a></li>
+<li><a href="/iso-42001-e-iso-27001/">ISO 42001 e ISO 27001: diferenças e integração</a></li>
+</ul>

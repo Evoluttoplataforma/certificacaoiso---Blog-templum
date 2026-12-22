@@ -139,6 +139,11 @@ export const LEAD_FORM_PAGES = {
   "certificacao-iso-42001": { display: "ISO 42001", crm: "" },
   "requisitos-iso-42001": { display: "ISO 42001", crm: "" },
   "iso-42001-e-iso-27001": { display: "ISO 42001", crm: "" },
+  // 22/12/2026: implementação, checklist, política e decisão.
+  "como-implementar-iso-42001": { display: "ISO 42001", crm: "" },
+  "checklist-iso-42001": { display: "ISO 42001", crm: "" },
+  "politica-de-uso-de-ia-nas-empresas": { display: "ISO 42001", crm: "" },
+  "por-que-implementar-iso-42001": { display: "ISO 42001", crm: "" },
 };
 
 export function normaDoForm(slug) {
