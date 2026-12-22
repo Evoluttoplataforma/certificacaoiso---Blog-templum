@@ -1,4 +1,5 @@
 ---
+import { autorDe, autorUrl, autorSchema } from "../data/autores.js";
 import Base from "../layouts/Base.astro";
 import ArticleCard from "../components/ArticleCard.astro";
 import LeadForm from "../components/LeadForm.astro";
@@ -250,6 +251,9 @@ for (const lista of [porRelevancia, recent]) {
   }
 }
 
+// Autor com página própria (/autor/<slug>/): nome vira link e o schema aponta para ela.
+const autorPagina = autorDe(d.author);
+
 // --- JSON-LD: BlogPosting + BreadcrumbList ---
 const schemas = [
   {
@@ -264,7 +268,7 @@ const schemas = [
     // dateModified conservador: só avança com revisão curada. Se usasse updatedDate, 799 posts
     // declarariam a mesma data de modificação — padrão que faz o Google desconfiar das datas.
     dateModified: new Date(atualizadoEm || d.pubDate).toISOString(),
-    author: { "@type": "Person", name: d.author },
+    author: autorPagina ? autorSchema(autorPagina) : { "@type": "Person", name: d.author },
     publisher: { "@id": `${SITE}/#organization` },
     mainEntityOfPage: url,
     inLanguage: "pt-BR",
@@ -397,7 +401,7 @@ if (ytId) {
            O ArticleCard segue a MESMA regra (ver o comentário lá): sem isso o card de
            relacionados exibia a data de publicação que a página acabou de esconder. -->
       <div class="post-meta">
-        <span class="post-author"><iconify-icon icon="solar:user-circle-bold"></iconify-icon> {d.author}</span>
+        <span class="post-author"><iconify-icon icon="solar:user-circle-bold"></iconify-icon> {autorPagina ? <a href={autorUrl(autorPagina)} rel="author">{d.author}</a> : d.author}</span>
         <span class="post-tempo"><iconify-icon icon="solar:clock-circle-bold"></iconify-icon> {tempoLeitura} min de leitura</span>
         {atualizadoEm ? (
           <>
@@ -974,6 +978,7 @@ if (ytId) {
   @media (max-width: 768px) { .post-restante { display: none; } }
   @media (prefers-reduced-motion: reduce) { .post-restante { transition: none; } }
   .post-author { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text-2); }
+  .post-author a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
   .post-author iconify-icon { color: var(--orange); font-size: 18px; }
   .post-hero { margin: 28px 0 8px; border-radius: var(--r-24); overflow: hidden; aspect-ratio: 16/8; }
   .post-hero img { width: 100%; height: 100%; object-fit: cover; }

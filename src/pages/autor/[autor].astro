@@ -1,0 +1,107 @@
+---
+// Página de autor: foto, bio, credenciais, LinkedIn e todos os artigos assinados.
+import Base from "../../layouts/Base.astro";
+import ArticleCard from "../../components/ArticleCard.astro";
+import { getAllPosts } from "../../lib/posts.js";
+import { AUTORES, autorSchema, autorUrl } from "../../data/autores.js";
+
+export async function getStaticPaths() {
+  const posts = await getAllPosts();
+  const quando = (p) => +new Date(p.data.revisedDate || p.data.pubDate);
+  return Object.values(AUTORES).map((autor) => ({
+    params: { autor: autor.slug },
+    props: { autor, posts: posts.filter((p) => p.data.author === autor.nome).sort((a, b) => quando(b) - quando(a)) },
+  }));
+}
+
+const { autor, posts } = Astro.props;
+const SITE = "https://certificacaoiso.com.br";
+const recentes = posts.slice(0, 9);
+const grupos = {};
+for (const p of posts) (grupos[(p.data.categories || [])[0] || "Outros"] ||= []).push(p);
+const porTema = Object.entries(grupos).sort((a, b) => b[1].length - a[1].length);
+const schemas = [
+  { "@context": "https://schema.org", "@type": "ProfilePage", url: `${SITE}${autorUrl(autor)}`, inLanguage: "pt-BR", mainEntity: { ...autorSchema(autor), description: autor.bio[0] } },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Blog", item: `${SITE}/` },
+      { "@type": "ListItem", position: 2, name: autor.nome, item: `${SITE}${autorUrl(autor)}` },
+    ],
+  },
+];
+---
+
+<Base
+  title={`${autor.nome}, diretora técnica da Templum`}
+  description={`Conheça ${autor.nome}, diretora técnica da Templum: experiência, credenciais e artigos sobre ISO 9001, ISO 14001, ISO 45001 e ISO 27001.`}
+  schemas={schemas}
+  clarityTags={{ page_type: "autor", tem_form: "nao" }}
+>
+  <section class="au-head section--navy">
+    <div class="container lg">
+      <nav class="au-bc" aria-label="Você está em"><a href="/">Blog</a><span>/</span><span>{autor.nome}</span></nav>
+      <div class="au-grid">
+        <img src={autor.foto} alt={`${autor.nome}, ${autor.cargo}`} width="600" height="617" />
+        <div>
+          <h1>{autor.nome}</h1>
+          <p class="au-cargo">{autor.cargo}</p>
+          {autor.bio.map((t) => <p class="au-bio">{t}</p>)}
+          <a class="au-in" href={autor.linkedin} target="_blank" rel="noopener me"><iconify-icon icon="mdi:linkedin"></iconify-icon> LinkedIn de {autor.nome.split(" ")[0]}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container lg">
+      <h2 class="au-h2">Credenciais</h2>
+      <ul class="au-cred">{autor.credenciais.map((c) => <li>{c}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="section section--cream">
+    <div class="container lg">
+      <h2 class="au-h2">Artigos recentes</h2>
+      <div class="blog-grid">{recentes.map((p) => <ArticleCard post={p} />)}</div>
+      <h2 class="au-h2 au-h2--todos">Todos os {posts.length} artigos, por tema</h2>
+      {porTema.map(([tema, lista]) => (
+        <details class="au-tema">
+          <summary>{tema} <span>{lista.length}</span></summary>
+          <ul>{lista.map((p) => <li><a href={`/${p.slug}/`}>{p.data.title}</a></li>)}</ul>
+        </details>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .au-head { padding: 44px 0 56px; }
+  .au-bc { display: flex; gap: 8px; margin-bottom: 26px; font-size: 13px; color: rgba(255,244,221,.65); }
+  .au-bc a { color: var(--orange); font-weight: 600; }
+  .au-grid { display: grid; grid-template-columns: 280px 1fr; gap: clamp(28px, 5vw, 60px); align-items: center; }
+  .au-grid img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 6; object-fit: cover; object-position: top; border-radius: var(--r-20); }
+  .au-head h1 { color: var(--cream); font-size: clamp(30px, 4vw, 46px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.12; }
+  .au-cargo { margin: 8px 0 18px; color: var(--orange); font-size: 17px; font-weight: 700; }
+  .au-bio { max-width: 640px; margin-bottom: 12px; color: rgba(255,244,221,.84); font-size: 16.5px; line-height: 1.7; }
+  .au-in { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; color: var(--cream); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  .au-in iconify-icon { font-size: 22px; }
+  .au-h2 { margin-bottom: 22px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -0.02em; }
+  .au-h2--todos { margin-top: 52px; }
+  .au-cred { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; margin: 0; padding: 0; list-style: none; }
+  .au-cred li { padding: 16px 0; border-top: 1px solid var(--border); font-size: 16.5px; font-weight: 600; line-height: 1.5; }
+  .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  .au-tema { border-top: 1px solid var(--border); }
+  .au-tema summary { display: flex; justify-content: space-between; padding: 16px 0; cursor: pointer; font-size: 17px; font-weight: 700; }
+  .au-tema summary span { color: var(--text-soft); font-weight: 600; }
+  .au-tema ul { margin: 0 0 20px; padding: 0; list-style: none; columns: 2; column-gap: 40px; }
+  .au-tema li { break-inside: avoid; padding: 6px 0; font-size: 15px; line-height: 1.5; }
+  .au-tema a { color: var(--text-mid); text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 900px) { .blog-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 700px) {
+    .au-grid, .au-cred, .blog-grid { grid-template-columns: 1fr; }
+    .au-grid img { max-width: 240px; }
+    .au-tema ul { columns: 1; }
+  }
+</style>
